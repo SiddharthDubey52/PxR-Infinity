@@ -351,7 +351,7 @@ export const audiences: Audience[] = [
         title: 'What a team outside changes',
         paragraphs: [
           'Contestants who last deep into a season usually have a solid team outside. You can see it every day: their good moments are out within hours, their supporters know what to post and when, the voting reminders are clear, and when something goes wrong the response is calm instead of angry and all over the place.',
-          'For Rajat Dalal in Bigg Boss 18, we got a lot of separate fan clubs behind one message, with shared hashtags, daily posting and live X Spaces. #RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025. For Niharika Tiwari in Rise and Fall, we built her story around her journey from Gidam in Bastar to national TV, with 143 media page posts, 330+ meme page posts and six interviews.',
+          'For Rajat Dalal in Bigg Boss 18, we got a lot of separate fan clubs behind one message, with shared hashtags, daily posting and live X Spaces. #RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025. For Niharika Tiwari in Rise and Fall, we built her story around her journey from Gidam in Bastar to national TV, with 143 media page posts, 450+ meme pages and six interviews.',
         ],
       },
       {

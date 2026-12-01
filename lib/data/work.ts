@@ -91,7 +91,7 @@ export const caseStudies: CaseStudy[] = [
     title: 'Building a name of her own in a celebrity-heavy cast',
     metaTitle: 'Niharika Tiwari Rise and Fall PR Case Study | PXR Infinity',
     metaDescription:
-      'Rise and Fall contestant PR case study: 330+ meme page posts, 143 media page posts, 6 interviews and reels by 8 creators for Niharika Tiwari.',
+      'Rise and Fall contestant PR case study: 450+ meme pages, 10K+ X posts a week, 143 media page posts, 6 interviews and reels by 8 creators for Niharika Tiwari.',
     mainKeyword: 'Rise and Fall contestant PR case study',
     client: 'Niharika Tiwari',
     category: 'Reality TV',
@@ -99,7 +99,7 @@ export const caseStudies: CaseStudy[] = [
     cover: '/clients/niharika-tiwari.jpg',
     coverAlt: 'Niharika Tiwari — PXR Infinity client, Rise & Fall Season 2',
     summary:
-      '330+ meme page posts, 143 posts on reality and entertainment media pages, six interviews, creator reels and paparazzi coverage across a seven-week campaign.',
+      '450+ meme pages, 10K+ posts on X every week, 143 posts on reality and entertainment media pages, six interviews, creator reels and paparazzi coverage across a seven-week campaign.',
     glance: [
       { label: 'Client', value: 'Niharika Tiwari' },
       { label: 'Show', value: 'Rise & Fall Season 2' },
@@ -113,28 +113,28 @@ export const caseStudies: CaseStudy[] = [
     approach: [
       'Told her story as a small-town journey from Gidam in Bastar to national reality TV.',
       'Lined up interviews that showed her as a candid, confident player.',
-      'Turned her gameplay into posts for reality TV media pages and meme pages, including regional Punjabi pages.',
+      'Turned her gameplay into posts for reality TV media pages and meme pages.',
       'Added reels from content creators and coverage from a network of paparazzi photographers.',
       'During a mid-season controversy, shared her side of the story quickly across media pages and X.',
     ],
     deliverables: [
       { item: 'Reality & entertainment media pages', detail: '143 posts' },
-      { item: 'Meme pages', detail: '330+ posts, including regional Punjabi pages' },
+      { item: 'Meme pages', detail: '450+ pages' },
       { item: 'Interviews', detail: '6 — The Times of India, Hindustan Times, Times Now, India Forums, NewsX' },
       { item: 'Online features', detail: '2 — Dainik Bhaskar, ABP Live' },
       { item: 'Creator reels', detail: 'Reels by 8 content creators' },
       { item: 'Paparazzi coverage', detail: 'A network of 12 paparazzi photographers' },
-      { item: 'X posts', detail: '67' },
+      { item: 'X posts', detail: '10K+ every week' },
     ],
     results: [
-      { value: '330+', label: 'Meme page posts' },
+      { value: '450+', label: 'Meme pages in the campaign' },
+      { value: '10K+', label: 'Posts on X every week' },
       { value: '143', label: 'Reality & entertainment media posts' },
       { value: '6', label: 'Interviews with national outlets' },
       // TODO(Sid): verify each of these before showing them (screenshots / analytics)
       { value: 'Top 6', label: 'Finalist, Rise & Fall Season 2', pending: true },
       { value: '350M+', label: 'Reach delivered', pending: true },
       { value: '8', label: 'X trends at #1', pending: true },
-      { value: '500+', label: 'Pages in the meme campaign', pending: true },
     ],
     resultText: [
       'Her gameplay was picked up by media and meme pages through the season, and her interviews gave audiences a clear picture of who she is outside the house. When a controversy broke mid-season, her side of the story was out quickly instead of days later.',
@@ -142,7 +142,7 @@ export const caseStudies: CaseStudy[] = [
     faqs: [
       {
         q: 'What did PXR Infinity do for Niharika Tiwari on Rise & Fall?',
-        a: 'We ran her reality show PR from 19 September to 5 November 2026: 143 posts on reality and entertainment media pages, 330+ meme page posts, six interviews, two online features, reels by eight creators, paparazzi coverage and 67 X posts.',
+        a: 'We ran her reality show PR from 19 September to 5 November 2026: 143 posts on reality and entertainment media pages, 450+ meme pages, six interviews, two online features, reels by eight creators, paparazzi coverage and 10K+ posts on X every week.',
       },
       {
         q: 'How did the team handle the mid-season controversy?',
@@ -152,7 +152,7 @@ export const caseStudies: CaseStudy[] = [
     gallery: [],
     featured: true,
     datePublished: '2026-11-19',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-02',
   },
   {
     slug: 'the-alliance-prime-video-x-campaign',
@@ -203,7 +203,7 @@ export const caseStudies: CaseStudy[] = [
     gallery: [],
     featured: true,
     datePublished: '2026-11-19',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-02',
   },
   {
     slug: 'rajat-dalal-bigg-boss-18-pr-campaign',

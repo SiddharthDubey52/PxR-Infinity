@@ -24,7 +24,7 @@ export const timeline: TimelineEntry[] = [
     year: 2026,
     date: '2026-09-19',
     title: 'Niharika Tiwari’s campaign begins',
-    desc: 'A seven-week campaign from 19 September to 5 November 2026: 143 media page posts, 330+ meme page posts including regional Punjabi pages, six interviews and 67 X posts.',
+    desc: 'A seven-week campaign from 19 September to 5 November 2026: 143 media page posts, 450+ meme pages, six interviews and 10K+ posts on X every week.',
     caseStudy: 'niharika-tiwari-rise-and-fall-finalist',
   },
   {

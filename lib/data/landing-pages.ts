@@ -77,7 +77,7 @@ const instagramPromotion: LandingPage = {
   icon: 'Camera',
   metaTitle: 'Instagram Promotion Services India',
   metaDescription:
-    'Instagram promotion services India: meme pages, entertainment pages, paps pages and creator reels. 330+ meme page posts for one reality show campaign.',
+    'Instagram promotion services India: meme pages, entertainment pages, paps pages and creator reels. 450+ meme pages in one reality show campaign.',
   h1: 'Instagram promotion services in India, through the pages and creators people already follow',
   mainKeyword: 'instagram promotion services india',
   serviceType: 'Instagram promotion services India',
@@ -187,7 +187,7 @@ const instagramPromotion: LandingPage = {
   proof: {
     title: 'Instagram campaigns we’ve run',
     paragraphs: [
-      'For Niharika Tiwari on Rise & Fall Season 2, Instagram did most of the work: 330+ meme page posts (including regional Punjabi pages), 143 posts on reality and entertainment media pages, and reels by 8 content creators across a seven-week campaign.',
+      'For Niharika Tiwari on Rise & Fall Season 2, Instagram did most of the work: posts on 450+ meme pages, 143 posts on reality and entertainment media pages, and reels by 8 content creators across a seven-week campaign.',
       'For Mridul Tiwari in Bigg Boss 19, meme and media pages on Instagram carried the same weekly message as his X trends, so fans who don’t use X heard it too.',
     ],
     caseStudies: ['niharika-tiwari-rise-and-fall-finalist', 'mridul-tiwari-bigg-boss-19-x-trends'],
@@ -375,7 +375,7 @@ const youtubePromotion: LandingPage = {
     title: 'Proof',
     // TODO(Sid): add a YouTube campaign with verified numbers (views, watch time, subscribers) and link its case study.
     paragraphs: [
-      'We haven’t published a YouTube-only case study yet. Our published campaigns show how we run creators, pages and trends together: 650+ trends on X, and 330+ meme page posts plus reels by 8 creators for a single reality show campaign. Ask us on WhatsApp for YouTube examples from your category.',
+      'We haven’t published a YouTube-only case study yet. Our published campaigns show how we run creators, pages and trends together: 650+ trends on X, and 450+ meme pages plus reels by 8 creators for a single reality show campaign. Ask us on WhatsApp for YouTube examples from your category.',
     ],
     caseStudies: [],
   },
@@ -586,7 +586,7 @@ const memePagePromotion: LandingPage = {
   icon: 'Laugh',
   metaTitle: 'Meme Page Promotion Services',
   metaDescription:
-    'Meme page promotion services: your post, reel or meme placed on pages picked by audience and region. 330+ meme page posts for one reality show campaign.',
+    'Meme page promotion services: your post, reel or meme placed on pages picked by audience and region. 450+ meme pages in one reality show campaign.',
   h1: 'Meme page promotion services: your post on the pages your audience follows',
   mainKeyword: 'meme page promotion services',
   serviceType: 'Meme page promotion services',
@@ -669,7 +669,7 @@ const memePagePromotion: LandingPage = {
   proof: {
     title: 'Meme page campaigns we’ve run',
     paragraphs: [
-      'For Niharika Tiwari on Rise & Fall Season 2 we ran 330+ meme page posts over seven weeks, including regional Punjabi pages, alongside 143 posts on reality and entertainment media pages. For Mridul Tiwari in Bigg Boss 19, meme and media pages carried the same weekly message as his X trends.',
+      'For Niharika Tiwari on Rise & Fall Season 2 we ran posts on 450+ meme pages over seven weeks, alongside 143 posts on reality and entertainment media pages. For Mridul Tiwari in Bigg Boss 19, meme and media pages carried the same weekly message as his X trends.',
     ],
     caseStudies: ['niharika-tiwari-rise-and-fall-finalist', 'mridul-tiwari-bigg-boss-19-x-trends'],
   },

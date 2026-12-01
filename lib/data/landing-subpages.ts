@@ -891,7 +891,7 @@ const splitsvilla: LandingPage = {
   proof: {
     title: 'Our reality show work',
     paragraphs: [
-      'Our reality show campaigns include Rise & Fall, Lock Upp, Bigg Boss and Prime Video’s The Alliance. For Niharika Tiwari on Rise & Fall Season 2 we ran 330+ meme page posts, 143 media page posts and six interviews with national outlets.',
+      'Our reality show campaigns include Rise & Fall, Lock Upp, Bigg Boss and Prime Video’s The Alliance. For Niharika Tiwari on Rise & Fall Season 2 we ran posts on 450+ meme pages, 143 media page posts and six interviews with national outlets.',
     ],
     caseStudies: ['niharika-tiwari-rise-and-fall-finalist', 'the-alliance-prime-video-x-campaign'],
   },

@@ -64,6 +64,8 @@ export default async function CaseStudyPage({ params }: Props) {
   const more = others.filter((x) => x.category === c.category).concat(others.filter((x) => x.category !== c.category)).slice(0, 2)
   const glance = visible(c.glance)
   const results = visible(c.results)
+  // Column count per stat count, so no row is left with an empty cell
+  const resultCols: Record<number, string> = { 1: '', 2: 'sm:grid-cols-2', 4: 'sm:grid-cols-2 lg:grid-cols-4' }
   const trends = visible(c.trends)
   const legacy = !c.deliverables // older layout keeps its original headings
   const quotes = testimonialsFor(c.slug)
@@ -127,7 +129,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <h2 id="results-title" className="sr-only">
               Results
             </h2>
-            <ul className={`grid gap-px overflow-hidden rounded-3xl border border-line bg-line ${results.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
+            <ul className={`grid gap-px overflow-hidden rounded-3xl border border-line bg-line ${resultCols[results.length] ?? 'sm:grid-cols-3'}`}>
               {results.map((r, i) => (
                 <li key={r.label} className="flex flex-col bg-bg p-8" data-reveal style={d(i)}>
                   <p className="font-display text-3xl leading-none font-semibold text-gold-grad sm:text-5xl">{legacy ? r.value : <MetricValue value={r.value} />}</p>
