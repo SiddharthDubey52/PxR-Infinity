@@ -127,7 +127,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <h2 id="results-title" className="sr-only">
               Results
             </h2>
-            <ul className={`grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-3`}>
+            <ul className={`grid gap-px overflow-hidden rounded-3xl border border-line bg-line ${results.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
               {results.map((r, i) => (
                 <li key={r.label} className="flex flex-col bg-bg p-8" data-reveal style={d(i)}>
                   <p className="font-display text-3xl leading-none font-semibold text-gold-grad sm:text-5xl">{legacy ? r.value : <MetricValue value={r.value} />}</p>

@@ -248,7 +248,6 @@ export const caseStudies: CaseStudy[] = [
     results: [
       { value: '1M', label: '#RajatDalal mentions, every 3 days' },
       { value: '77K', label: 'Tuned in to the “BB TROPHY HAKDAAR RAJAT” X Space' },
-      { value: '500+', label: 'Meme pages in the campaign' },
     ],
     resultText: [
       '#RajatDalal reached 1 million mentions every 3 days. In the run-up to the finale, #RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025, measured on Talkwalker. The “BB TROPHY HAKDAAR RAJAT” X Space on 7 January 2025 ran for 2 hours 18 minutes, with 77K people tuned in.',
