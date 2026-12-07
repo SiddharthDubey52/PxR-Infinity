@@ -735,6 +735,7 @@ const papsPagePromotion: LandingPage = {
   whatIs: {
     title: 'What is paps page promotion?',
     paragraphs: [
+      'PXR Infinity provides paps page promotion and paparazzi coverage services in India: we plan the appearance, brief the photographers and get the photos and videos posted on paparazzi pages on Instagram and YouTube. It’s for actors, reality show contestants, artists, films and brands with an appearance, event or launch to cover.',
       'Paps page promotion is getting your photos and videos posted on paparazzi (paps) pages: Instagram and YouTube accounts run by entertainment photographers, followed by people who want to see celebrities at airports, events, gyms, screenings and launches. A post there tells their followers you’re someone worth photographing.',
       'It’s one part of what we do as a [PR agency in India](/services/pr-media-coverage). News articles build credibility in search; paps posts build visibility in the feed, fast. Most campaigns use both, so people who see you on a paps page find real coverage when they search your name.',
     ],
@@ -845,13 +846,30 @@ const papsPagePromotion: LandingPage = {
       q: 'Will paps coverage get me into news articles?',
       a: 'Sometimes entertainment portals pick up paps posts, but it isn’t certain. For articles, add our media coverage service.',
     },
+    {
+      q: 'What do paparazzi coverage services include?',
+      a: 'Planning the moment, briefing the photographers, posts on paps pages with an agreed caption, and a report with every link, view count and screenshot.',
+    },
+    {
+      q: 'Do celebrities call the paparazzi themselves?',
+      a: 'Often, yes. Much of the coverage you see around a release or launch is planned: the celebrity’s team tells photographers when and where to be. Unplanned sightings happen too.',
+    },
+    {
+      q: 'How quickly do paps pages post?',
+      a: 'Usually within hours of the appearance, on Instagram and YouTube. Your report lists every post as it goes live.',
+    },
+    {
+      q: 'Can a brand launch get paps coverage without a celebrity?',
+      a: 'Rarely. Paps pages follow people, not products, so a launch needs a known face there and the brand clearly visible in the frame.',
+    },
   ],
   related: [
     { title: 'PR & Media Coverage', desc: 'News articles, press releases and portals.', href: '/services/pr-media-coverage' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Celebrity PR', desc: 'Long-term image and media for public figures.', href: '/services/celebrity-pr' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-07',
+  showLastUpdated: true,
 }
 
 /** Top-level new service pages (each has its own route folder). */

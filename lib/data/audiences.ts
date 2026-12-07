@@ -35,6 +35,7 @@ export const audiences: Audience[] = [
     eyebrow: 'For TV actors',
     h1: 'PR for TV actors, on air and between shows',
     intro: [
+      'PR for TV actors is the work that gets viewers to know and follow the actor, not just the character: portal features, paparazzi coverage, fan clubs, memes and X trends, planned around the show. PXR Infinity does PR for TV actors in India, for actors in daily soaps, reality shows and OTT series, while the show is on air and between shows.',
       'TV actors get something most actors don’t: an audience that watches them every day for months. The catch is that people often remember the character’s name, not yours. And once the show goes off air, that attention drops quickly.',
       'We handle PR for TV actors across daily soaps, reality shows and OTT series. Usually that means a mix of portal features, paparazzi coverage, fan club coordination, memes from your scenes and an X trend when there’s a big moment, all planned around what’s coming up for you.',
     ],
@@ -73,7 +74,16 @@ export const audiences: Audience[] = [
           'A lot of TV actors end up on Bigg Boss, Rise and Fall or Lock Upp. Inside the house you can’t post or reply, and the edit decides a lot. Our reality show team runs your accounts, coordinates your fan clubs, shares your best moments and deals with the clips that go against you. Our guide on preparing PR before entering a reality show covers what to sort out before you go in.',
         ],
       },
+      {
+        // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
+        title: 'What affects the cost of PR for a TV actor',
+        paragraphs: [
+          'There’s no fixed price, because every actor’s plan is different. The things that change the quote most are: how long we work together (one launch, one season or longer), how many portal features and interviews the plan needs, how many appearances get paparazzi coverage, how many meme and entertainment pages share your scenes, whether you want X trends for birthdays or big episodes, and whether we also run your own accounts.',
+          'We share a quote after a short call, once we know what’s coming up for you.',
+        ],
+      },
     ],
+    // TODO(Sid): no published case study for a TV actor yet. Add one here (caseStudies) when it’s ready; never invent proof.
     services: ['celebrity-pr', 'pr-media-coverage', 'social-media-management', 'reality-show-pr'],
     caseStudies: ['niharika-tiwari-rise-and-fall-finalist', 'rajat-dalal-bigg-boss-18-pr-campaign'],
     posts: ['media-kit-checklist-for-actors', 'how-to-prepare-pr-before-entering-a-reality-show', 'crisis-pr-guide-for-indian-celebrities'],
@@ -83,8 +93,13 @@ export const audiences: Audience[] = [
       { q: 'I’m between shows. Is PR still worth it?', a: 'Yes. A small, steady plan keeps you visible, so when the next project is announced people already know who you are.' },
       { q: 'Will you work with my channel’s or production house’s PR team?', a: 'Yes. We usually take the digital side, like memes, trends, fan clubs and portals, while their team handles official communication.' },
       { q: 'Do I have to sign up for a full year?', a: 'No. We can work on one launch, one season or longer. We’ll suggest what makes sense for you.' },
+      { q: 'Do TV actors hire PR agencies?', a: 'Many do, especially around a new show, the end of a show or a move to OTT or films. Some also work with their channel’s PR team; in that case we usually take the digital side.' },
+      { q: 'How can a TV actor get known by their own name, not the character’s?', a: 'By showing up as themselves: interviews about their own story, behind-the-scenes posts from the set, and fan club posts that use the actor’s name next to the character’s. Over a season, more viewers start following the actor directly.' },
+      { q: 'How early should PR start before a new show?', a: 'About a month before launch is ideal. That gives time to update your profiles, line up first interviews and get fan pages ready before the first episode airs.' },
+      { q: 'Can PR help a TV actor move to OTT or films?', a: 'PR can’t get you cast, but it helps. When casting teams look you up, recent coverage and an active following make a difference, and we plan your announcement so the right portals and pages carry it.' },
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-07',
+    showLastUpdated: true,
   },
   {
     slug: 'pr-for-youtubers-and-creators',
