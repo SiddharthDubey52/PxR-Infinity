@@ -456,6 +456,7 @@ const hashtagCampaigns: LandingPage = {
   whatIs: {
     title: 'What is a Twitter hashtag campaign?',
     paragraphs: [
+      'PXR Infinity offers Twitter hashtag campaign services in India: we plan one hashtag around one moment, build the content, brief the fan clubs and communities who post it, run it live and report the real result. It’s for celebrities, fan clubs, films, shows and brands with a birthday, release, vote or launch to mark on X.',
       'A Twitter hashtag campaign is a planned push where many real people post with the same hashtag in the same time window, so a moment like a birthday, a release or a vote gets noticed on X. It’s a single, focused job: one hashtag, one day, one message.',
       'It’s one part of what we do as a [Twitter trend agency in India](/services/x-twitter-trends). That page covers full trend campaigns, Spaces and season-long plans. This page is about the hashtag campaign itself: how we prepare it, run it and report it.',
     ],
@@ -568,13 +569,30 @@ const hashtagCampaigns: LandingPage = {
       q: 'What’s the difference between this and your X trends service?',
       a: 'This page is the single hashtag campaign. The X / Twitter Trends service also covers series of trends, Twitter Spaces and season-long plans.',
     },
+    {
+      q: 'Do hashtags still work on X?',
+      a: 'Yes, for a clear moment with many people posting together. A hashtag gives everyone one place to post and gives the moment a name people can search.',
+    },
+    {
+      q: 'How long does a hashtag stay trending?',
+      a: 'It depends on how many people keep posting and what else is happening on X that day. We plan staggered waves through the day to help it hold, and the report shows the real hours on the list.',
+    },
+    {
+      q: 'Who posts in a hashtag campaign?',
+      a: 'Real fans and communities: fan clubs and active accounts that we brief with the hashtag, the start time and a content bank, so the posts are varied and on-message.',
+    },
+    {
+      q: 'Can you run a hashtag campaign for a brand launch?',
+      a: 'Yes. Brand launches usually add creators or meme pages, so the hashtag reaches people who don’t already follow the brand.',
+    },
   ],
   related: [
     { title: 'X / Twitter Trends', desc: 'Full trend campaigns, Spaces and season plans.', href: '/services/x-twitter-trends' },
     { title: 'Meme Page Promotion', desc: 'Take the same moment to Instagram meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-07',
+  showLastUpdated: true,
 }
 
 /* ======================================================================== */

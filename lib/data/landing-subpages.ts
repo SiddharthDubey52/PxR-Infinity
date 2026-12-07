@@ -22,6 +22,7 @@ const twitterSpaces: LandingPage = {
   whatIs: {
     title: 'What is Twitter Spaces promotion?',
     paragraphs: [
+      'PXR Infinity offers Twitter Spaces promotion in India: we plan an X Space, promote it so the right people set a reminder and show up, host it live and share clips afterwards. It’s for fan clubs, reality show contestants, films, artists and brands with a live moment to talk about.',
       'Twitter Spaces promotion is planning a live audio room on X, telling the right people when it starts, and running it so they stay. A Space lets fans, a brand or a show talk to their audience in real time, and the people who join usually become the most active supporters you have.',
       'It’s part of our work as a [Twitter trend agency in India](/services/x-twitter-trends). A Space and a hashtag often run together: the Space gives fans a place to gather, and the hashtag takes the moment to the trending list.',
     ],
@@ -114,13 +115,18 @@ const twitterSpaces: LandingPage = {
     { q: 'How long should a Space be?', a: 'Long enough to cover the topic and take questions. An hour suits most brand Spaces; fan Spaces around big moments often run longer.' },
     { q: 'Can a Space help a hashtag trend?', a: 'Yes. A Space brings fans together at the same time, which makes a hashtag push the same day easier to coordinate.' },
     { q: 'Can the Space be in Hindi or a regional language?', a: 'Yes. We plan speakers and hosts for the audience’s language.' },
+    { q: 'How do I get more listeners on a Twitter Space?', a: 'Give people one clear reason to join, share the date and time at least a day ahead, send reminders and fan club briefs, and plan the main moment, like a guest, for the middle so people stay.' },
+    { q: 'Are Twitter Spaces still worth it?', a: 'For live, fan-driven moments, yes: a reality show week, a release, a launch or an AMA. A Space with nothing live to talk about loses listeners fast.' },
+    { q: 'What is a good time to host a Space?', a: 'When your audience is online and nothing bigger is happening: right after an episode airs for fan Spaces, or on launch day for brands.' },
+    { q: 'Should a celebrity join a fan Space?', a: 'If they can, even for a few minutes. A short appearance is usually the most remembered part of a fan Space.' },
   ],
   related: [
     { title: 'X / Twitter Trends', desc: 'Full trend campaigns and season plans.', href: '/services/x-twitter-trends' },
     { title: 'Hashtag Campaigns', desc: 'One hashtag, one moment, run live.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'Fan Club Management', desc: 'Organised fan clubs that show up every time.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-07',
+  showLastUpdated: true,
 }
 
 /* /services/meme-marketing/moment-marketing */
@@ -252,6 +258,7 @@ const trailerPromotion: LandingPage = {
   whatIs: {
     title: 'What are trailer promotion services?',
     paragraphs: [
+      'PXR Infinity offers trailer promotion services in India: we plan the first hours after a trailer drops, with an X trend, meme pages, creator reactions and portal coverage landing together. It’s for film producers, OTT platforms and production houses, including regional and independent films.',
       'Trailer promotion services get a film or series trailer seen, shared and talked about in the first hours after it drops, through X trends, meme pages, creator reactions and media coverage. Trailer day is usually the biggest online moment before release, and what happens in those hours shapes how people talk about the title.',
       'It’s one phase of our work as a [movie promotion agency in India](/services/movie-web-series-promotion), and it can also run as a stand-alone campaign.',
     ],
@@ -347,13 +354,18 @@ const trailerPromotion: LandingPage = {
     { q: 'Do you need the trailer before it drops?', a: 'Yes, under embargo, so memes and briefs are ready. Nothing goes out before the agreed time.' },
     { q: 'Can you promote a regional film trailer?', a: 'Yes. We use meme pages, creators and portals that speak the film’s language.' },
     { q: 'Can you promise trailer views?', a: 'No. Views depend on the trailer and the competition that day. We commit to the plan, the timing and honest reporting.' },
+    { q: 'How early should trailer promotion start?', a: 'About a week before the drop is ideal, so the hashtag is checked and the memes and creator briefs are approved. Shorter timelines are possible with a smaller plan.' },
+    { q: 'How is teaser promotion different from trailer promotion?', a: 'A teaser is short and meant to make people curious, so meme pages and fan theories do most of the work. A trailer tells the story, so trailer day gets the full push: an X trend, creator reactions, meme pages and portal coverage.' },
+    { q: 'Do creator reaction videos help a trailer?', a: 'Yes. They bring the trailer to people who don’t follow the cast, and regional creators reacting in their own language reach viewers a national creator would miss.' },
+    { q: 'How do you measure trailer promotion?', a: 'Trend position and duration on X, links to every meme page and creator post with reach, and portal coverage, all in one report.' },
   ],
   related: [
     { title: 'Movie & Web Series Promotion', desc: 'Every phase from first look to OTT premiere.', href: '/services/movie-web-series-promotion' },
     { title: 'Hashtag Campaigns', desc: 'A trailer-day hashtag push on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'YouTube Promotion', desc: 'More of the right viewers for the trailer itself.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-07',
+  showLastUpdated: true,
 }
 
 /* /services/celebrity-pr/fan-club-management */
