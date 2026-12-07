@@ -57,6 +57,8 @@ export type Service = {
   /** Long-form sections shown after "Our process" */
   sections?: ServiceSection[]
   updatedAt: string
+  /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
+  showLastUpdated?: boolean
 }
 
 export const services: Service[] = [
@@ -336,6 +338,7 @@ export const services: Service[] = [
     mainKeyword: 'Bigg Boss PR agency',
     serviceType: 'Bigg Boss contestant public relations',
     intro: [
+      'Bigg Boss PR is the work done outside the house for a contestant while they can’t speak for themselves: running their Instagram and X, organising fan clubs, sharing episode clips and memes, and planning X trends and voting reminders. PXR Infinity is a Bigg Boss PR agency in India, and our Bigg Boss PR team does this for contestants and their families from before entry day to the finale.',
       'Ghar ke andar aap, bahar hum. Inside the Bigg Boss house, a contestant can’t explain context, reply to trolls or ask for votes. Outside, a single clip can set the narrative for a whole week. That’s why Bigg Boss contestant PR matters: the contestants who go deep into the season almost always have a strong team outside.',
       'PXR Infinity is a Bigg Boss PR agency. Our Bigg Boss PR team has worked with contestants from Bigg Boss 17, 18, 19 and 20 — including Munawar Faruqui, Rajat Dalal, Mridul Tiwari and Qazi Touqeer — running their social media, Bigg Boss fan army, X trends and Bigg Boss voting campaign from entry day to the finale.',
       'Everything we do runs on real fans and real pages, with no fake votes or fake engagement — just a well-organised team that keeps your contestant visible, defended and in the conversation every single day.',
@@ -366,6 +369,10 @@ export const services: Service[] = [
       { q: 'Do you work on regional Bigg Boss seasons?', a: 'Yes. The same approach works for regional seasons. We pick meme pages, media pages and creators that speak the season’s language.' },
       { q: 'Is it worth hiring a Bigg Boss PR team for a short stay in the house?', a: 'Even a contestant who leaves early benefits from a clean, active social presence and a steady narrative. Many careers are built on how people remember the contestant after the show, not on how long they stayed.' },
       { q: 'How much does Bigg Boss PR cost?', a: 'It depends on how early you start, how many weeks we cover, the size of the fan club operation and how many trends and media placements the plan needs. Read our guide on Bigg Boss PR cost, then WhatsApp us for a quote based on your plan.', cta: { label: 'Read: Bigg Boss PR cost', href: '/blog/bigg-boss-pr-cost' } },
+      { q: 'Do Bigg Boss contestants have PR teams?', a: 'Many do. While a contestant is inside the house, someone outside has to run their accounts, answer fans and keep their supporters organised, and many families bring in a PR team to do that.' },
+      { q: 'What does a Bigg Boss PR team actually do?', a: 'It runs the contestant’s Instagram and X, gets fan clubs behind one message, shares episode clips and memes within hours, plans X trends and voting reminders, and responds calmly when a clip goes against the contestant.' },
+      { q: 'Can PR change Bigg Boss voting results?', a: 'PR can’t change how votes are counted. What it does is make sure people who already like a contestant see their best moments, know when voting is open and remember to vote. We only work with real fans, never fake votes or fake accounts.' },
+      { q: 'Does Bigg Boss PR mean negative PR against other contestants?', a: 'Not with us. We don’t attack other contestants or their families. Every post is about supporting our contestant, because hate campaigns usually backfire on the person they’re meant to help.' },
     ],
     related: ['reality-show-pr', 'x-twitter-trends', 'celebrity-pr'],
     relatedPosts: ['bigg-boss-pr-cost', 'how-to-become-popular-in-bigg-boss', 'how-does-bigg-boss-voting-work'],
@@ -431,8 +438,31 @@ export const services: Service[] = [
           { label: 'X trends', title: 'X Trends for Reality Show Contestants', desc: 'A week-by-week trend calendar for a season.', href: '/blog/x-trends-for-reality-show-contestants' },
         ],
       },
+      {
+        // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the price of Bigg Boss PR',
+        paragraphs: [
+          'There’s no fixed price for Bigg Boss PR, because every season plan is different. The quote depends on a few things you can usually decide before entry day. We share it after a short brief with the family or manager.',
+        ],
+        table: {
+          caption: 'What affects the price of Bigg Boss PR',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['When you start', 'Starting before entry means profile prep, a content bank and fan page setup. Joining mid-season skips some of that but needs a faster ramp-up.'],
+            ['How many weeks we cover', 'A full season runs for about three months; some families want only nomination weeks or the finale stretch.'],
+            ['Size of the fan club work', 'More fan clubs and pages means more coordination every week.'],
+            ['Number of X trends', 'Weekly trends, extra trends for big moments and a finale push add up differently.'],
+            ['Media and meme page placements', 'How many portal features, meme pages and media pages the plan includes.'],
+            ['Languages', 'Regional seasons need pages and creators in that language.'],
+            ['After the show', 'Interviews, paps coverage and collabs after the finale are planned as a separate phase.'],
+          ],
+        },
+      },
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-07',
+    showLastUpdated: true,
   },
   {
     slug: 'reality-show-pr',
@@ -440,13 +470,14 @@ export const services: Service[] = [
     icon: 'Tv',
     group: 'Talent',
     short: 'Season PR, fan armies and voting campaigns for contestants of Rise & Fall, Lock Upp, Splitsvilla, Roadies and OTT reality shows.',
-    h1: 'Reality show PR agency in India — contestant promotion from entry day to finale',
+    h1: 'Reality show PR agency in India for Rise and Fall, Lock Upp, Splitsvilla and OTT shows',
     metaTitle: 'Reality Show PR Agency in India',
     metaDescription:
       'Reality show PR agency in India for contestant promotion: Rise and Fall PR, Lock Upp PR, fan club management, voting appeals and finale trends.',
     mainKeyword: 'reality show PR agency India',
     serviceType: 'Reality show public relations',
     intro: [
+      'Reality show PR is the work done outside a show to keep a contestant visible and supported while they can’t speak for themselves: their accounts, fan clubs, episode content, X trends, media coverage and voting appeals. PXR Infinity is a reality show PR agency in India that runs this for contestants, families and producers on Rise and Fall, Lock Upp, Splitsvilla and OTT reality shows.',
       'Inside the house, contestants can’t defend themselves, explain context or ask for votes. Outside, narratives form in hours. As a reality show PR agency in India, we run reality show contestant promotion from the outside — so the story people hear is the right one.',
       'PXR Infinity runs season-long PR for Rise & Fall, Lock Upp, Splitsvilla, Roadies, Khatron Ke Khiladi and OTT reality formats like The Alliance. Our Rise and Fall PR and Lock Upp PR work covers fan club management, episode content, media and voting appeals, and we work with families and managers from before entry to the finale and beyond. (For Bigg Boss, see our dedicated Bigg Boss PR page.)',
     ],
@@ -471,10 +502,54 @@ export const services: Service[] = [
       { q: 'Who do you coordinate with while the contestant is inside?', a: 'Usually the family, manager or a trusted person holding the social media handover. All decisions are agreed with them.' },
       { q: 'Can you promise a win or a top finish?', a: 'No. Results depend on the show, the contestant’s journey and the public vote. What we commit to is consistent, professional work that gives the contestant the strongest possible support outside the house.' },
       { q: 'Is this confidential?', a: 'Yes. We never disclose which contestants we work with without permission.' },
+      { q: 'What does a reality show PR agency do?', a: 'It handles everything outside the show for a contestant: setting up profiles before entry, running their accounts, posting episode clips and memes, organising fan clubs, planning X trends, getting media coverage, sharing voting appeals and planning the finale and the weeks after.' },
+      { q: 'Do you also handle Bigg Boss?', a: 'Yes. Bigg Boss has its own season rhythm, so it has its own page: see our Bigg Boss PR service. This page covers the other reality formats.' },
+      { q: 'Do you work on OTT reality shows?', a: 'Yes. For Prime Video’s The Alliance we ran a season-long X campaign covering all 42 daily episodes, ending with the #1 finale-day trend in India.' },
+      { q: 'What happens after the contestant leaves the show?', a: 'The weeks after an exit are when interest peaks. We line up interviews, paps coverage, collabs and a steady posting plan so the attention from the season turns into a lasting audience.' },
+      { q: 'How much does reality show PR cost?', a: 'It depends on the show, when you start, how many weeks we cover and how many trends, pages and media placements the plan needs. We share a quote after a short brief.' },
     ],
     related: ['bigg-boss-pr', 'x-twitter-trends', 'celebrity-pr'],
     relatedPosts: ['how-to-build-a-fan-base-on-social-media', 'reality-show-fan-army-kaise-banaye', 'how-celebrities-manage-pr-in-reality-shows'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'proof',
+        eyebrow: 'Real example',
+        title: 'Reality show PR in practice: Niharika Tiwari, Rise and Fall Season 2',
+        paragraphs: [
+          'Niharika came to Rise and Fall Season 2 from Gidam in Bastar, up against film, TV and political names with far bigger fan bases. Over a seven-week campaign (19 September to 5 November 2026) we told her story as a small-town journey to national TV and turned her gameplay into posts people shared.',
+        ],
+        items: [
+          { label: 'Meme pages', title: '450+', desc: 'Meme pages in the campaign.' },
+          { label: 'Media pages', title: '143', desc: 'Posts on reality and entertainment media pages.' },
+          { label: 'Interviews', title: '6', desc: 'Interviews with national outlets.' },
+          { label: 'Case study', title: 'Read the full case study', desc: 'What we did, week by week, and what came of it.', href: '/work/niharika-tiwari-rise-and-fall-finalist' },
+        ],
+      },
+      {
+        // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the price of reality show PR',
+        paragraphs: [
+          'There’s no fixed price, because every show and every contestant’s plan is different. These are the things that change the quote. We share it after a short brief with the family, manager or production team.',
+        ],
+        table: {
+          caption: 'What affects the price of reality show PR',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['The show and its format', 'A daily show with live voting needs more every week than a weekly one with no public vote.'],
+            ['When you start', 'Starting before entry means profile prep, a content bank and fan page setup.'],
+            ['How many weeks we cover', 'The full season, only the voting weeks, or the finale stretch.'],
+            ['Fan club and page work', 'How many fan clubs, meme pages and media pages the plan needs.'],
+            ['X trends', 'How many trends, and whether there’s a finale push.'],
+            ['Media coverage', 'Interviews and portal features during and after the show.'],
+            ['After the show', 'Interviews, paps coverage and collabs, planned as a separate phase.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-07',
+    showLastUpdated: true,
   },
   {
     slug: 'movie-web-series-promotion',

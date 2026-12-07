@@ -63,6 +63,8 @@ export type LandingPage = {
   faqs: Faq[]
   related: { title: string; desc: string; href: string }[]
   updatedAt: string
+  /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
+  showLastUpdated?: boolean
 }
 
 const PENDING_RANGE = '' // TODO(Sid): replace with a confirmed ₹ range, e.g. '₹X – ₹Y'

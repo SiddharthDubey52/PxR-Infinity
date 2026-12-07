@@ -21,6 +21,8 @@ export type Audience = {
   posts: string[]
   faqs: Faq[]
   updatedAt: string
+  /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
+  showLastUpdated?: boolean
 }
 
 export const audiences: Audience[] = [
@@ -329,6 +331,7 @@ export const audiences: Audience[] = [
     eyebrow: 'For contestants & families',
     h1: 'PR for reality show contestants, from entry day to finale',
     intro: [
+      'Reality show contestant PR is the team outside the show that runs a contestant’s accounts, fan clubs, X trends and media coverage while they’re inside. PXR Infinity does PR for reality show contestants and their families in India, on Bigg Boss, Rise and Fall, Lock Upp and OTT reality shows.',
       'When someone goes into a reality show, their family suddenly has to run their accounts, answer fans, deal with bad clips and ask for votes, usually with no experience and while worrying about them. PR for reality show contestants means a team that does this every season takes that load off.',
       'We’ve worked with contestants on Bigg Boss, Rise and Fall and Lock Upp, and on Prime Video’s The Alliance. We run the contestant’s accounts, get their fan clubs behind one message, plan X trends, put their best moments on meme and media pages, and stay calm when the house turns against them.',
     ],
@@ -366,6 +369,14 @@ export const audiences: Audience[] = [
           'We don’t go after other contestants or their families. We don’t use fake accounts or fake votes. And we don’t promise a win. Our job is to make sure the people who like your contestant can see them, understand them and support them properly.',
         ],
       },
+      {
+        // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
+        title: 'What affects the cost of contestant PR',
+        paragraphs: [
+          'There’s no fixed price, because every show and every contestant is different. The things that change the quote most are: when you start (before entry needs profile prep and a content bank; mid-season needs a faster set-up), how many weeks of the season we cover, how many fan clubs and pages we coordinate, how many X trends and Spaces the plan includes, and whether you want media interviews and after-show work.',
+          'We share a quote after a short call with the family or manager, once we know the show, the dates and what you need.',
+        ],
+      },
     ],
     services: ['reality-show-pr', 'bigg-boss-pr', 'x-twitter-trends', 'meme-marketing'],
     caseStudies: ['rajat-dalal-bigg-boss-18-pr-campaign', 'mridul-tiwari-bigg-boss-19-x-trends', 'niharika-tiwari-rise-and-fall-finalist'],
@@ -376,8 +387,13 @@ export const audiences: Audience[] = [
       { q: 'Can you start after the contestant has gone in?', a: 'Yes. A lot of families call us after the first nomination. We can set up quickly, though starting before entry is better.' },
       { q: 'Do you need the contestant’s passwords?', a: 'Only if the family wants us to run the accounts. Access is agreed in writing with the family or manager, and we stick to the show’s rules on posting.' },
       { q: 'Can you make sure they win?', a: 'No. That depends on the show, the contestant’s journey and the public vote. What we can promise is solid, professional support outside the house every day of the season.' },
+      { q: 'Who hires a PR team for a reality show contestant?', a: 'Usually the contestant’s family or manager. They hire us directly, and our work is separate from the show’s own promotion.' },
+      { q: 'How do fan clubs help a reality show contestant?', a: 'Organised fan clubs share the contestant’s best moments, post voting reminders and answer criticism with one calm message. We give them one message a week, shared hashtags and a posting plan so they pull in the same direction.' },
+      { q: 'What should a contestant’s family post on entry day?', a: 'A warm announcement on the contestant’s own accounts, a few photos from their life, and one hashtag fans can use all season. We prepare these before entry so nothing is rushed on the day.' },
+      { q: 'How do you handle a bad clip of a contestant?', a: 'We share the full context quickly: what happened before and after, and the contestant’s own past words where relevant. Fan clubs get one calm response line, and we never attack other contestants or their families.' },
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-07',
+    showLastUpdated: true,
   },
 ]
 

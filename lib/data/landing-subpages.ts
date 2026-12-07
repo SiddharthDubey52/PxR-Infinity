@@ -823,6 +823,7 @@ const splitsvilla: LandingPage = {
   whatIs: {
     title: 'What is Splitsvilla contestant PR?',
     paragraphs: [
+      'PXR Infinity provides Splitsvilla contestant PR in India: we handle a contestant’s profiles, episode content, fan pages and X trends from before the first episode to after the finale. It’s for contestants, their families and managers who want a team handling things outside the show while they shoot.',
       'Splitsvilla contestant PR is the work done outside the show to help a contestant get noticed, liked and remembered: setting up profiles before the season, turning episode moments into posts, organising fan pages and running trends when it matters. Splitsvilla audiences are young and very active online, so what happens on Instagram and X shapes how a contestant is seen.',
       'It’s part of our work as a [reality show PR agency in India](/services/reality-show-pr), adapted for the pace and audience of a dating show.',
     ],
@@ -912,13 +913,18 @@ const splitsvilla: LandingPage = {
     { q: 'Can you help during a controversy on the show?', a: 'Yes. We help the contestant’s team share a calm, consistent message quickly and keep fan pages respectful.' },
     { q: 'Is it confidential?', a: 'Yes. We never name contestants we work with without permission.' },
     { q: 'Can you promise a win?', a: 'No. We commit to consistent, honest support outside the show.' },
+    { q: 'How do Splitsvilla contestants gain followers?', a: 'Mostly from episode moments people share, a profile that’s ready when viewers look them up, and fan pages that keep posting between episodes. We set up all three before the season airs.' },
+    { q: 'What should I post before Splitsvilla airs?', a: 'A clear bio, recent photos that show your personality, and a few posts that answer “who is this?” for new viewers. Keep it real; viewers can tell when it isn’t.' },
+    { q: 'Can you work with a Splitsvilla couple?', a: 'Yes, if both contestants and their teams agree. We plan joint content around the couple’s moments while keeping each person’s own profile strong.' },
+    { q: 'Can you help after I’m eliminated?', a: 'Yes. Interest often peaks right after an exit. We line up interviews, a steady posting rhythm and collabs so the attention turns into followers who stay.' },
   ],
   related: [
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'Organised fans for every moment.', href: '/services/celebrity-pr/fan-club-management' },
     { title: 'Instagram Promotion', desc: 'Grow after the show.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-07',
+  showLastUpdated: true,
 }
 
 export const week4SubServicePages: LandingPage[] = [

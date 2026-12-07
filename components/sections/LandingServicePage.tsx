@@ -5,6 +5,7 @@ import { PageHero, SectionHeading } from '@/components/ui/PageHero'
 import { ButtonLink, WhatsAppButton } from '@/components/ui/Buttons'
 import { Icon } from '@/components/ui/Icon'
 import { JsonLd } from '@/components/ui/JsonLd'
+import { LastUpdated } from '@/components/ui/LastUpdated'
 import { WorkCard } from '@/components/sections/WorkCard'
 import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
@@ -187,6 +188,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
                   <Rich text={p} />
                 </p>
               ))}
+              {page.showLastUpdated && <LastUpdated date={page.updatedAt} path={page.path} name={page.metaTitle} />}
             </div>
           </div>
           <aside className="card h-fit p-7" data-reveal style={d(1)} aria-labelledby="who-for-title">

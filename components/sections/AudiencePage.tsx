@@ -4,6 +4,7 @@ import type { CSSProperties } from 'react'
 import { Check } from 'lucide-react'
 import { PageHero, SectionHeading } from '@/components/ui/PageHero'
 import { ButtonLink, WhatsAppButton } from '@/components/ui/Buttons'
+import { LastUpdated } from '@/components/ui/LastUpdated'
 import { ServiceCard } from '@/components/sections/HomeSections'
 import { WorkCard } from '@/components/sections/WorkCard'
 import { Faq } from '@/components/sections/Faq'
@@ -45,6 +46,7 @@ export async function AudiencePage({ slug }: { slug: string }) {
             {a.intro.slice(1).map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+            {a.showLastUpdated && <LastUpdated date={a.updatedAt} path={`/${a.slug}`} name={a.metaTitle} />}
           </div>
           <aside className="card h-fit p-7" data-reveal aria-labelledby="challenges-title">
             <h2 id="challenges-title" className="text-lg font-semibold">

@@ -7,6 +7,7 @@ import { PageHero, SectionHeading } from '@/components/ui/PageHero'
 import { ButtonLink, WhatsAppButton } from '@/components/ui/Buttons'
 import { Icon } from '@/components/ui/Icon'
 import { JsonLd } from '@/components/ui/JsonLd'
+import { LastUpdated } from '@/components/ui/LastUpdated'
 import { ServiceCard } from '@/components/sections/HomeSections'
 import { WorkCard } from '@/components/sections/WorkCard'
 import { Faq } from '@/components/sections/Faq'
@@ -83,6 +84,7 @@ export default async function ServicePage({ params }: Props) {
                 </Link>
               </p>
             ))}
+            {s.showLastUpdated && <LastUpdated date={s.updatedAt} path={path} name={s.metaTitle} />}
           </div>
           <aside className="card h-fit p-7" data-reveal style={d(1)} aria-labelledby="ideal-title">
             <div className="mb-5 grid size-12 place-items-center rounded-2xl bg-gradient-to-br from-accent/30 to-blue/25">
