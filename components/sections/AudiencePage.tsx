@@ -9,6 +9,7 @@ import { ServiceCard } from '@/components/sections/HomeSections'
 import { WorkCard } from '@/components/sections/WorkCard'
 import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
+import { Rich } from '@/components/sections/LandingServicePage'
 import { getAudience } from '@/lib/data/audiences'
 import { getService } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
@@ -44,7 +45,9 @@ export async function AudiencePage({ slug }: { slug: string }) {
         <div className="container-x grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:gap-20">
           <div className="space-y-6 text-lg leading-relaxed text-[#d4d4e2]">
             {a.intro.slice(1).map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}>
+                <Rich text={p} />
+              </p>
             ))}
             {a.showLastUpdated && <LastUpdated date={a.updatedAt} path={`/${a.slug}`} name={a.metaTitle} />}
           </div>

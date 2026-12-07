@@ -348,7 +348,7 @@ export const audiences: Audience[] = [
     intro: [
       'Reality show contestant PR is the team outside the show that runs a contestant’s accounts, fan clubs, X trends and media coverage while they’re inside. PXR Infinity does PR for reality show contestants and their families in India, on Bigg Boss, Rise and Fall, Lock Upp and OTT reality shows.',
       'When someone goes into a reality show, their family suddenly has to run their accounts, answer fans, deal with bad clips and ask for votes, usually with no experience and while worrying about them. PR for reality show contestants means a team that does this every season takes that load off.',
-      'We’ve worked with contestants on Bigg Boss, Rise and Fall and Lock Upp, and on Prime Video’s The Alliance. We run the contestant’s accounts, get their fan clubs behind one message, plan X trends, put their best moments on meme and media pages, and stay calm when the house turns against them.',
+      'We’ve worked with contestants on Bigg Boss, Rise and Fall and Lock Upp, and on Prime Video’s The Alliance. We run the contestant’s accounts, get their fan clubs behind one message, plan X trends, put their best moments on meme and media pages, and stay calm when the house turns against them. For Lock Upp, see our [Lock Upp PR](/services/reality-show-pr/lock-upp) page.',
     ],
     challenges: [
       { title: 'The contestant can’t speak for themselves', desc: 'No phone, no posts, no replies until they’re out.' },

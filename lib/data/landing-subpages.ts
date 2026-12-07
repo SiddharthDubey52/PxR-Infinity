@@ -939,6 +939,143 @@ const splitsvilla: LandingPage = {
   showLastUpdated: true,
 }
 
+/* /services/reality-show-pr/lock-upp
+ * PRIVACY (Sid, 8 Dec 2026): the Lock Upp Season 2 contestant is never named anywhere on this page,
+ * its JSON-LD, FAQs or alt text. Describe that campaign only as "a Lock Upp Season 2 contestant campaign".
+ * Format facts are sourced from Netflix's official show page (LOCK_UPP_SOURCE). Netflix has not published
+ * a public voting method there, so none is stated.
+ */
+const LOCK_UPP_SOURCE = 'https://www.netflix.com/tudum/lock-upp'
+const lockUpp: LandingPage = {
+  path: '/services/reality-show-pr/lock-upp',
+  parent: { name: 'Reality Show PR', path: '/services/reality-show-pr' },
+  name: 'Lock Upp PR',
+  icon: 'Star',
+  metaTitle: 'Lock Upp PR Agency for Contestants',
+  metaDescription:
+    'Lock Upp contestant PR by a team that has run Lock Upp, Bigg Boss and Rise & Fall campaigns: fan army, voting appeals, X trends and memes.',
+  h1: 'Lock Upp PR agency for contestants, from entry to finale',
+  mainKeyword: 'lock upp pr agency',
+  serviceType: 'Lock Upp contestant PR',
+  promise: 'While the contestant is inside the jail, we run everything outside it: their accounts, fan clubs, episode content, X trends and media.',
+  whatIs: {
+    title: 'What is Lock Upp contestant PR?',
+    paragraphs: [
+      'PXR Infinity is a Lock Upp PR agency. We have run campaigns for Lock Upp contestants in Season 1 and Season 2, alongside Bigg Boss 17–20 and Rise & Fall.',
+      'Lock Upp contestant PR is the team outside the show that runs a contestant’s accounts, fan clubs, episode clips, memes, X trends and media coverage while they’re locked in and can’t speak for themselves. In a show built on secrets and judgement, how the audience reads each episode decides a lot, and that happens outside the jail.',
+      'It’s part of our work as a [reality show PR agency](/services/reality-show-pr), with the same season playbook we use for [Bigg Boss PR](/services/bigg-boss-pr) and [reality show contestant PR](/pr-for-reality-show-contestants), adapted for Lock Upp’s format.',
+    ],
+  },
+  included: [
+    { title: 'Entry-day plan', desc: 'Profiles, a content bank and the first posts ready before the premiere.' },
+    { title: 'Fan army and fan clubs', desc: 'Fan clubs organised around one message each week.' },
+    { title: 'Episode clips and memes', desc: 'The contestant’s best moments out within hours of each episode.' },
+    { title: 'X trends on key days', desc: 'Hashtags for Judgement Days, big reveals and the finale.' },
+    { title: 'Media and paps pages', desc: 'Coverage on reality TV, media and paps pages the audience follows.' },
+    { title: 'Family and team coordination', desc: 'Every decision agreed with the family or manager holding the accounts.' },
+  ],
+  process: [
+    { title: 'Entry-day plan', desc: 'Profiles cleaned up, a content bank built, day-one posts and one hashtag ready.' },
+    { title: 'Fan army and fan clubs', desc: 'Fan clubs and pages briefed with one message a week and a posting plan.' },
+    { title: 'Episode clips and memes', desc: 'Each episode’s best moments turned into clips and memes, posted fast.' },
+    { title: 'X trends on key days', desc: 'Trends planned for Judgement Days, secret reveals and big weeks.' },
+    { title: 'Media, paps and family', desc: 'Media and paps page coverage, with the family or manager signing off anything sensitive.' },
+    { title: 'Finale push', desc: 'The biggest fan push of the season for the final week, then interviews after.' },
+  ],
+  whoFor: {
+    title: 'Who this is for',
+    items: ['Lock Upp contestants before entry', 'Families and managers of contestants inside', 'Contestants who want to join mid-season', 'Ex-contestants turning a season into a career'],
+  },
+  sections: [
+    {
+      id: 'experience',
+      eyebrow: 'Our Lock Upp experience',
+      title: 'Our Lock Upp experience',
+      paragraphs: [
+        'We have worked on Lock Upp since its first season: with Munawar Faruqui in Lock Upp Season 1, and on a Lock Upp Season 2 contestant campaign. We are one of the few agencies that has run Bigg Boss, Lock Upp and Rise & Fall campaigns, across contestants in Bigg Boss 17, 18, 19 and 20, and the Rise & Fall Season 2 winner.',
+        // TODO(Sid): Season 2 results block. Add cards to `items` below only with numbers you confirm
+        // (duration, meme pages, media page posts, trends + peak positions, interviews, how far the
+        // contestant went). Never add the contestant's name. Until then, no Season 2 numbers render.
+      ],
+      items: [
+        { title: 'Rise & Fall Season 2 winner', desc: 'The PR team behind the winner: 246 media and meme page posts and 73 news articles across 35+ outlets.', href: '/work/shehzad-poonawalla-rise-and-fall-winner' },
+        { title: 'Bigg Boss 18: 210K mentions', desc: 'One message across every fan club; #RajatIsTheBoss logged 210K mentions.', href: '/work/rajat-dalal-bigg-boss-18-pr-campaign' },
+        { title: 'Bigg Boss 19: trends at #1', desc: 'Weekly X trends, three of them #1 in India.', href: '/work/mridul-tiwari-bigg-boss-19-x-trends' },
+      ],
+    },
+    {
+      id: 'lock-upp-vs-bigg-boss',
+      eyebrow: 'Lock Upp vs Bigg Boss',
+      title: 'What changes in Lock Upp vs Bigg Boss',
+      paragraphs: [
+        `Netflix describes Lock Upp as a show where [fifteen celebrity inmates face judgement day in a new-age prison](${LOCK_UPP_SOURCE}), and a game of power and redemption decides who stays or goes. On Netflix’s episode guide, eliminations happen on Judgement Days, jailers critique the inmates, secrets are revealed for safety, and some weeks inmates or visitors get the power to save or sabotage others.`,
+        'For PR, that changes the work outside. Secrets and judgement put a contestant’s image on the line every week, so the response to a hard episode has to be calm, quick and consistent. Netflix’s show page doesn’t set out a public voting method, so we plan each season’s audience push around the rules the show announces.',
+        // TODO(Sid): once Netflix India officially publishes how the audience takes part in the next season, add it here with the source link.
+      ],
+      table: {
+        caption: 'Lock Upp vs Bigg Boss: what it means for a contestant’s team outside',
+        head: ['', 'Lock Upp', 'Bigg Boss'],
+        rows: [
+          ['Setting', 'A jail, with inmates and jailers', 'A house, with housemates'],
+          ['Eliminations', 'Judgement Days, with powers to save or sabotage', 'Weekly nominations and evictions'],
+          ['Pressure point', 'Secrets and confessions', 'Fights, alliances and tasks'],
+          ['What the team outside does', 'Fast, calm context after reveals; fan clubs on one message', 'Daily clips, fan clubs and nomination-week reminders'],
+        ],
+      },
+    },
+    {
+      id: 'when-to-start',
+      eyebrow: 'When to start',
+      title: 'When to start: before the season premiere',
+      paragraphs: [
+        'Contestants who start their outside team before entry get the strongest first week. Profiles, a content bank, fan pages and the first posts are ready when viewers look them up, instead of being built in a rush after the first episode.',
+        'We can also join mid-season. Read our [guide to preparing PR before entering a reality show](/blog/how-to-prepare-pr-before-entering-a-reality-show) for the full checklist.',
+      ],
+      checklist: [
+        'A trusted person holding the contestant’s accounts',
+        'Profiles with a clear bio and recent posts',
+        'Photos and clips ready for the content bank',
+        'Fan page admins identified and briefed',
+        'One hashtag fans can use all season',
+      ],
+    },
+  ],
+  proof: {
+    title: 'Why contestants choose PXR Infinity',
+    paragraphs: [
+      'Our results speak for us: the team behind a Rise & Fall winner, campaigns for contestants in Bigg Boss 17, 18, 19 and 20, Lock Upp campaigns in Season 1 and Season 2, and 63+ campaigns in all. We put a real team on the ground, post episode content daily, coordinate fan armies, report honestly, and never use fake engagement.',
+    ],
+    caseStudies: ['shehzad-poonawalla-rise-and-fall-winner', 'rajat-dalal-bigg-boss-18-pr-campaign', 'mridul-tiwari-bigg-boss-19-x-trends'],
+  },
+  pricing: {
+    title: 'What affects the cost of Lock Upp PR',
+    paragraphs: [
+      'There’s no fixed price. The quote depends on when you start (before entry needs profile prep and a content bank), how many weeks we cover, how many fan clubs, meme and media pages the plan needs, how many X trends, and whether you add interviews and appearances after the show. We share it after a short brief with the family or manager. See [pricing](/pricing).',
+    ],
+    rows: [
+      { scope: 'Full season', includes: 'Entry-day plan, fan clubs, episode content, trends, media, finale', range: PENDING_RANGE },
+      { scope: 'Mid-season join', includes: 'The same plan from the week we start', range: PENDING_RANGE },
+    ],
+  },
+  faqs: [
+    { q: 'What is PR in Lock Upp?', a: 'PR in Lock Upp is the team outside the show that runs a contestant’s accounts, fan clubs, episode clips, memes, X trends and media coverage while they’re inside and can’t post.' },
+    { q: 'Do Lock Upp contestants have PR teams?', a: 'Many do. Families or managers usually hire a PR team so the contestant’s accounts stay active and fans stay organised while they’re inside. That work is separate from the show’s own promotion.' },
+    { q: 'How does voting work in Lock Upp?', a: 'On Netflix’s episode guide, eliminations happen on Judgement Days, with jailers’ critiques and, in some weeks, inmates or visitors who can save or sabotage others. Netflix’s show page doesn’t set out a public voting method, so check the official announcements each season.' },
+    { q: 'How do I get a PR team for a Lock Upp contestant?', a: 'Contact us on WhatsApp or through the form on this page. We talk to the family or manager, agree the plan and who holds the accounts, and start with the entry-day setup.' },
+    { q: 'How early should a contestant hire PR?', a: 'Before the season premiere. Contestants who start their outside team before entry get the strongest first week. We can also join mid-season.' },
+    { q: 'Have you worked on Lock Upp before?', a: 'Yes. We have run campaigns for Lock Upp contestants in Season 1 and Season 2, alongside Bigg Boss 17–20 and Rise & Fall.' },
+    { q: 'Is it confidential?', a: 'Yes. We never name contestants we work with without permission.' },
+    { q: 'Can you promise a win?', a: 'No. Results depend on the show and how it runs. We commit to consistent, honest support outside the jail every day of the season.' },
+  ],
+  related: [
+    { title: 'Reality Show PR', desc: 'Our reality show PR agency hub.', href: '/services/reality-show-pr' },
+    { title: 'Bigg Boss PR', desc: 'Our full Bigg Boss playbook.', href: '/services/bigg-boss-pr' },
+    { title: 'Reality Show Contestant PR', desc: 'For contestants and families.', href: '/pr-for-reality-show-contestants' },
+  ],
+  updatedAt: '2026-12-08',
+  showLastUpdated: true,
+}
+
 export const week4SubServicePages: LandingPage[] = [
   twitterSpaces,
   momentMarketing,
@@ -948,4 +1085,5 @@ export const week4SubServicePages: LandingPage[] = [
   onlineReputationManagement,
   regionalBiggBoss,
   splitsvilla,
+  lockUpp,
 ]

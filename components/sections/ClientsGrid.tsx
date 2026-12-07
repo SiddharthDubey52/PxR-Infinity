@@ -97,7 +97,11 @@ export function ClientList() {
           Clients we’ve worked with
         </h2>
         <p className="mt-5 max-w-2xl text-lg text-muted" data-reveal>
-          63+ campaigns across Bigg Boss 17, 18, 19 and 20, Rise &amp; Fall, Lock Upp and Prime Video’s The Alliance — X trends, meme
+          63+ campaigns across Bigg Boss 17, 18, 19 and 20, Rise &amp; Fall,{' '}
+          <Link href="/services/reality-show-pr/lock-upp" className="font-semibold text-accent-light underline-offset-4 hover:underline">
+            Lock Upp
+          </Link>{' '}
+          and Prime Video’s The Alliance — X trends, meme
           pages, fan armies and voting campaigns.
         </p>
         <ul className="mt-12 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">

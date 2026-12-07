@@ -481,6 +481,7 @@ export const services: Service[] = [
       'Inside the house, contestants can’t defend themselves, explain context or ask for votes. Outside, narratives form in hours. As a reality show PR agency in India, we run reality show contestant promotion from the outside — so the story people hear is the right one.',
       'PXR Infinity runs season-long PR for Rise & Fall, Lock Upp, Splitsvilla, Roadies, Khatron Ke Khiladi and OTT reality formats like The Alliance. Our Rise and Fall PR and Lock Upp PR work covers fan club management, episode content, media and voting appeals, and we work with families and managers from before entry to the finale and beyond. (For Bigg Boss, see our dedicated Bigg Boss PR page.)',
     ],
+    introLinks: [{ label: 'Lock Upp PR for contestants', href: '/services/reality-show-pr/lock-upp' }],
     deliverables: [
       { title: 'Pre-entry setup', desc: 'Profile clean-up, social handover plan, fan page network and launch content.' },
       { title: 'Daily episode coverage', desc: 'Highlight clips, edits and memes from every episode, posted fast.' },
