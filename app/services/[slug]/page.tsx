@@ -12,6 +12,7 @@ import { ServiceCard } from '@/components/sections/HomeSections'
 import { WorkCard } from '@/components/sections/WorkCard'
 import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
+import { Rich } from '@/components/sections/LandingServicePage'
 import { getService, services } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
 import { getAllPosts } from '@/lib/blog'
@@ -146,7 +147,9 @@ export default async function ServicePage({ params }: Props) {
               {sec.paragraphs && (
                 <div className="max-w-3xl space-y-5 text-lg leading-relaxed text-[#d4d4e2]">
                   {sec.paragraphs.map((p, i) => (
-                    <p key={i}>{p}</p>
+                    <p key={i}>
+                      <Rich text={p} />
+                    </p>
                   ))}
                 </div>
               )}

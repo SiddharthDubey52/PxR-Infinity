@@ -3,6 +3,7 @@
  * which imports this list into `subServicePages` and the sitemap.
  */
 import type { LandingPage } from './landing-pages'
+import { whyChooseLandingSection } from './why-choose'
 
 const PENDING_RANGE = '' // TODO(Sid): replace with a confirmed ₹ range, e.g. '₹X – ₹Y'
 
@@ -723,6 +724,7 @@ const regionalBiggBoss: LandingPage = {
     paragraphs: [
       'Bigg Boss Telugu PR is the work done outside the house to support a contestant in the Telugu season: organising fan clubs, running X trends, getting the contestant’s moments onto Telugu meme and media pages, and keeping one clear message week after week. The same idea applies to Tamil, Kannada, Malayalam, Marathi and other regional seasons.',
       'The playbook is the one we use for [Bigg Boss PR](/services/bigg-boss-pr) in the Hindi season, rebuilt for each language. Regional audiences notice instantly when content is translated instead of written for them, so pages, creators and content are all chosen language first.',
+      'Regional seasons are part of our work as a [reality show PR agency](/services/reality-show-pr), with the same team that runs our Bigg Boss, Lock Upp and Rise & Fall campaigns.',
     ],
   },
   included: [
@@ -816,7 +818,7 @@ const regionalBiggBoss: LandingPage = {
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'One message across every fan club.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-08',
 }
 
 /* /services/reality-show-pr/splitsvilla */
@@ -900,6 +902,10 @@ const splitsvilla: LandingPage = {
         'A one-line answer to “who are you?”',
       ],
     },
+    whyChooseLandingSection(
+      '/services/reality-show-pr/splitsvilla',
+      'PXR Infinity is a results-led [reality show PR agency](/services/reality-show-pr): one of the few agencies that has run Bigg Boss, Lock Upp and Rise & Fall campaigns. Every result below links to the work behind it.',
+    ),
   ],
   proof: {
     title: 'Our reality show work',
@@ -935,7 +941,7 @@ const splitsvilla: LandingPage = {
     { title: 'Fan Club Management', desc: 'Organised fans for every moment.', href: '/services/celebrity-pr/fan-club-management' },
     { title: 'Instagram Promotion', desc: 'Grow after the show.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-08',
   showLastUpdated: true,
 }
 

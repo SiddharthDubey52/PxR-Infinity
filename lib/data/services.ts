@@ -8,6 +8,7 @@
 
 import { trendTable } from './trends'
 import { stats } from './home'
+import { whyChooseServiceSection } from './why-choose'
 
 // Same value as the homepage "Trends run on X" stat
 const trendStat = (() => {
@@ -438,6 +439,10 @@ export const services: Service[] = [
           { label: 'X trends', title: 'X Trends for Reality Show Contestants', desc: 'A week-by-week trend calendar for a season.', href: '/blog/x-trends-for-reality-show-contestants' },
         ],
       },
+      whyChooseServiceSection(
+        '/services/bigg-boss-pr',
+        'PXR Infinity is a results-led [reality show PR agency](/services/reality-show-pr), and one of the few agencies that has run Bigg Boss, Lock Upp and Rise & Fall campaigns. Every result below links to the work behind it.',
+      ),
       {
         // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
         id: 'cost',
@@ -461,7 +466,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-08',
     showLastUpdated: true,
   },
   {
@@ -527,6 +532,24 @@ export const services: Service[] = [
         ],
       },
       {
+        id: 'shows',
+        eyebrow: 'Reality show PR by show',
+        title: 'Reality show PR for every show',
+        paragraphs: ['Each show has its own rhythm, so each has its own page. Pick the show your contestant is on.'],
+        items: [
+          { label: 'Bigg Boss', title: 'Bigg Boss PR', desc: 'Contestant PR from entry day to finale, for Bigg Boss 17 to 20.', href: '/services/bigg-boss-pr' },
+          { label: 'Lock Upp', title: 'Lock Upp PR', desc: 'Contestant PR for Lock Upp’s jail format, in Season 1 and Season 2.', href: '/services/reality-show-pr/lock-upp' },
+          { label: 'Splitsvilla', title: 'Splitsvilla contestant PR', desc: 'Profiles, fan pages and trends for a dating reality show.', href: '/services/reality-show-pr/splitsvilla' },
+          { label: 'Rise & Fall', title: 'Rise & Fall Season 2 winner', desc: 'The season-long campaign behind the winner: the case study.', href: '/work/shehzad-poonawalla-rise-and-fall-winner' },
+          { label: 'Regional', title: 'Regional Bigg Boss PR', desc: 'Bigg Boss Telugu, Tamil and other regional seasons, in the audience’s language.', href: '/services/reality-show-pr/regional-bigg-boss' },
+          { label: 'Contestants & families', title: 'Reality show contestant PR', desc: 'What we do for contestants and their families, on any show.', href: '/pr-for-reality-show-contestants' },
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/reality-show-pr',
+        'PXR Infinity is a results-led reality show PR agency: one of the few agencies that has run Bigg Boss, Lock Upp and Rise & Fall campaigns, and the team behind a Rise & Fall winner. Every result below links to the work behind it.',
+      ),
+      {
         // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
         id: 'cost',
         eyebrow: 'Cost',
@@ -549,7 +572,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-08',
     showLastUpdated: true,
   },
   {

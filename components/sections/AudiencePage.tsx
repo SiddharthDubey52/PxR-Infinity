@@ -93,7 +93,9 @@ export async function AudiencePage({ slug }: { slug: string }) {
             </h2>
             <div className="mt-6 space-y-5 text-lg leading-relaxed text-[#d4d4e2]">
               {s.paragraphs.map((p, j) => (
-                <p key={j}>{p}</p>
+                <p key={j}>
+                  <Rich text={p} />
+                </p>
               ))}
             </div>
           </div>

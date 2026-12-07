@@ -1,4 +1,5 @@
 import type { Faq } from './services'
+import { whyChooseAudienceSection } from './why-choose'
 
 /**
  * "WHO WE WORK WITH" pages — one per audience, at /<slug>.
@@ -384,6 +385,10 @@ export const audiences: Audience[] = [
           'We don’t go after other contestants or their families. We don’t use fake accounts or fake votes. And we don’t promise a win. Our job is to make sure the people who like your contestant can see them, understand them and support them properly.',
         ],
       },
+      whyChooseAudienceSection(
+        '/pr-for-reality-show-contestants',
+        'PXR Infinity is a results-led [reality show PR agency](/services/reality-show-pr), and one of the few agencies that has run Bigg Boss, Lock Upp and Rise & Fall campaigns.',
+      ),
       {
         // TODO(Sid): add confirmed ₹ ranges here only if you want them public. No figures until then.
         title: 'What affects the cost of contestant PR',
@@ -407,7 +412,7 @@ export const audiences: Audience[] = [
       { q: 'What should a contestant’s family post on entry day?', a: 'A warm announcement on the contestant’s own accounts, a few photos from their life, and one hashtag fans can use all season. We prepare these before entry so nothing is rushed on the day.' },
       { q: 'How do you handle a bad clip of a contestant?', a: 'We share the full context quickly: what happened before and after, and the contestant’s own past words where relevant. Fan clubs get one calm response line, and we never attack other contestants or their families.' },
     ],
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-08',
     showLastUpdated: true,
   },
 ]
