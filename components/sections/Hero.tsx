@@ -1,4 +1,5 @@
 import { Fragment, type CSSProperties } from 'react'
+import Link from 'next/link'
 import { HeroParticles } from '@/components/motion/HeroParticles'
 import { MouseParallax } from '@/components/motion/MouseParallax'
 import { Counter } from '@/components/motion/Counter'
@@ -84,6 +85,12 @@ export function Hero() {
             <WhatsAppButton label="WhatsApp Us" />
           </div>
         </div>
+
+        <p data-hero-fade style={{ '--d': '620ms' } as CSSProperties} className="mt-6 max-w-2xl text-base text-muted">
+          <Link href="/work" className="font-semibold text-accent-light underline-offset-4 hover:underline">
+            Results-led PR for reality show contestants, celebrities and brands. Rise &amp; Fall S2 winner, Bigg Boss 17–20, Lock Upp S1–S2.
+          </Link>
+        </p>
 
         <dl
           data-hero-fade

@@ -13,7 +13,8 @@ export const WHY_CHOOSE_TITLE = 'Why contestants and celebrities choose PXR Infi
 
 type Fact = { label: string; title: string; desc: string; href: string }
 
-const facts: Fact[] = [
+/** The track record, also listed on /about */
+export const trackRecord: Fact[] = [
   {
     label: 'Rise & Fall',
     title: 'The PR team behind Rise & Fall Season 2’s winner',
@@ -61,7 +62,7 @@ const howWeWork = [
 ]
 
 /** Facts for a page, never linking a page to itself (self-links point to /work instead). */
-const factsFor = (path: string) => facts.map((f) => (f.href === path ? { ...f, href: '/work' } : f))
+const factsFor = (path: string) => trackRecord.map((f) => (f.href === path ? { ...f, href: '/work' } : f))
 
 /** For service pages in lib/data/services.ts */
 export function whyChooseServiceSection(path: string, lead: string): ServiceSection {

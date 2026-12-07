@@ -102,7 +102,13 @@ export const services: Service[] = [
     ],
     related: ['celebrity-pr', 'crisis-pr-reputation-management', 'personal-branding'],
     relatedPosts: ['how-to-get-media-coverage-in-india', 'what-is-digital-pr', 'pr-agency-charges-in-india'],
-    updatedAt: '2026-11-25',
+    sections: [
+      whyChooseServiceSection(
+        '/services/pr-media-coverage',
+        'PXR Infinity is a results-led PR agency in India: we measure media coverage in articles, posts and outlets, not adjectives. For the Rise & Fall Season 2 winner alone, that meant 73 news articles across 35+ outlets. Every result below links to the work behind it.',
+      ),
+    ],
+    updatedAt: '2026-12-08',
   },
   {
     slug: 'meme-marketing',
@@ -324,7 +330,13 @@ export const services: Service[] = [
     ],
     related: ['personal-branding', 'x-twitter-trends', 'crisis-pr-reputation-management'],
     relatedPosts: ['celebrity-pr-cost-india', 'how-x-trends-are-created-for-celebrities', 'crisis-pr-guide-for-indian-celebrities'],
-    updatedAt: '2026-11-25',
+    sections: [
+      whyChooseServiceSection(
+        '/services/celebrity-pr',
+        'PXR Infinity is a results-led celebrity PR agency for actors, TV stars and reality show names. Our results speak for us, and every one below links to the work behind it.',
+      ),
+    ],
+    updatedAt: '2026-12-08',
   },
   {
     slug: 'bigg-boss-pr',

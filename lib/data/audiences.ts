@@ -83,6 +83,10 @@ export const audiences: Audience[] = [
           'We share a quote after a short call, once we know what’s coming up for you.',
         ],
       },
+      whyChooseAudienceSection(
+        '/pr-for-tv-actors',
+        'PXR Infinity is a results-led [celebrity PR agency](/services/celebrity-pr). A lot of our work is with TV actors on reality shows, where results are public and easy to check.',
+      ),
     ],
     // TODO(Sid): no published case study for a TV actor yet. Add one here (caseStudies) when it’s ready; never invent proof.
     services: ['celebrity-pr', 'pr-media-coverage', 'social-media-management', 'reality-show-pr'],
@@ -99,7 +103,7 @@ export const audiences: Audience[] = [
       { q: 'How early should PR start before a new show?', a: 'About a month before launch is ideal. That gives time to update your profiles, line up first interviews and get fan pages ready before the first episode airs.' },
       { q: 'Can PR help a TV actor move to OTT or films?', a: 'PR can’t get you cast, but it helps. When casting teams look you up, recent coverage and an active following make a difference, and we plan your announcement so the right portals and pages carry it.' },
     ],
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-08',
     showLastUpdated: true,
   },
   {

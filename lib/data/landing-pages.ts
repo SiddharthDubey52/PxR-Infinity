@@ -15,6 +15,7 @@
 
 import type { Faq } from './services'
 import { week4SubServicePages } from './landing-subpages'
+import { whyChooseLandingSection } from './why-choose'
 
 export type LandingSection = {
   id: string
@@ -825,6 +826,10 @@ const papsPagePromotion: LandingPage = {
         'Ask for the original clips so you can post them yourself',
       ],
     },
+    whyChooseLandingSection(
+      '/services/pr-media-coverage/paps-page-promotion',
+      'Paps page promotion is part of our work as a results-led [PR agency in India](/services/pr-media-coverage). Every result below links to the work behind it.',
+    ),
   ],
   proof: {
     title: 'Paps coverage we’ve run',
@@ -886,7 +891,7 @@ const papsPagePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Celebrity PR', desc: 'Long-term image and media for public figures.', href: '/services/celebrity-pr' },
   ],
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-08',
   showLastUpdated: true,
 }
 

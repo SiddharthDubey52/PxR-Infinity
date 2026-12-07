@@ -9,6 +9,7 @@ import Link from 'next/link'
 import { Icon } from '@/components/ui/Icon'
 import { stats, platforms } from '@/lib/data/home'
 import { pageMetadata } from '@/lib/seo'
+import { trackRecord } from '@/lib/data/why-choose'
 
 export const metadata: Metadata = pageMetadata({
   title: 'About PXR Infinity | PR and Meme Marketing Agency',
@@ -116,6 +117,24 @@ export default function AboutPage() {
             </div>
           ))}
         </dl>
+      </section>
+
+      {/* Track record */}
+      <section className="py-24 sm:py-32" aria-labelledby="track-record-title">
+        <div className="container-x">
+          <SectionHeading eyebrow="Our results speak for us" title={<span id="track-record-title">Track record</span>} />
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {trackRecord.map((f, i) => (
+              <li key={f.title} data-reveal style={{ '--d': `${(i % 3) * 80}ms` } as CSSProperties}>
+                <Link href={f.href} className="card spotlight group flex h-full flex-col p-7 transition hover:border-accent/50">
+                  <span className="text-sm text-accent-light">{f.label}</span>
+                  <span className="mt-2 text-lg font-semibold group-hover:text-accent-light">{f.title}</span>
+                  <span className="mt-3 text-muted">{f.desc}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* Values */}
