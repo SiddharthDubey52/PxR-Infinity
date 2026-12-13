@@ -1,5 +1,5 @@
 /**
- * "Why contestants and celebrities choose PXR Infinity" — the proof section shown on each PR
+ * "Why contestants, celebrities and brands choose PXR Infinity" — the proof section shown on each PR
  * owner page (Part C2). Every fact here is already published on the site and links to its source.
  *
  * Rules: results as facts, never adjectives. No "India's #1", no flat "best PR agency" claim and no
@@ -9,7 +9,7 @@
 import type { ServiceSection } from './services'
 import type { LandingSection } from './landing-pages'
 
-export const WHY_CHOOSE_TITLE = 'Why contestants and celebrities choose PXR Infinity'
+export const WHY_CHOOSE_TITLE = 'Why contestants, celebrities and brands choose PXR Infinity'
 
 type Fact = { label: string; title: string; desc: string; href: string }
 
@@ -44,6 +44,12 @@ export const trackRecord: Fact[] = [
     title: 'Rajat Dalal: 210K mentions',
     desc: '#RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025.',
     href: '/work/rajat-dalal-bigg-boss-18-pr-campaign',
+  },
+  {
+    label: 'Prime Video',
+    title: 'The Alliance: a #1 finale-day trend in India',
+    desc: 'An X campaign across all 42 daily episodes of Prime Video’s The Alliance.',
+    href: '/work/the-alliance-prime-video-x-campaign',
   },
   {
     label: 'Track record',
@@ -90,12 +96,12 @@ export function whyChooseLandingSection(path: string, lead: string): LandingSect
 /** For audience pages in lib/data/audiences.ts (paragraphs only, links inline) */
 export function whyChooseAudienceSection(path: string, lead: string): { title: string; paragraphs: string[] } {
   const linked = factsFor(path)
-  const [riseFall, biggBoss, lockUpp, mridul, rajat, total] = linked
+  const [riseFall, biggBoss, lockUpp, mridul, rajat, alliance, total] = linked
   return {
     title: WHY_CHOOSE_TITLE,
     paragraphs: [
       lead,
-      `Our results speak for us: [the PR team behind Rise & Fall Season 2’s winner](${riseFall.href}), [campaigns for contestants in Bigg Boss 17, 18, 19 and 20](${biggBoss.href}), [Lock Upp campaigns in Season 1 and Season 2](${lockUpp.href}), [Mridul Tiwari’s X trends at #1 in India](${mridul.href}) and [Rajat Dalal’s 210K mentions](${rajat.href}), across [63+ campaigns](${total.href}).`,
+      `Our results speak for us: [the PR team behind Rise & Fall Season 2’s winner](${riseFall.href}), [campaigns for contestants in Bigg Boss 17, 18, 19 and 20](${biggBoss.href}), [Lock Upp campaigns in Season 1 and Season 2](${lockUpp.href}), [Mridul Tiwari’s X trends at #1 in India](${mridul.href}), [Rajat Dalal’s 210K mentions](${rajat.href}) and [a #1 finale-day trend for Prime Video’s The Alliance](${alliance.href}), across [63+ campaigns](${total.href}).`,
       `How we work: ${howWeWork.join('; ').replace(/^./, (c) => c.toLowerCase())}.`,
     ],
   }

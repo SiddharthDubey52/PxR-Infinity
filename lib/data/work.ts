@@ -274,7 +274,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'mridul-tiwari-bigg-boss-19-x-trends',
     title: 'A Bigg Boss X trend campaign for Mridul Tiwari, one message a week',
-    metaTitle: 'Mridul Tiwari Bigg Boss 19 X Trends Case Study | PXR Infinity',
+    metaTitle: 'Bigg Boss 19 PR Campaign: Mridul Tiwari | PXR Infinity',
     metaDescription:
       'Bigg Boss X trend campaign case study: weekly trends for Mridul Tiwari in Bigg Boss 19, including BIGGBOSS USE MRIDUL — 187.9K+ posts and #1 in India.',
     mainKeyword: 'Bigg Boss X trend campaign',
@@ -337,7 +337,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     gallery: [],
     datePublished: '2026-11-25',
-    updatedAt: '2026-11-25',
+    updatedAt: '2026-12-13',
   },
 
   /* ---------------- Drafts: noindex, not in sitemap or lists until filled in ---------------- */

@@ -315,7 +315,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <CtaSection defaultService={page.parent?.name} title={<>Let’s plan your {page.name.toLowerCase()} campaign.</>} />
+      <CtaSection defaultService={page.parent?.name} title={<>Let’s plan your {page.ctaName ?? page.name.toLowerCase()} campaign.</>} />
     </>
   )
 }

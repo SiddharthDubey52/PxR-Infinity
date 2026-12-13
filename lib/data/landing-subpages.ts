@@ -12,6 +12,7 @@ const twitterSpaces: LandingPage = {
   path: '/services/x-twitter-trends/twitter-spaces',
   parent: { name: 'X / Twitter Trends', path: '/services/x-twitter-trends' },
   name: 'Twitter Spaces',
+  ctaName: 'Twitter Spaces',
   icon: 'Users',
   metaTitle: 'Twitter Spaces Promotion and Hosting',
   metaDescription:
@@ -148,6 +149,7 @@ const momentMarketing: LandingPage = {
     paragraphs: [
       'Moment marketing is when a brand reacts to something people are already talking about, like a cricket match, a film release, a viral clip or a festival, with content made for that moment. Because people are already paying attention, a good topical post gets seen and shared far more than a normal ad.',
       'It’s one part of what we do as a [meme marketing agency in India](/services/meme-marketing). The difference is speed: a full meme campaign is planned weeks ahead, while moment marketing often goes from idea to live in hours.',
+      'The best topical posts then go out on pages from our [meme page network](/network), so they reach people beyond your own followers while the moment is still hot.',
     ],
   },
   included: [
@@ -240,7 +242,8 @@ const momentMarketing: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Push your best posts on the right pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-13',
+  showLastUpdated: true,
 }
 
 /* /services/movie-web-series-promotion/trailer-promotion */
@@ -711,6 +714,7 @@ const regionalBiggBoss: LandingPage = {
   path: '/services/reality-show-pr/regional-bigg-boss',
   parent: { name: 'Reality Show PR', path: '/services/reality-show-pr' },
   name: 'Regional Bigg Boss PR',
+  ctaName: 'regional Bigg Boss PR',
   icon: 'Tv',
   metaTitle: 'Bigg Boss Telugu PR and Regional Seasons',
   metaDescription:
@@ -809,6 +813,7 @@ const regionalBiggBoss: LandingPage = {
   faqs: [
     { q: 'Do you handle Bigg Boss Telugu PR?', a: 'Yes. We plan Telugu-season campaigns with Telugu pages, creators, hashtags and content written in Telugu.' },
     { q: 'What about Bigg Boss Tamil PR?', a: 'Yes, the same approach, planned separately for the Tamil audience and its own pages and media.' },
+    { q: 'What does a Bigg Boss Tamil PR team do?', a: 'It runs the contestant’s accounts in Tamil, organises Tamil fan clubs around one weekly message, places episode moments on Tamil meme and media pages, and plans Tamil hashtags for nominations, big tasks and the finale.' },
     { q: 'Can you join mid-season?', a: 'Yes. It’s better to start before entry, but we can join at any point.' },
     { q: 'Who do you work with while the contestant is inside?', a: 'The family, manager or the trusted person holding the accounts. Every decision is agreed with them.' },
     { q: 'Can you promise a win?', a: 'No. Results depend on the show and the public vote. We commit to consistent, honest support outside the house.' },
@@ -818,7 +823,8 @@ const regionalBiggBoss: LandingPage = {
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'One message across every fan club.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-12-08',
+  updatedAt: '2026-12-13',
+  showLastUpdated: true,
 }
 
 /* /services/reality-show-pr/splitsvilla */
@@ -826,6 +832,7 @@ const splitsvilla: LandingPage = {
   path: '/services/reality-show-pr/splitsvilla',
   parent: { name: 'Reality Show PR', path: '/services/reality-show-pr' },
   name: 'Splitsvilla PR',
+  ctaName: 'Splitsvilla PR',
   icon: 'Star',
   metaTitle: 'Splitsvilla Contestant PR',
   metaDescription:
@@ -935,13 +942,14 @@ const splitsvilla: LandingPage = {
     { q: 'What should I post before Splitsvilla airs?', a: 'A clear bio, recent photos that show your personality, and a few posts that answer “who is this?” for new viewers. Keep it real; viewers can tell when it isn’t.' },
     { q: 'Can you work with a Splitsvilla couple?', a: 'Yes, if both contestants and their teams agree. We plan joint content around the couple’s moments while keeping each person’s own profile strong.' },
     { q: 'Can you help after I’m eliminated?', a: 'Yes. Interest often peaks right after an exit. We line up interviews, a steady posting rhythm and collabs so the attention turns into followers who stay.' },
+    { q: 'How do I get on Splitsvilla as a contestant?', a: 'Through the show’s official casting calls and auditions, announced by the channel and its production team. Our guide covers what casting teams look for and how to prepare your profiles.', cta: { label: 'Read: how to get into Bigg Boss or Splitsvilla', href: '/blog/how-to-get-into-bigg-boss-or-splitsvilla' } },
   ],
   related: [
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'Organised fans for every moment.', href: '/services/celebrity-pr/fan-club-management' },
     { title: 'Instagram Promotion', desc: 'Grow after the show.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-08',
+  updatedAt: '2026-12-13',
   showLastUpdated: true,
 }
 
@@ -956,6 +964,7 @@ const lockUpp: LandingPage = {
   path: '/services/reality-show-pr/lock-upp',
   parent: { name: 'Reality Show PR', path: '/services/reality-show-pr' },
   name: 'Lock Upp PR',
+  ctaName: 'Lock Upp PR',
   icon: 'Star',
   metaTitle: 'Lock Upp PR Agency for Contestants',
   metaDescription:

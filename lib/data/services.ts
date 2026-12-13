@@ -72,10 +72,11 @@ export const services: Service[] = [
     h1: 'PR agency in India for media coverage, digital PR and press releases',
     metaTitle: 'PR Agency in India for Media Coverage',
     metaDescription:
-      'PR agency in India for brands, celebrities and creators: digital PR, media coverage services, press release distribution and paps page coverage.',
+      'PR agency in India for brands, celebrities and creators: media coverage, press releases and paps pages. 73 news articles for one Rise & Fall winner.',
     mainKeyword: 'PR agency in India',
     serviceType: 'Public relations',
     intro: [
+      'PXR Infinity is a public relations agency in India that gets brands, celebrities, creators and reality show contestants covered on news portals, entertainment websites and paparazzi pages. We find the story, place it, and send you a report with every live link.',
       'Coverage is still the fastest way to build trust. As a PR agency in India working across news, entertainment and social media, we make sure that when someone Googles you, what they find is strong, recent and on-message — because that decides whether they buy, book or follow.',
       'PXR Infinity is a digital PR agency in India. We plan and place stories across digital news portals, entertainment websites and high-reach paparazzi pages, and handle press release distribution in India — all timed with your launch, release, announcement or milestone, so every article does a job.',
     ],
@@ -99,6 +100,10 @@ export const services: Service[] = [
       { q: 'Which publications can you get me featured in?', a: 'It depends on your story, timing and budget. After the brief we share a media list with options across news, business and entertainment portals and paps pages, so you know where you will appear before you commit.' },
       { q: 'Do you handle press release distribution in India?', a: 'Yes. We write the release, send it to the right national, regional and entertainment desks, and follow up. You get every live link in your coverage report.' },
       { q: 'Is the coverage paid or earned?', a: 'We do both. Some placements are earned through pitching, others are sponsored features. We are always transparent about which is which in your plan.' },
+      { q: 'What PR services in India do you offer?', a: 'Story angles and press releases, press release distribution, news article publishing on digital portals, entertainment features and interviews, paps page coverage, and a coverage report with every link. Most plans mix earned and sponsored placements.' },
+      { q: 'Are you an online PR agency or a traditional one?', a: 'Mostly online. As a digital PR agency in India, most of our coverage lives on news portals, entertainment websites and social media pages, because that is where people search and scroll. We plan print or TV only when the story calls for it.' },
+      { q: 'What affects the price of a PR plan?', a: 'It depends on the number of placements, the outlets, whether coverage is earned or sponsored, and whether it is a one-off launch or a monthly retainer. Our guide to PR agency cost in India explains each factor.', cta: { label: 'Read: PR agency cost in India', href: '/blog/pr-agency-charges-in-india' } },
+      { q: 'Do you have PR packages?', a: 'We build each plan around your story and dates rather than a fixed package, then share the scope and quote after a short brief. See our packages page for how plans are usually put together.', cta: { label: 'See packages', href: '/pricing' } },
     ],
     related: ['celebrity-pr', 'crisis-pr-reputation-management', 'personal-branding'],
     relatedPosts: ['how-to-get-media-coverage-in-india', 'what-is-digital-pr', 'pr-agency-charges-in-india'],
@@ -107,8 +112,54 @@ export const services: Service[] = [
         '/services/pr-media-coverage',
         'PXR Infinity is a results-led PR agency in India: we measure media coverage in articles, posts and outlets, not adjectives. For the Rise & Fall Season 2 winner alone, that meant 73 news articles across 35+ outlets. Every result below links to the work behind it.',
       ),
+      {
+        id: 'pr-firm',
+        eyebrow: 'What you get from a PR firm',
+        title: 'Media coverage services, from story to live link',
+        paragraphs: [
+          'A good PR firm in India does three things: finds the angle an editor or page admin will actually use, gets it published where your audience reads, and shows you the proof. Our media coverage services cover national, regional, business and entertainment portals, plus the paparazzi and entertainment pages that carry a story on Instagram.',
+          'We also offer news article publishing services for sponsored features, and we always tell you which placements are earned and which are paid. For a launch or announcement, start with [press release distribution](/services/pr-media-coverage/press-release-distribution); for appearances and events, [paps page promotion](/services/pr-media-coverage/paps-page-promotion); for a young company, our page on [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
+        ],
+      },
+      {
+        // TODO(Sid): add "Starting from ₹…" here only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of PR and media coverage',
+        paragraphs: [
+          'There is no fixed price, because two PR plans can need very different work. These are the things that change the quote. We share it after a short brief.',
+        ],
+        table: {
+          caption: 'What affects the cost of PR and media coverage',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Number of placements', 'Five articles around a launch is a different plan from a monthly run of coverage.'],
+            ['Outlets', 'National news, business portals, entertainment sites and regional outlets each work differently.'],
+            ['Earned or sponsored', 'Earned coverage takes pitching time; sponsored features have a fixed cost per outlet.'],
+            ['Content', 'Press releases, interviews, features and paps coverage each need their own writing and coordination.'],
+            ['Languages', 'Hindi, English and regional versions go to different desks.'],
+            ['One-off or retainer', 'A single launch versus steady coverage every month.'],
+          ],
+        },
+      },
+      {
+        id: 'pr-guides',
+        eyebrow: 'Guides',
+        title: 'PR agency guides from our team',
+        items: [
+          { label: 'Basics', title: 'PR Agency Meaning: What a PR Agency Does', desc: 'What a PR agency is, what it does day to day, and when you need one.', href: '/blog/pr-agency-meaning' },
+          { label: 'Choosing', title: 'How to Choose a PR Agency in India', desc: 'A step-by-step way to compare agencies, with red flags.', href: '/blog/how-to-choose-a-pr-agency-in-india' },
+          { label: 'Cost', title: 'PR Agency Cost in India', desc: 'What drives the price of a PR plan.', href: '/blog/pr-agency-charges-in-india' },
+          { label: 'Checklist', title: 'Questions to Ask a PR Agency', desc: 'What to ask before you sign.', href: '/blog/questions-to-ask-a-pr-agency' },
+          { label: 'Coverage', title: 'How to Get Media Coverage in India', desc: 'How stories get picked up, and what editors want.', href: '/blog/how-to-get-media-coverage-in-india' },
+          { label: 'Digital PR', title: 'What Is Digital PR?', desc: 'PR for search, portals and social.', href: '/blog/what-is-digital-pr' },
+          { label: 'Compare', title: 'PR vs Advertising', desc: 'Which one your brand needs, and when.', href: '/blog/pr-vs-advertising' },
+          { label: 'Models', title: 'PR Retainer vs Project', desc: 'Monthly or one-off: which fits.', href: '/blog/pr-retainer-vs-project' },
+        ],
+      },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'meme-marketing',
@@ -123,6 +174,7 @@ export const services: Service[] = [
     mainKeyword: 'meme marketing agency in India',
     serviceType: 'Meme marketing',
     intro: [
+      'Meme marketing is getting your brand, film or launch into the memes people already share, through original memes posted on the meme pages your audience follows. PXR Infinity runs meme marketing services across a network of 25,000+ meme pages in Hindi, English and regional languages.',
       'Indians spend hours a day on meme pages. That is where culture moves first — and where ads are skipped fastest. As a meme marketing agency in India, we put your brand inside the content people already love, in a language they already speak.',
       'Our meme marketing company handles everything: we write the memes, pick the right pages for your audience — Hindi, English and regional — and run Instagram meme page promotion with scheduled posting across pages, so your campaign reaches audiences together. Funny when it should be, sharp when it needs to be, and always on-brand.',
     ],
@@ -147,10 +199,81 @@ export const services: Service[] = [
       { q: 'Will memes hurt a premium brand image?', a: 'Not if done right. We agree on tone and boundaries first, and premium brands often use clever, self-aware humour rather than slapstick. You approve every creative before it goes live.' },
       { q: 'How do you choose meme pages?', a: 'By audience fit, engagement quality and past performance — not just follower count. We filter out pages with fake or inactive audiences.' },
       { q: 'Do you do regional meme marketing?', a: 'Yes. Alongside Hindi and English pages, we run regional meme marketing on pages for specific languages and states, including Punjabi pages.' },
+      { q: 'What does a meme marketing agency do?', a: 'It plans what your brand should joke about and what it should never touch, writes original memes, picks meme pages whose followers match your customers, schedules the posts in waves and reports reach, shares and comments page by page.' },
+      { q: 'Is meme marketing only for Gen Z brands?', a: 'No. Gen Z spends the most time on meme pages, so brands that want them start here, but pages for parents, cricket fans, office workers, students and regional audiences reach very different people.' },
+      { q: 'Can meme marketing make a brand go viral?', a: 'It can make a campaign spread much faster than an ad, because people share memes with friends. No honest agency can promise a post will go viral; we plan for reach across many pages instead of betting on one.' },
+      { q: 'Do you make memes for movies and web series?', a: 'Yes. Meme marketing for movies uses scenes, dialogues and characters from the assets you approve, posted around the teaser, trailer, songs and release week.' },
     ],
     related: ['x-twitter-trends', 'influencer-marketing', 'brand-launch-campaigns'],
     relatedPosts: ['how-much-does-meme-marketing-cost-in-india', 'what-is-meme-marketing-in-india', 'meme-marketing-examples-india'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'for-brands-and-movies',
+        eyebrow: 'What we run',
+        title: 'Meme marketing for brands, movies and launches',
+        paragraphs: [
+          'Meme marketing for brands works when the joke is about your customer’s life, not about your product. We find the everyday moment your product fits into, write memes around it and place them on pages your buyers already follow. That is how D2C brands, apps and startups get noticed without feeling like an ad.',
+          'Meme marketing for movies starts from the film itself: a dialogue people can use, a reaction shot, a character everyone recognises. We plan memes around the teaser, trailer and release week, and our [movie promotion agency](/services/movie-web-series-promotion) team can add X trends and creators around them.',
+          'As a meme campaign agency, we also run single bursts: a launch day, a sale, a match day. For a fast reaction to something the internet is talking about right now, see [moment marketing](/services/meme-marketing/moment-marketing). To place one post or reel on chosen pages, see [meme page promotion](/services/meme-marketing/meme-page-promotion).',
+        ],
+      },
+      {
+        id: 'viral-gen-z',
+        eyebrow: 'Viral and Gen Z marketing',
+        title: 'A viral marketing agency in India that plans for reach',
+        paragraphs: [
+          'Brands often ask us for a viral marketing agency in India when what they need is reach that spreads. Memes spread because people share them with friends, in DMs and group chats. We don’t promise a viral post; we plan for many posts on many pages in the same few days, so the campaign has more than one chance to take off.',
+          'Gen Z marketing in India happens on meme pages, reels and X more than anywhere else, so we write for those formats first. Our [meme page network](/network) lets us pick pages by audience, language and niche, from college and gaming pages to regional and cricket pages.',
+          // TODO(Sid): add the city line only if you confirm it: "We work with clients in Mumbai, Delhi and across India."
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/meme-marketing',
+        'PXR Infinity is a results-led meme marketing company in India. For one reality show contestant on Rise & Fall Season 2, our campaign ran on 450+ meme pages and 143 media page posts; across our work we have built a [network of 25,000+ meme pages](/network). Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of meme marketing',
+        paragraphs: [
+          'There is no fixed price. These are the things that change the quote; our guide on [meme marketing cost in India](/blog/how-much-does-meme-marketing-cost-in-india) explains each one.',
+        ],
+        table: {
+          caption: 'What affects the cost of meme marketing',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Number of pages', 'Ten pages for one post is a different plan from a hundred pages across a month.'],
+            ['Page size and niche', 'Larger pages and specialist niches cost more per post.'],
+            ['Who makes the memes', 'Original memes and reels written by us, or your own creative posted as-is.'],
+            ['Format', 'Static memes, carousels and reels each take different work.'],
+            ['Languages', 'Regional pages and regional writing for each language.'],
+            ['Duration', 'A single burst versus waves over weeks.'],
+          ],
+        },
+      },
+      {
+        id: 'meme-guides',
+        eyebrow: 'Guides',
+        title: 'Meme marketing guides from our team',
+        items: [
+          { label: 'Sub-service', title: 'Meme Page Promotion', desc: 'Your post or reel on the pages your audience follows.', href: '/services/meme-marketing/meme-page-promotion' },
+          { label: 'Sub-service', title: 'Moment Marketing', desc: 'Topical memes and real-time posts.', href: '/services/meme-marketing/moment-marketing' },
+          { label: 'Network', title: 'Our Meme Page Network', desc: '25,000+ pages by niche, language and region.', href: '/network' },
+          { label: 'Basics', title: 'What Is Meme Marketing?', desc: 'How it works in India, simply explained.', href: '/blog/what-is-meme-marketing-in-india' },
+          { label: 'Cost', title: 'How Much Does Meme Marketing Cost in India?', desc: 'What drives the price.', href: '/blog/how-much-does-meme-marketing-cost-in-india' },
+          { label: 'Examples', title: 'Meme Marketing Examples from India', desc: 'Formats and campaigns that worked.', href: '/blog/meme-marketing-examples-india' },
+          { label: 'Formats', title: 'Meme Formats That Work for Indian Brands', desc: 'Templates and when to use each.', href: '/blog/meme-formats-for-indian-brands' },
+          { label: 'Regional', title: 'Regional Meme Pages in India', desc: 'Reaching audiences in their language.', href: '/blog/regional-meme-pages-india' },
+          { label: 'ROI', title: 'Meme Marketing ROI', desc: 'How to measure what memes do.', href: '/blog/meme-marketing-roi-india' },
+          { label: 'Brief', title: 'Meme Marketing Brief Template', desc: 'What to send an agency or page.', href: '/blog/meme-marketing-brief-template' },
+          { label: 'Mistakes', title: 'Meme Marketing Mistakes', desc: 'What brands get wrong, and fixes.', href: '/blog/meme-marketing-mistakes' },
+          { label: 'Hinglish', title: 'Viral Marketing Kya Hai?', desc: 'Viral marketing, simple Hinglish mein.', href: '/blog/viral-marketing-kya-hai' },
+        ],
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'x-twitter-trends',
@@ -165,6 +288,7 @@ export const services: Service[] = [
     mainKeyword: 'Twitter trend agency India',
     serviceType: 'Social media trend campaigns',
     intro: [
+      `PXR Infinity is an X trends agency in India: we plan the hashtag, brief real fan communities and run the push live, so your launch, release or contestant reaches the trending list. We have run ${trendStat} trends on X, and three trends for one Bigg Boss 19 contestant reached #1 in India.`,
       'When a hashtag hits the trending list, fans, media and the algorithm all notice, and journalists often write about what’s trending. As a Twitter trend agency in India, we’ve run 650+ trends on X.',
       'For every X trend campaign we plan the hashtag, write the content bank, brief fan clubs and communities, and run the hashtag trend campaign in the right time window so it climbs fast and holds. We also host and promote Twitter Spaces around the moment. Birthdays, releases, launches, finales — we have done them all.',
     ],
@@ -194,6 +318,9 @@ export const services: Service[] = [
       { q: 'How long does a trend stay on the list?', a: 'It varies with how many people keep posting and what else is trending. A planned content bank and staggered posting help a trend hold longer. We report the real hours it stayed on the list.' },
       { q: 'Do you also host Twitter Spaces?', a: 'Yes. We plan, promote and host X Spaces around a launch, an episode or a finale. Our Space for Rajat Dalal in Bigg Boss 18 ran 2 hours 18 minutes with 77K people tuned in.' },
       { q: 'What do I get in the trend report?', a: 'Screenshots of the trending list, the peak position in India, how long the trend stayed on the list, the post count shown by X and notable posts from the push.' },
+      { q: 'What do Twitter trending services include?', a: 'A checked hashtag and start time, a content bank of posts, images and edits, a briefing for fan clubs and active communities, live monitoring during the push, and a report with screenshots and the peak position in India.' },
+      { q: 'Are you a Twitter marketing agency or only a trends team?', a: 'Trends are our core, but we also run Twitter Spaces, X campaigns across a release or a season, and X posts that work alongside meme pages, creators and media coverage. We don’t run paid X ads; we can work with your ads team.' },
+      { q: 'How much does a Twitter trend cost in India?', a: 'It depends on how long the trend has to hold, national or regional reach, language, lead time and content volume. Our Twitter trend price guide explains each factor.', cta: { label: 'Read: Twitter trend price in India', href: '/blog/twitter-trend-price-india' } },
     ],
     related: ['meme-marketing', 'reality-show-pr', 'celebrity-pr'],
     relatedPosts: ['how-x-trends-are-created-for-celebrities', 'twitter-trend-price-india', 'how-to-plan-an-x-trend-campaign'],
@@ -245,10 +372,35 @@ export const services: Service[] = [
           { label: 'Films & OTT', title: 'X Trends for Film and OTT Releases', desc: 'Trends for announcements, trailers, release day and premieres.', href: '/blog/x-trends-for-film-and-ott-releases' },
           { label: 'Reality TV', title: 'X Trends for Reality Show Contestants', desc: 'A week-by-week trend calendar for a season.', href: '/blog/x-trends-for-reality-show-contestants' },
           { label: 'Cost', title: 'What Affects the Cost of an X Trend', desc: 'Duration, reach, language and lead time explained.', href: '/blog/twitter-trend-price-india' },
+          { label: 'Sub-service', title: 'Twitter Hashtag Campaign Services', desc: 'One hashtag, planned hour by hour.', href: '/services/x-twitter-trends/hashtag-campaigns' },
+          { label: 'Sub-service', title: 'Twitter Spaces Promotion', desc: 'Live audio rooms planned, promoted and hosted.', href: '/services/x-twitter-trends/twitter-spaces' },
+          { label: 'Timing', title: 'Best Time to Trend on Twitter', desc: 'Picking the window for a push.', href: '/blog/best-time-to-trend-on-x' },
+          { label: 'Planning', title: 'How Many Trend Days Do You Need?', desc: 'A worksheet for X campaigns.', href: '/blog/twitter-trend-budget-planner' },
+          { label: 'Hiring', title: 'Hiring Help for an X Trend', desc: 'Questions to ask and red flags.', href: '/blog/hiring-help-for-an-x-trend' },
+          { label: 'Hashtags', title: 'Do Hashtags Still Work on X?', desc: 'What hashtags do now.', href: '/blog/do-hashtags-still-work-on-x' },
+          { label: 'Brands', title: 'X Trends for Brands in India', desc: 'When trends work for brands.', href: '/blog/x-trends-for-brands-india' },
+          { label: 'Hinglish', title: 'Twitter Pe Trend Kaise Karaye?', desc: 'Step-by-step, Hinglish mein.', href: '/blog/twitter-pe-trend-kaise-karaye' },
         ],
       },
+      {
+        id: 'twitter-trending-company',
+        eyebrow: 'Choosing a trends team',
+        title: 'What a Twitter trending company in India should give you',
+        paragraphs: [
+          'Most people looking for a Twitter trending company want the same three things: a trend that climbs, a team that tells the truth about what happened, and nothing that gets the account or the hashtag flagged. That is what our Twitter trend services in India are built around. We work with real fan clubs and active communities, never fake accounts, because X filters fake activity and it can damage your reputation.',
+          'Our X trending services cover single trends and full campaigns: a birthday, a trailer, a launch day, or a trend every week through a reality show season. For a single hashtag planned hour by hour, see [Twitter hashtag campaign services](/services/x-twitter-trends/hashtag-campaigns); for live audio around the moment, [Twitter Spaces promotion](/services/x-twitter-trends/twitter-spaces).',
+          // TODO(Sid): trend screenshots. Add compressed images (WebP, ~1200px wide) of The Alliance finale-day trend and
+          // Mridul Tiwari's #1 trends to /public/work/<case-study-slug>/, with alt text like "X trending list in India
+          // showing BIGGBOSS USE MRIDUL at #1". Then list them in that case study's `gallery`. Nothing renders until then.
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/x-twitter-trends',
+        `Our results speak for us: ${trendStat} trends run, three #1 trends in India for Mridul Tiwari in Bigg Boss 19, 210K mentions for Rajat Dalal in Bigg Boss 18, and a #1 finale-day trend for Prime Video’s The Alliance. Every result below links to the work behind it.`,
+      ),
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'influencer-marketing',
@@ -259,10 +411,11 @@ export const services: Service[] = [
     h1: 'Influencer marketing agency in India — creators picked on data, not vibes',
     metaTitle: 'Influencer Marketing Agency India',
     metaDescription:
-      'Influencer marketing agency India for brands, films and music: micro influencer marketing, influencer marketing for movies and end-to-end creator campaigns.',
+      'Influencer marketing agency India for brands, films and songs: nano to macro creators, briefs, approvals and reports, from a team with 63+ campaigns.',
     mainKeyword: 'influencer marketing agency India',
     serviceType: 'Influencer marketing',
     intro: [
+      'Influencer marketing services connect your brand, film or song with creators whose followers match your customers, then manage the whole campaign: shortlist, rates, briefs, approvals, posting and the report. PXR Infinity is an influencer marketing company in India working with nano, micro and macro creators on Instagram and YouTube.',
       'Influencer marketing works when the creator’s audience actually matches your customer. It fails when brands pick by follower count alone. As an influencer marketing agency in India, we pick by audience, engagement quality and content style — then manage everything end to end.',
       'From micro influencer marketing in India to celebrity creators, and from D2C launches to influencer marketing for movies and music, you get one team and one report instead of fifty WhatsApp chats: shortlisting, negotiation, briefs, approvals, posting and reporting.',
     ],
@@ -286,10 +439,65 @@ export const services: Service[] = [
       { q: 'Do you run influencer marketing for movies?', a: 'Yes. For films and web series we line up creators for reactions, reviews, reel trends and cast collaborations, timed to the trailer, songs and release week.' },
       { q: 'Do you check for fake followers?', a: 'Yes. We review engagement patterns, audience quality and past performance before a creator is shortlisted.' },
       { q: 'Can you run barter (product-only) campaigns?', a: 'Yes, especially with nano and micro creators. We will tell you honestly what to expect from barter versus paid.' },
+      { q: 'What does an influencer marketing agency do?', a: 'It finds creators whose audience fits your goal, checks their engagement and audience quality, negotiates rates and usage rights, writes the brief, approves drafts, schedules posts and reports results creator by creator.' },
+      { q: 'Do you run influencer marketing for song promotion?', a: 'Yes. For songs we brief dance, lip-sync, comedy and lifestyle creators to use the hook as reel audio in planned waves, so the track keeps showing up in feeds after release day.' },
+      { q: 'Do you work with YouTube creators as well as Instagram?', a: 'Yes. Instagram creators suit reels, launches and quick reach; YouTube creators suit reviews, explainers and integrations that people watch in full. Many plans use both.' },
+      { q: 'How much does influencer marketing cost in India?', a: 'It depends on the creators’ size and niche, the number of posts, usage rights and whether it is barter or paid. Our guide to influencer rates in India explains the ranges and what drives them.', cta: { label: 'Read: influencer marketing rates in India', href: '/blog/influencer-marketing-rates-india' } },
     ],
     related: ['meme-marketing', 'brand-launch-campaigns', 'social-media-management'],
     relatedPosts: ['influencer-marketing-rates-india', 'influencer-vs-meme-marketing-for-brands'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'campaign-management',
+        eyebrow: 'Influencer campaign management',
+        title: 'Influencer campaign management, platform by platform',
+        paragraphs: [
+          'As a micro influencer marketing agency, most of our plans lean on creators with smaller, closer audiences: they usually cost less per post and their followers trust their recommendations. We add macro creators when a launch needs reach in a short window. Our guide on [nano vs macro influencers](/blog/nano-vs-macro-influencers) explains the trade-off.',
+          'As an Instagram influencer marketing agency, we run reels, collabs and stories around a launch or release. As a YouTube influencer marketing agency, we line up reviews, integrations and Shorts that send people to watch the full video, often alongside [YouTube promotion](/services/youtube-promotion).',
+          'For films and songs, creators react to trailers, use the hook as reel audio and review on release day, timed with our [movie promotion](/services/movie-web-series-promotion) and [song promotion](/services/music-album-promotion) work.',
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/influencer-marketing',
+        'Our results speak for us. We run creators alongside meme pages, X trends and media, the same mix behind our reality show and OTT campaigns. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of influencer marketing',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of influencer marketing',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Creator size', 'Nano, micro, macro and celebrity creators charge very differently.'],
+            ['Niche', 'Finance, tech and beauty creators often charge more than general lifestyle.'],
+            ['Number of creators and posts', 'Five creators for one post each, or twenty across a month.'],
+            ['Format', 'Reels, stories, YouTube integrations and dedicated videos.'],
+            ['Usage rights', 'Using creator content in your own ads costs extra.'],
+            ['Barter or paid', 'Product-only deals suit nano creators; most others are paid.'],
+          ],
+        },
+      },
+      {
+        id: 'influencer-guides',
+        eyebrow: 'Guides',
+        title: 'Influencer marketing guides from our team',
+        items: [
+          { label: 'Cost', title: 'Influencer Marketing Rates in India', desc: 'What creators charge and why.', href: '/blog/influencer-marketing-rates-india' },
+          { label: 'Choosing', title: 'How to Choose an Influencer Marketing Agency', desc: 'What to check before you sign.', href: '/blog/how-to-choose-influencer-marketing-agency' },
+          { label: 'Creators', title: 'Nano vs Macro Influencers', desc: 'Which to pick for your goal.', href: '/blog/nano-vs-macro-influencers' },
+          { label: 'Planning', title: 'How Many Nano Influencers Do You Need?', desc: 'Sizing a nano campaign.', href: '/blog/how-many-nano-influencers' },
+          { label: 'Vetting', title: 'Influencer Audience Quality Check', desc: 'How to vet a creator.', href: '/blog/influencer-audience-quality-check' },
+          { label: 'Brief', title: 'Influencer Campaign Brief Template', desc: 'A brief you can copy.', href: '/blog/influencer-campaign-brief-template' },
+          { label: 'Contract', title: 'Influencer Contract Checklist', desc: 'What to agree before content goes live.', href: '/blog/influencer-marketing-contract-checklist' },
+          { label: 'ROI', title: 'Influencer Marketing ROI', desc: 'How to measure it properly.', href: '/blog/how-to-measure-influencer-roi' },
+        ],
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'celebrity-pr',
@@ -300,10 +508,11 @@ export const services: Service[] = [
     h1: 'Celebrity PR agency in India — PR for actors, TV stars and public figures',
     metaTitle: 'Celebrity PR Agency India for Actors & Stars',
     metaDescription:
-      'Celebrity PR agency India: Bollywood PR, PR for actors and TV actors, paparazzi coverage, fan club management and X trends. Fully confidential.',
+      'Celebrity PR agency India for actors, TV stars and public figures: paps, media, fan clubs and X trends, from the PR team behind Rise & Fall S2’s winner.',
     mainKeyword: 'celebrity PR agency India',
     serviceType: 'Celebrity public relations',
     intro: [
+      'Celebrity PR is managing how the public, the media and fans see an actor or public figure: coverage, paparazzi appearances, fan clubs, social media and trends, planned month by month. PXR Infinity is a PR agency for actors, TV stars, singers and reality show names across India.',
       'For a public figure, perception is the career. The right narrative brings better roles, better brand deals and a fanbase that defends you. As a celebrity PR agency in India, we build that narrative on purpose instead of leaving it to chance.',
       'We work as a Bollywood PR agency and offer PR for actors in India across film, OTT and TV — including PR for TV actors moving into film. That means consistent paparazzi coverage and media presence, organised fandoms, smart trends and a fast response when something goes wrong. Fully confidential, always.',
     ],
@@ -327,6 +536,10 @@ export const services: Service[] = [
       { q: 'Do you sign NDAs?', a: 'Yes. Confidentiality is standard for every celebrity and talent client, and we never name clients publicly without permission.' },
       { q: 'Is celebrity PR a monthly retainer?', a: 'Usually, yes — image is built consistently, not in one week. We also run one-off campaigns for releases and big moments.' },
       { q: 'Can you arrange paparazzi coverage?', a: 'Yes. We work with paparazzi photographers and entertainment pages to plan spottings and event coverage around your schedule and releases.' },
+      { q: 'What does a PR team for actors do?', a: 'It plans what the actor is known for, gets them covered on portals and paps pages, organises fan clubs, runs trends around releases and birthdays, guides their social media and steps in fast if a controversy breaks.' },
+      { q: 'Do actors need a PR manager or a PR agency?', a: 'A PR manager or publicist is one person handling media and appearances. An agency adds a team for paparazzi coverage, fan clubs, X trends, meme pages and crisis cover. Many actors start with an agency and add a personal manager as work grows.' },
+      { q: 'How do I choose between PR companies for actors?', a: 'Ask for real results with links, who will actually run your account day to day, how they report, and what they will not do. Our checklist on how actors choose a PR agency covers the questions.', cta: { label: 'Read: how actors choose a PR agency', href: '/blog/how-actors-choose-a-pr-agency' } },
+      { q: 'How much does celebrity PR cost in India?', a: 'It depends on how often you need coverage, the paps and media plan, fan club work, trends and whether it is a monthly retainer or a release campaign. Our celebrity PR cost guide explains each factor.', cta: { label: 'Read: celebrity PR cost in India', href: '/blog/celebrity-pr-cost-india' } },
     ],
     related: ['personal-branding', 'x-twitter-trends', 'crisis-pr-reputation-management'],
     relatedPosts: ['celebrity-pr-cost-india', 'how-x-trends-are-created-for-celebrities', 'crisis-pr-guide-for-indian-celebrities'],
@@ -335,8 +548,54 @@ export const services: Service[] = [
         '/services/celebrity-pr',
         'PXR Infinity is a results-led celebrity PR agency for actors, TV stars and reality show names. Our results speak for us, and every one below links to the work behind it.',
       ),
+      {
+        id: 'image-management',
+        eyebrow: 'Actor PR management',
+        title: 'Celebrity image management, month by month',
+        paragraphs: [
+          'Celebrity image management is deciding what a public figure should be known for, then making every appearance, post and story point the same way. For actors that means a monthly plan built around shoots, releases and quiet months, so the name stays in the conversation between projects.',
+          'Our actor PR management covers film, OTT and TV. TV actors have their own page: [PR for TV actors](/pr-for-tv-actors). Creators moving into the mainstream, see [PR for YouTubers and creators](/pr-for-youtubers-and-creators). Fan clubs and paparazzi coverage have their own services too: [fan club management](/services/celebrity-pr/fan-club-management) and [paps page promotion](/services/pr-media-coverage/paps-page-promotion).',
+          // TODO(Sid): name a celebrity client here only with their written OK. City line only if confirmed:
+          // "We work with clients in Mumbai, Delhi and across India."
+        ],
+      },
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of celebrity PR',
+        paragraphs: ['There is no fixed price. These are the things that change the quote; we share it after a private brief.'],
+        table: {
+          caption: 'What affects the cost of celebrity PR',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Retainer or campaign', 'A monthly image plan versus one release or one moment.'],
+            ['Media and portals', 'How many features, interviews and portal stories each month.'],
+            ['Paparazzi coverage', 'How many planned appearances and pages.'],
+            ['Fan clubs and trends', 'Fan club coordination, birthday and release trends.'],
+            ['Social media', 'Content guidance only, or full account management.'],
+            ['Crisis cover', 'Standby support if something breaks.'],
+          ],
+        },
+      },
+      {
+        id: 'celebrity-guides',
+        eyebrow: 'Guides',
+        title: 'Celebrity PR guides from our team',
+        items: [
+          { label: 'Basics', title: 'What Does a Celebrity PR Agency Do?', desc: 'The work, the team and the limits.', href: '/blog/what-does-a-celebrity-pr-agency-do' },
+          { label: 'Cost', title: 'Celebrity PR Cost in India', desc: 'What drives the price.', href: '/blog/celebrity-pr-cost-india' },
+          { label: 'Choosing', title: 'How Actors Choose a PR Agency', desc: 'A practical checklist.', href: '/blog/how-actors-choose-a-pr-agency' },
+          { label: 'Team', title: 'Who Is on a Celebrity’s PR Team?', desc: 'Roles explained.', href: '/blog/who-is-on-a-celebrity-pr-team' },
+          { label: 'Meaning', title: 'What Does PR Mean for an Actor?', desc: 'The team, the work and paid PR.', href: '/blog/what-does-pr-mean-for-actors' },
+          { label: 'Compare', title: 'Publicist vs PR Agency', desc: 'Which one an actor needs.', href: '/blog/publicist-vs-pr-agency-for-actors' },
+          { label: 'Debut', title: 'PR for Debut Actors', desc: 'A plan for a first release.', href: '/blog/celebrity-pr-for-debut-actors' },
+          { label: 'Crisis', title: 'Crisis PR Guide for Indian Celebrities', desc: 'What to do when something breaks.', href: '/blog/crisis-pr-guide-for-indian-celebrities' },
+        ],
+      },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'bigg-boss-pr',
@@ -386,6 +645,8 @@ export const services: Service[] = [
       { q: 'What does a Bigg Boss PR team actually do?', a: 'It runs the contestant’s Instagram and X, gets fan clubs behind one message, shares episode clips and memes within hours, plans X trends and voting reminders, and responds calmly when a clip goes against the contestant.' },
       { q: 'Can PR change Bigg Boss voting results?', a: 'PR can’t change how votes are counted. What it does is make sure people who already like a contestant see their best moments, know when voting is open and remember to vote. We only work with real fans, never fake votes or fake accounts.' },
       { q: 'Does Bigg Boss PR mean negative PR against other contestants?', a: 'Not with us. We don’t attack other contestants or their families. Every post is about supporting our contestant, because hate campaigns usually backfire on the person they’re meant to help.' },
+      { q: 'How do I find a PR team for Bigg Boss?', a: 'Look for a team that can show real Bigg Boss results with links, tells you who will run the accounts every day, and says plainly what it won’t do. Our guide to choosing a reality show PR agency has a checklist and red flags.', cta: { label: 'Read: how to choose a reality show PR agency', href: '/blog/how-to-choose-the-best-reality-show-pr-agency' } },
+      { q: 'Do you have a Bigg Boss Tamil PR team?', a: 'We plan Tamil, Telugu and other regional seasons separately, with pages, creators and content in the season’s language. See our regional Bigg Boss PR page for how that works.', cta: { label: 'Regional Bigg Boss PR', href: '/services/reality-show-pr/regional-bigg-boss' } },
     ],
     related: ['reality-show-pr', 'x-twitter-trends', 'celebrity-pr'],
     relatedPosts: ['bigg-boss-pr-cost', 'how-to-become-popular-in-bigg-boss', 'how-does-bigg-boss-voting-work'],
@@ -449,6 +710,12 @@ export const services: Service[] = [
           { label: 'Guide', title: 'How to Prepare PR Before Entering a Reality Show', desc: 'A pre-entry checklist for contestants and families.', href: '/blog/how-to-prepare-pr-before-entering-a-reality-show' },
           { label: 'Guide', title: 'Fan Club Guide for Contestants', desc: 'Roles, rules and a weekly plan for fan club admins.', href: '/blog/fan-club-guide-for-contestants' },
           { label: 'X trends', title: 'X Trends for Reality Show Contestants', desc: 'A week-by-week trend calendar for a season.', href: '/blog/x-trends-for-reality-show-contestants' },
+          { label: 'Meaning', title: 'PR in Bigg Boss: Full Form and Meaning', desc: 'What PR means in Bigg Boss and what PR teams do.', href: '/blog/what-is-pr-in-bigg-boss' },
+          { label: 'Team', title: 'Who Works on a Contestant’s PR?', desc: 'The roles on a Bigg Boss PR team.', href: '/blog/bigg-boss-contestant-team-roles' },
+          { label: 'Telugu', title: 'Bigg Boss Voting Telugu', desc: 'How voting works in the Telugu season.', href: '/blog/bigg-boss-voting-telugu' },
+          { label: 'Regional', title: 'Regional Bigg Boss PR', desc: 'Telugu, Tamil and other regional seasons.', href: '/services/reality-show-pr/regional-bigg-boss' },
+          { label: 'Choosing', title: 'How to Choose a Reality Show PR Agency', desc: 'A checklist, red flags and how we measure up.', href: '/blog/how-to-choose-the-best-reality-show-pr-agency' },
+          { label: 'Family', title: 'Bigg Boss Contestant Family Guide', desc: 'What to do while they’re inside.', href: '/blog/bigg-boss-contestant-family-guide' },
         ],
       },
       whyChooseServiceSection(
@@ -478,7 +745,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-13',
     showLastUpdated: true,
   },
   {
@@ -496,6 +763,7 @@ export const services: Service[] = [
     intro: [
       'Reality show PR is the work done outside a show to keep a contestant visible and supported while they can’t speak for themselves: their accounts, fan clubs, episode content, X trends, media coverage and voting appeals. PXR Infinity is a reality show PR agency in India that runs this for contestants, families and producers on Rise and Fall, Lock Upp, Splitsvilla and OTT reality shows.',
       'Inside the house, contestants can’t defend themselves, explain context or ask for votes. Outside, narratives form in hours. As a reality show PR agency in India, we run reality show contestant promotion from the outside — so the story people hear is the right one.',
+      // TODO(Sid): confirm real Roadies work before any Roadies contestant PR page or FAQ is added (Roadies is only named here).
       'PXR Infinity runs season-long PR for Rise & Fall, Lock Upp, Splitsvilla, Roadies, Khatron Ke Khiladi and OTT reality formats like The Alliance. Our Rise and Fall PR and Lock Upp PR work covers fan club management, episode content, media and voting appeals, and we work with families and managers from before entry to the finale and beyond. (For Bigg Boss, see our dedicated Bigg Boss PR page.)',
     ],
     introLinks: [{ label: 'Lock Upp PR for contestants', href: '/services/reality-show-pr/lock-upp' }],
@@ -596,10 +864,11 @@ export const services: Service[] = [
     h1: 'Movie promotion agency in India — web series, OTT and trailer promotion',
     metaTitle: 'Movie Promotion Agency India for Films & OTT',
     metaDescription:
-      'Movie promotion agency India for films, web series and OTT shows: trailer promotion, meme campaigns, X trends and regional film promotion.',
+      'Movie promotion agency India for films, web series and OTT: trailer day, meme pages, creators and X trends. A #1 finale-day trend for The Alliance.',
     mainKeyword: 'movie promotion agency India',
     serviceType: 'Film and OTT promotion',
     intro: [
+      'Movie promotion is getting people talking about a film or series before and during release: trailer-day buzz, memes from its scenes, X trends, creator reactions and media coverage, planned phase by phase. PXR Infinity is a film promotion agency for producers, studios and OTT platforms, and ran the X campaign behind Prime Video’s The Alliance.',
       'A release has one shot. If people aren’t talking about it in the first week, the algorithm and the audience move on. As a movie promotion agency in India, we build that first-week conversation — because digital buzz now decides footfalls and watch-time as much as posters ever did.',
       'From trailer promotion to release week, we handle web series promotion and work as an OTT promotion agency for platforms and producers: memes from your scenes, trending hashtags, creator reactions and constant media presence. For regional film promotion, we pick pages and creators that speak your audience’s language.',
     ],
@@ -629,6 +898,9 @@ export const services: Service[] = [
       { q: 'Do you handle trailer promotion only?', a: 'Yes, if that’s what you need. Trailer day is one of the best moments for an X trend, creator reactions and meme pages, and it can be run as a stand-alone campaign.' },
       { q: 'How do you measure a film campaign?', a: 'By phase: reach and engagement on meme and creator posts, X trend positions and post counts, media coverage links, and conversation volume around release. You get one report with every link and screenshot.' },
       { q: 'Can you promise box-office numbers or views?', a: 'No. Box office and views depend on the film, the competition and many things outside a campaign. We commit to a clear plan, on-time delivery and honest reporting.' },
+      { q: 'What do film marketing companies in India do?', a: 'They plan how a film is seen before and during release: posters, trailers, media, digital buzz, creators and events. We focus on the digital side, meme pages, X trends, creators and portals, and often work alongside a film’s main marketing agency.', cta: { label: 'Read: what film marketing companies do', href: '/blog/film-marketing-companies-in-india-what-they-do' } },
+      { q: 'Do you have a PR team for movies?', a: 'Yes. Our PR team for movies handles cast interviews, portal features and paps coverage around the trailer, songs and release, alongside the digital campaign.' },
+      { q: 'Which movie promotion websites and pages do you use?', a: 'Entertainment news portals, film and OTT pages on Instagram, meme pages, YouTube creators and X. The mix depends on the film’s audience and language; we share the list in the plan before anything is booked.' },
     ],
     related: ['meme-marketing', 'x-twitter-trends', 'influencer-marketing'],
     relatedPosts: ['meme-marketing-examples-india', 'x-trends-for-film-and-ott-releases', 'influencer-vs-meme-marketing-for-brands'],
@@ -698,6 +970,72 @@ export const services: Service[] = [
           ]
         : []),
       {
+        id: 'social-media',
+        eyebrow: 'Digital movie promotion',
+        title: 'Movie promotion on social media, campaign by campaign',
+        paragraphs: [
+          'Digital movie promotion now carries most of a film’s conversation: Instagram reels and meme pages, X trends, YouTube reactions and entertainment portals. A movie promotion campaign with us plans each of those around the release lifecycle above, so trailer day, songs and release week each have their own push.',
+          'As a movie marketing agency we focus on earned and creator-led buzz rather than ad buying, and we work alongside your main agency if you have one. For trailer day on its own, see [trailer promotion services](/services/movie-web-series-promotion/trailer-promotion). For OTT shows and web series, see [PR for OTT shows](/pr-for-ott-shows). Our [movie promotion strategy](/blog/movie-promotion-strategy-india) guide sets out the full plan, and [movie promotion cost in India](/blog/movie-promotion-cost-india) covers the budget.',
+        ],
+      },
+      {
+        id: 'punjabi',
+        eyebrow: 'Regional films',
+        title: 'Punjabi movie promotion',
+        paragraphs: [
+          'Punjabi films travel through music, comedy and the diaspora as much as through trailers. For Punjabi movie promotion we plan around the songs first, use Punjabi meme and comedy pages and creators, and time posts for audiences in Punjab and abroad. Content is written in Punjabi, not translated from Hindi.',
+          // TODO(Sid): name a Punjabi film here only if you have promoted one and can name it (add it to lib/data/promoted.ts).
+        ],
+      },
+      {
+        id: 'south',
+        eyebrow: 'Regional films',
+        title: 'South movie promotion: Telugu, Tamil, Kannada and Malayalam',
+        paragraphs: [
+          'South Indian films have some of the most organised fan bases in the country, so fan clubs, X trends and release-day celebrations matter as much as meme pages. A South movie promotion agency has to work in the film’s own language and with its star’s fan clubs; for pan-India releases, we plan a Hindi push alongside.',
+          'We run X trends in regional languages and coordinate fan clubs the same way we do for [regional Bigg Boss seasons](/services/reality-show-pr/regional-bigg-boss).',
+          // TODO(Sid): confirm the regional languages you have actually run film campaigns in (lib/data/promoted.ts → regionalLanguages).
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/movie-web-series-promotion',
+        'PXR Infinity is a results-led movie promotion team: for Prime Video’s The Alliance we covered all 42 daily episodes on X and planned a finale-day trend that reached #1 in India. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price (or set campaignsStartFrom).
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of movie promotion',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of movie promotion',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Phases covered', 'Trailer day only, or teaser to post-release.'],
+            ['Meme pages', 'How many pages, which niches and how many waves.'],
+            ['X trends', 'Trailer, songs, release day and premiere trends.'],
+            ['Creators', 'Reactions, reviews and reel audio, by creator size.'],
+            ['Media and paps', 'Cast interviews, portal features and event coverage.'],
+            ['Languages', 'Pan-India or regional, and how many languages.'],
+          ],
+        },
+      },
+      {
+        id: 'movie-guides',
+        eyebrow: 'Guides',
+        title: 'Film and OTT promotion guides from our team',
+        items: [
+          { label: 'Sub-service', title: 'Trailer Promotion Services', desc: 'Make trailer day the day people talk about you.', href: '/services/movie-web-series-promotion/trailer-promotion' },
+          { label: 'OTT', title: 'PR for OTT Shows and Web Series', desc: 'From premiere to finale.', href: '/pr-for-ott-shows' },
+          { label: 'Strategy', title: 'Movie Promotion Strategy', desc: 'A phase-by-phase plan.', href: '/blog/movie-promotion-strategy-india' },
+          { label: 'Cost', title: 'Movie Promotion Cost in India', desc: 'How to plan a film budget.', href: '/blog/movie-promotion-cost-india' },
+          { label: 'Web series', title: 'How to Promote a Web Series', desc: 'An episode-by-episode plan.', href: '/blog/how-to-promote-a-web-series' },
+          { label: 'Industry', title: 'What Film Marketing Companies in India Do', desc: 'Who does what in a film campaign.', href: '/blog/film-marketing-companies-in-india-what-they-do' },
+          { label: 'X trends', title: 'X Trends for Film and OTT Releases', desc: 'A release-week playbook.', href: '/blog/x-trends-for-film-and-ott-releases' },
+          { label: 'Trailer', title: 'Teaser vs Trailer Promotion', desc: 'What to promote, when and how.', href: '/blog/teaser-vs-trailer-promotion' },
+        ],
+      },
+      {
         id: 'more-services',
         eyebrow: 'Build the full campaign',
         title: 'Services that work with film promotion',
@@ -711,7 +1049,8 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'music-album-promotion',
@@ -722,10 +1061,11 @@ export const services: Service[] = [
     h1: 'Song promotion in India — make your track the next reel audio',
     metaTitle: 'Song Promotion India for Artists and Labels',
     metaDescription:
-      'Song promotion India for artists and labels. A music promotion agency for album promotion, Punjabi song promotion, reel audio campaigns and X trends.',
+      'Song promotion India for artists and labels: reel audio campaigns, meme pages, creators and release-day X trends, from a team with 650+ trends run.',
     mainKeyword: 'song promotion India',
     serviceType: 'Music promotion',
     intro: [
+      'Song promotion services get a new track used, heard and shared: creators using the hook as reel audio, meme pages setting edits to it, X trends on drop day and coverage for the artist. PXR Infinity plans these in waves for independent artists, labels and film soundtracks.',
       'Songs blow up on reels first, then on streaming. If creators aren’t using your audio, the algorithm won’t push it. Song promotion in India today means getting your hook into culture fast.',
       'As a music promotion agency in India, we run creator and meme page campaigns built around your song’s best moment, plus trends and coverage around the artist — so streams, saves and searches all move together. We handle single releases, full album promotion and regional music, including Punjabi song promotion.',
     ],
@@ -749,10 +1089,49 @@ export const services: Service[] = [
       { q: 'Do you do Punjabi song promotion and other regional music?', a: 'Yes — Punjabi, Haryanvi, Bhojpuri, Marathi, South Indian and more, with creators and pages that fit each audience.' },
       { q: 'How is album promotion different from a single?', a: 'An album needs a longer plan: a lead single to build interest, then a focus track every few weeks so creators always have fresh audio to use.' },
       { q: 'How soon after release should we start?', a: 'Best is to plan before release and start creator seeding on release day, while interest is highest.' },
+      { q: 'What does a music promotion agency do?', a: 'It picks the part of the song most likely to work as reel audio, gets creators and meme pages using it in planned waves, runs X buzz around the drop and the video, gets the artist covered, and reports reels created and views.' },
+      { q: 'Do you do PR for singers as well as songs?', a: 'Yes. Song campaigns are about one release; artist PR builds the singer’s name between releases with interviews, paps coverage and fan clubs. See our page on PR for music labels and artists.', cta: { label: 'PR for music labels and artists', href: '/pr-for-music-labels-and-artists' } },
+      { q: 'Can you promote a song on YouTube too?', a: 'Yes. We plan the video premiere, Shorts using the audio and creator usage around the release, alongside reels on Instagram.', cta: { label: 'YouTube promotion', href: '/services/youtube-promotion' } },
     ],
     related: ['movie-web-series-promotion', 'influencer-marketing', 'personal-branding'],
     relatedPosts: ['song-viral-kaise-kare', 'influencer-marketing-rates-india'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'how-songs-spread',
+        eyebrow: 'Song promotion services in India',
+        title: 'How a song campaign spreads, wave by wave',
+        paragraphs: [
+          'The first wave goes out on release day: a handful of creators whose audience fits the song post with the audio, and meme pages set edits to it. If people start using the audio themselves, the second and third waves add more creators and pages to keep it climbing. If a wave doesn’t land, we change the hook, the creator mix or the format before the next one.',
+          'For artists, we add [X trends for music releases](/blog/x-trends-for-music-releases), [meme pages for song launches](/blog/meme-pages-for-song-launches) and interviews on music portals. For labels and artists who want help between releases, see [PR for music labels and artists](/pr-for-music-labels-and-artists). Our Hinglish guide [Song Viral Kaise Kare?](/blog/song-viral-kaise-kare) covers the basics.',
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/music-album-promotion',
+        'Our results speak for us: the same mix of meme pages, creators and X trends behind our reality show and OTT campaigns. Every result below links to the work behind it.',
+        // TODO(Sid): add a music case study (song, label, reels created, views) once you have one you can publish.
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of song promotion',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of song promotion',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Number of creators', 'How many creators use the audio, and their size.'],
+            ['Meme pages', 'How many pages post edits set to the song.'],
+            ['Waves', 'One release-day push, or waves over several weeks.'],
+            ['Single or album', 'An album needs a focus track every few weeks.'],
+            ['Language', 'Hindi, Punjabi, Haryanvi, Bhojpuri or South Indian creators and pages.'],
+            ['Add-ons', 'X trends, artist interviews and YouTube premiere support.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'brand-launch-campaigns',
@@ -761,12 +1140,13 @@ export const services: Service[] = [
     group: 'Brands',
     short: 'Teasers, seeding and day-one noise so your launch doesn’t go unnoticed.',
     h1: 'Brand launch campaign agency — product launches that make day one loud',
-    metaTitle: 'Brand Launch Campaign Agency for Startups',
+    metaTitle: 'Brand Promotion Agency for Product Launches',
     metaDescription:
-      'Brand launch campaign agency for product launch marketing in India. A startup marketing agency for teasers, memes, creators and moment marketing.',
-    mainKeyword: 'brand launch campaign agency',
+      'Brand promotion agency for product launches in India: teasers, meme pages, creators, X trends and PR on day one. 25,000+ meme pages in our network.',
+    mainKeyword: 'brand promotion agency',
     serviceType: 'Launch marketing',
     intro: [
+      'A brand promotion agency gets a new brand, product or app noticed by the people who should buy it, using teasers, meme pages, creators, X trends and media coverage that all go live together. PXR Infinity plans and runs brand launches for D2C brands, apps and startups across India.',
       'Most launches fail quietly. Not because the product is bad, but because nobody heard about it. As a brand launch campaign agency, we make sure every channel fires together: teasers, creators, memes, media and a moment people can talk about.',
       'We plan and run product launch marketing in India with one team and one calendar, so awareness builds before launch and peaks on the day. Startups use us as a startup marketing agency in India for launches, and as a moment marketing agency when they need to react to culture fast.',
     ],
@@ -790,10 +1170,57 @@ export const services: Service[] = [
       { q: 'Can you work with a small startup budget?', a: 'Yes. We’ll prioritise the channels with the best return for your category and scale up as you grow.' },
       { q: 'What is moment marketing?', a: 'Moment marketing means reacting to what the internet is talking about right now — a match, a release, a viral clip — with a quick, on-brand post. Done well, it puts your brand in the conversation for free.' },
       { q: 'Do you also handle ads?', a: 'Our focus is earned and creator-led buzz. We can work with your performance-marketing team so both run together.' },
+      { q: 'What do brand promotion services in India include?', a: 'A launch plan and big idea, a teaser campaign, meme page and creator waves, a launch-day X trend, PR coverage and moment marketing after launch, with one calendar and one report.' },
+      { q: 'Can you run app launch promotion?', a: 'Yes. For apps we use meme pages and creators that explain the app in one line, with a clear download link, and time a launch-day push so installs come in together.', cta: { label: 'Read: meme pages for app launches', href: '/blog/meme-pages-for-app-launches' } },
+      { q: 'Are you a full digital marketing agency?', a: 'No. We don’t run SEO, Google or Meta ads, or websites. We run the attention side: meme pages, creators, X trends, PR and launch campaigns, and we work alongside your digital marketing or performance team.' },
     ],
     related: ['meme-marketing', 'influencer-marketing', 'pr-media-coverage'],
     relatedPosts: ['how-to-market-a-startup-in-india', 'pr-vs-advertising'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'product-launch',
+        eyebrow: 'Product launch marketing agency',
+        title: 'Brand promotion services in India, built around launch day',
+        paragraphs: [
+          'As a product launch marketing agency, we plan backwards from launch day: what people should know a week before, what they should see on the day, and what keeps the conversation going after. Teasers build curiosity, meme pages and creators go live together, a launch-day hashtag gives people one place to talk, and PR gives the launch a story journalists can cover.',
+          'App launch promotion follows the same plan with one difference: every post needs a clear reason to download now. Our guide to [meme pages for app launches](/blog/meme-pages-for-app-launches) and our [trend campaign for a product launch](/blog/trend-campaign-for-product-launch) show how. For young companies, see [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
+        ],
+      },
+      {
+        id: 'what-we-dont-do',
+        eyebrow: 'Honest scope',
+        title: 'Are we a digital marketing agency in India?',
+        paragraphs: [
+          'Not in the full-service sense. A digital marketing agency in India usually runs SEO, paid ads, websites and email. We don’t. PXR Infinity runs the attention side of marketing: meme pages, creators, X trends, PR and launch campaigns. If you need ads or SEO, we work alongside your digital marketing or performance team so both run on the same calendar.',
+          'That also applies to sectors we don’t specialise in, such as real estate lead generation. We can run a launch, PR or creator campaign for any brand, but we won’t claim performance marketing services we don’t provide.',
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/brand-launch-campaigns',
+        'Our results speak for us: the same team, meme page network and X trend playbook behind our reality show and OTT campaigns, including a #1 finale-day trend for Prime Video’s The Alliance. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of a brand launch campaign',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of a brand launch campaign',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Channels', 'Meme pages, creators, X trends and PR, or only some of them.'],
+            ['Scale', 'How many pages and creators go live on the day.'],
+            ['Teaser period', 'A few days of teasers or a few weeks.'],
+            ['Content', 'Who makes the creative: us, the creators or your team.'],
+            ['Regions and languages', 'One city audience, one language or all of India.'],
+            ['After launch', 'Moment marketing and sustain waves in the weeks after.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'crisis-pr-reputation-management',
@@ -804,10 +1231,11 @@ export const services: Service[] = [
     h1: 'Crisis PR agency in India — fast response and online reputation management',
     metaTitle: 'Crisis PR Agency India: Reputation Management',
     metaDescription:
-      'Crisis PR agency India for brands and public figures: rapid response, online reputation management India and celebrity reputation management.',
+      'Crisis PR agency India for celebrities, contestants and brands: rapid response and reputation management, from the team behind Bigg Boss 17–20 PR.',
     mainKeyword: 'crisis PR agency India',
     serviceType: 'Crisis communications',
     intro: [
+      'Crisis PR is the response plan when something goes wrong in public: what to say, when, where and who says it, then how to rebuild trust and search results afterwards. PXR Infinity is a reputation management agency in India for celebrities, contestants, creators and brands, and everything shared with us stays confidential.',
       'A controversy moves in hours. The first response often decides the next six months of search results and comments. Silence, or the wrong statement, makes it worse. As a crisis PR agency in India, we help you get that first response right.',
       'We handle online reputation management in India for brands and public figures, and celebrity reputation management for actors, creators and contestants: assess the situation, shape the right message, shift the conversation with positive coverage, and build stronger results for what people find when they search.',
     ],
@@ -831,10 +1259,47 @@ export const services: Service[] = [
       { q: 'Can you remove negative articles?', a: 'No, and we don’t promise removals. We can request corrections where facts are wrong, and build strong positive coverage so accurate results rank higher.' },
       { q: 'What does celebrity reputation management include?', a: 'Monitoring what is said about you, a clear response plan, positive coverage and interviews, fan community briefing, and a search presence that reflects your real work.' },
       { q: 'Is everything confidential?', a: 'Yes, completely. We can sign an NDA before you share any details.' },
+      { q: 'What does a celebrity reputation management agency do?', a: 'It watches what is being said about the person, plans a response or a deliberate silence, briefs fan clubs to stay calm, gets accurate stories and interviews out, and works on what people find when they search the name.' },
+      { q: 'Should we respond to every negative post?', a: 'No. Replying to every post can make a small story bigger. We look at who is saying it, how fast it is spreading and whether it is true, then decide whether to respond, correct the record or wait.' },
+      { q: 'Can you push down negative results on Google?', a: 'Over time, yes, by building accurate, current coverage and profiles that deserve to rank higher. We don’t promise removals or a set timeline. See our online reputation management page for what is and isn’t possible.', cta: { label: 'Online reputation management', href: '/services/crisis-pr-reputation-management/online-reputation-management' } },
     ],
     related: ['celebrity-pr', 'pr-media-coverage', 'personal-branding'],
     relatedPosts: ['crisis-pr-guide-for-indian-celebrities', 'trolling-ka-jawab-kaise-de'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'reality-show-crisis',
+        eyebrow: 'Celebrity reputation management',
+        title: 'Crisis PR for reality show contestants and celebrities',
+        paragraphs: [
+          'Most of our crisis work starts with a clip: a fight on a reality show, an old post, an interview line taken out of context. The contestant or celebrity often can’t speak, so the response has to come from the team outside, quickly, calmly and with the full context. Our [24-hour plan for a bad contestant clip](/blog/reality-show-bad-clip-response-plan) shows how that works.',
+          'For long-term work on search results and profiles, see [online reputation management](/services/crisis-pr-reputation-management/online-reputation-management) and our explainer on [what ORM means](/blog/online-reputation-management-meaning). For celebrities, our [crisis PR guide for Indian celebrities](/blog/crisis-pr-guide-for-indian-celebrities) covers the first 48 hours.',
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/crisis-pr-reputation-management',
+        'Our results speak for us: the same team that keeps reality show contestants defended every day of a season, across Bigg Boss, Lock Upp and Rise & Fall. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of crisis PR',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of crisis PR',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['How big it is', 'A few angry posts, or national coverage.'],
+            ['Speed needed', 'Same-day response versus a planned recovery.'],
+            ['Channels', 'Social media only, or media and search as well.'],
+            ['Duration', 'Days of monitoring, or months of reputation work.'],
+            ['Search work', 'Building accurate content and profiles to rank over time.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'social-media-management',
@@ -845,10 +1310,11 @@ export const services: Service[] = [
     h1: 'Social media management agency in India that grows real, engaged audiences',
     metaTitle: 'Social Media Management Agency India',
     metaDescription:
-      'Social media management agency India for brands, celebrities and creators. An Instagram marketing agency for reels, content, community and reports.',
+      'Social media management agency India for brands, celebrities and small businesses: Instagram, X, YouTube and LinkedIn, run by a team with 650+ trends.',
     mainKeyword: 'social media management agency India',
     serviceType: 'Social media management',
     intro: [
+      'Social media management services run your accounts for you: the content calendar, reels and posts, captions, community replies and a monthly report. PXR Infinity manages Instagram, X, YouTube and LinkedIn for brands, small businesses, celebrities and creators across India.',
       'Posting regularly isn’t a strategy. Growth comes from a clear content identity, formats that suit the platform, and showing up in culture when it matters. As a social media management agency in India, that’s what we build for you.',
       'We work as an Instagram marketing agency in India, managing your accounts end to end — content calendar, design, reels, captions, community replies and reporting — with the internet-native tone that comes from running trend and meme campaigns every day.',
     ],
@@ -872,10 +1338,61 @@ export const services: Service[] = [
       { q: 'Do you work with clients anywhere in India?', a: 'Yes. Social media work happens online, so we manage accounts for brands, celebrities and creators across India.' },
       { q: 'How many posts per month?', a: 'It depends on the package — see our packages page or ask for a custom plan.' },
       { q: 'Do I approve content before it goes live?', a: 'Yes. You approve the monthly calendar and individual posts.' },
+      { q: 'Do you have social media management packages?', a: 'Yes, plans are built by platforms, posts per month and how much community work you need. See our packages page, or ask for a custom plan.', cta: { label: 'See packages', href: '/pricing' } },
+      { q: 'How much does social media management cost in India?', a: 'It depends on the number of platforms, posts and reels per month, design and video work, and community replies. Our cost guide explains each factor.', cta: { label: 'Read: social media management cost in India', href: '/blog/social-media-management-cost-india' } },
+      { q: 'Do you work with small businesses?', a: 'Yes. For a small business we usually start with one or two platforms and a realistic number of posts, then add more once the account is growing.' },
+      { q: 'Can you be the PR team for our Instagram?', a: 'Yes. Many clients want a PR team for social media: someone who runs the account, replies to comments and DMs, and gets the account featured on meme and entertainment pages. We do both management and promotion.' },
     ],
     related: ['personal-branding', 'meme-marketing', 'influencer-marketing'],
     relatedPosts: ['reel-viral-kaise-kare', 'instagram-pe-famous-kaise-bane'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'platforms',
+        eyebrow: 'Social media management services',
+        title: 'Instagram, YouTube and LinkedIn management services',
+        items: [
+          { title: 'Instagram management services', desc: 'Calendar, reels, carousels, stories, captions, replies and DMs.' },
+          { title: 'YouTube channel management services', desc: 'Upload schedule, titles, thumbnails, Shorts, community posts and comment replies.' },
+          { title: 'LinkedIn management services in India', desc: 'Company pages and founder profiles: posts, articles and engagement.' },
+          { title: 'X (Twitter) management', desc: 'Daily posts, replies and moments, with trends when they fit.' },
+        ],
+      },
+      {
+        id: 'who-for',
+        eyebrow: 'Who we manage accounts for',
+        title: 'A social media agency for celebrities, creators and small businesses',
+        paragraphs: [
+          'As a social media agency for celebrities, we run accounts in the person’s own voice, with approvals that fit a busy schedule and a clear line on what we never post. For reality show contestants, we run accounts while they are inside the house; see [Bigg Boss PR](/services/bigg-boss-pr).',
+          'As a social media management agency for small business, we keep the plan realistic: one or two platforms done well, a posting rhythm you can keep up, and a monthly report that says what to change. Not sure whether to hire? Read [in-house vs agency social media](/blog/in-house-vs-agency-social-media) and [what social media management includes](/blog/social-media-management-scope).',
+          'Social media marketing in India also means reach beyond your own followers. When you need that, we add [Instagram promotion](/services/instagram-promotion) and [meme marketing](/services/meme-marketing) to the plan.',
+          // TODO(Sid): city line only if confirmed: "We work with clients in Mumbai, Delhi and across India."
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/social-media-management',
+        'Our results speak for us: the team that runs contestants’ accounts every day of a reality show season, and the meme page network and X trends behind our campaigns. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of social media management',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of social media management',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Platforms', 'One platform, or Instagram, X, YouTube and LinkedIn together.'],
+            ['Posts and reels per month', 'Reels and videos take more work than static posts.'],
+            ['Design and shoots', 'Using your photos, or new design and video work.'],
+            ['Community management', 'Replies and DMs every day, or a few times a week.'],
+            ['Growth add-ons', 'Meme page shares, creators and promotion.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
   {
     slug: 'personal-branding',
@@ -886,10 +1403,11 @@ export const services: Service[] = [
     h1: 'Personal branding agency in India for founders, YouTubers and creators',
     metaTitle: 'Personal Branding Agency India for Founders',
     metaDescription:
-      'Personal branding agency India: personal branding for founders, PR for YouTubers and PR for content creators — positioning, content and media features.',
+      'Personal branding agency India for founders, doctors and creators: positioning, LinkedIn, content and media features. 73 news articles for one TV debater.',
     mainKeyword: 'personal branding agency India',
     serviceType: 'Personal branding',
     intro: [
+      'Personal branding is deciding what you want to be known for, then showing it consistently through your content, media features and search results. PXR Infinity is a personal branding agency in India for founders, doctors, consultants, YouTubers and creators.',
       'People trust people more than logos. A strong personal brand brings deals, talent, invitations and opportunities to you instead of you chasing them. As a personal branding agency in India, we help you build that on purpose.',
       'We run personal branding for founders and CXOs, PR for YouTubers, and PR for content creators who want mainstream recognition. We define what you should be known for, then build it consistently — content, media features, podcast and event opportunities, and a search presence that backs up your story.',
     ],
@@ -913,10 +1431,66 @@ export const services: Service[] = [
       { q: 'Do I have to create all the content myself?', a: 'No. We need some of your time for ideas and recordings, and we handle writing, editing and posting.' },
       { q: 'How long until a personal brand shows results?', a: 'You’ll see better profiles and first features within weeks; real authority builds over months of consistency.' },
       { q: 'Which platform is best for personal branding?', a: 'LinkedIn for B2B founders, Instagram for creators and public figures, YouTube for long-form experts, and X for opinions and news. We’ll pick based on your goals.' },
+      { q: 'Do you offer LinkedIn personal branding services?', a: 'Yes. We write and schedule posts in your voice, shape your profile, and line up articles, podcasts and media features that point back to it.' },
+      { q: 'Can doctors use personal branding?', a: 'Yes, carefully. Doctors can share health information, explain treatments and answer common questions, as long as content follows medical advertising rules. We don’t post patient stories without consent or make treatment claims.' },
+      { q: 'What does personal branding mean in Hindi?', a: 'Personal branding ka matlab hai apni pehchaan banana: log aapko kis cheez ke liye jaanein, aur woh baat aapke posts, interviews aur Google results mein baar baar dikhe.', cta: { label: 'Read: Personal Branding Kya Hai?', href: '/blog/personal-branding-kya-hai' } },
     ],
     related: ['celebrity-pr', 'pr-media-coverage', 'social-media-management'],
     relatedPosts: ['instagram-pe-famous-kaise-bane', 'fan-following-kaise-badhaye', 'how-to-build-a-fan-base-on-social-media'],
-    updatedAt: '2026-11-25',
+    sections: [
+      {
+        id: 'founders',
+        eyebrow: 'Personal branding for founders',
+        title: 'Personal branding for founders and CXOs',
+        paragraphs: [
+          'A founder’s name often travels further than the company’s. Investors, hires and customers look you up before they meet you. Personal branding for founders means picking two or three topics you know better than most, posting about them every week on LinkedIn or X, and backing it up with interviews, podcasts and features on business portals.',
+          'We write in your voice from short calls and voice notes, so it doesn’t take your week. For the company side, see [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
+        ],
+      },
+      {
+        id: 'doctors',
+        eyebrow: 'Personal branding for doctors',
+        title: 'Personal branding for doctors and professionals',
+        paragraphs: [
+          'For doctors, coaches, lawyers and consultants, personal branding is about trust before the first appointment. Explain what you treat or solve, answer the questions patients and clients actually ask, and show up when they search your name. For doctors, content also has to follow the rules on medical advertising: no treatment claims, no patient stories without consent.',
+        ],
+      },
+      {
+        id: 'examples',
+        eyebrow: 'Personal branding examples',
+        title: 'Personal branding examples: what good looks like',
+        items: [
+          { title: 'The founder who teaches', desc: 'Weekly posts on one topic, with real numbers and lessons from the business.' },
+          { title: 'The doctor who explains', desc: 'Short videos answering the questions patients ask in the clinic.' },
+          { title: 'The creator who goes mainstream', desc: 'Media features and collaborations beyond their own platform.' },
+          { title: 'The reality show alumnus', desc: 'Turning a season’s attention into a steady audience and brand work.' },
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/personal-branding',
+        'Our results speak for us, including the Rise & Fall Season 2 winner, a TV debater whose campaign ran on 246 media and meme page posts and 73 news articles. Every result below links to the work behind it.',
+      ),
+      {
+        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        id: 'cost',
+        eyebrow: 'Cost',
+        title: 'What affects the cost of personal branding',
+        paragraphs: ['There is no fixed price. These are the things that change the quote.'],
+        table: {
+          caption: 'What affects the cost of personal branding',
+          head: ['Factor', 'Why it changes the price'],
+          rows: [
+            ['Platforms', 'LinkedIn only, or LinkedIn, Instagram, YouTube and X.'],
+            ['Content volume', 'Posts, reels and articles per month.'],
+            ['Media features', 'How many interviews, podcasts and portal features.'],
+            ['Video', 'Shooting and editing short videos adds production work.'],
+            ['Search presence', 'Profiles and content that shape what people find on Google.'],
+          ],
+        },
+      },
+    ],
+    updatedAt: '2026-12-13',
+    showLastUpdated: true,
   },
 ]
 

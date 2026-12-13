@@ -37,6 +37,8 @@ export type LandingPage = {
   parent?: { name: string; path: string }
   /** Short name used in breadcrumbs, eyebrow and CTA */
   name: string
+  /** CTA wording when lower-casing `name` would break a proper noun, e.g. 'Lock Upp PR' */
+  ctaName?: string
   icon: string
   /** <title> before " | PXR Infinity": ≤ 45 characters, starts with the main keyword */
   metaTitle: string
@@ -77,6 +79,7 @@ const PENDING_RANGE = '' // TODO(Sid): replace with a confirmed ₹ range, e.g. 
 const instagramPromotion: LandingPage = {
   path: '/services/instagram-promotion',
   name: 'Instagram Promotion',
+  ctaName: 'Instagram promotion',
   icon: 'Camera',
   metaTitle: 'Instagram Promotion Services India',
   metaDescription:
@@ -248,6 +251,11 @@ const instagramPromotion: LandingPage = {
       q: 'What do I get in the report?',
       a: 'A live link to every post, with the page, date, views, reach and engagement, plus notes on which pages and formats worked best.',
     },
+    {
+      q: 'Are you a reels marketing agency?',
+      a: 'Reels are most of what we place. We write reel scripts for meme pages, brief creators to make reels with your product or song, and push your own reels through pages that fit your audience. Our guide on going viral on Instagram reels covers what makes a reel travel.',
+      cta: { label: 'Read: how to go viral on Instagram reels', href: '/blog/how-to-go-viral-on-instagram-reels' },
+    },
   ],
   related: [
     { title: 'Meme Marketing', desc: 'Full meme campaigns: strategy, creation and page network.', href: '/services/meme-marketing' },
@@ -256,7 +264,8 @@ const instagramPromotion: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Your post or reel placed on the right meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'YouTube Promotion', desc: 'Videos, Shorts and channels pushed through creators and pages.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-13',
+  showLastUpdated: true,
 }
 
 /* ======================================================================== */
@@ -266,6 +275,7 @@ const instagramPromotion: LandingPage = {
 const youtubePromotion: LandingPage = {
   path: '/services/youtube-promotion',
   name: 'YouTube Promotion',
+  ctaName: 'YouTube promotion',
   icon: 'Tv',
   metaTitle: 'YouTube Promotion Services in India',
   metaDescription:
@@ -618,6 +628,7 @@ const memePagePromotion: LandingPage = {
     paragraphs: [
       'Meme page promotion is paying meme pages to post your content, usually a meme, carousel or reel built around your product, film, song or person, so their followers see it in their normal feed. Done well, it doesn’t look like an ad. It looks like the page’s usual post, with you in it.',
       'It’s the placement part of a full campaign from a [meme marketing agency in India](/services/meme-marketing). Some clients come with memes already made and just need the right pages. Others want us to write the memes too. Either way, the page choice decides most of the result.',
+      'Pages come from our [meme page network](/network) of 25,000+ Hindi, English and regional pages, filtered by audience, language and engagement for each brief.',
     ],
   },
   included: [
@@ -731,7 +742,8 @@ const memePagePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages plus entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Hashtag Campaigns', desc: 'The same moment, on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-13',
+  showLastUpdated: true,
 }
 
 /* ======================================================================== */
