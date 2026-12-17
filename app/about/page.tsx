@@ -6,7 +6,8 @@ import { Marquee } from '@/components/sections/Marquee'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { FindUsOn } from '@/components/ui/FindUsOn'
 import { SocialLinks } from '@/components/ui/SocialIcons'
-import { RealWorkBlock } from '@/components/sections/PageBlocks'
+import { RealWorkBlock, realReachFaq } from '@/components/sections/PageBlocks'
+import { Faq } from '@/components/sections/Faq'
 import { ENTITY_DESCRIPTION } from '@/lib/site'
 import Link from 'next/link'
 import { Icon } from '@/components/ui/Icon'
@@ -35,6 +36,13 @@ const howWeWork = [
     title: 'Our network',
     desc: 'Meme pages, entertainment and news media, paparazzi photographers, creators and fan communities across India, including regional pages.',
   },
+]
+
+const aboutFaqs = [
+  { q: 'What does PXR Infinity do?', a: ENTITY_DESCRIPTION },
+  realReachFaq,
+  { q: 'Where does PXR Infinity work?', a: 'Across India. We plan and run campaigns remotely over WhatsApp, calls and email, in Hindi, English and regional languages.' },
+  { q: 'How do I start a campaign with PXR Infinity?', a: 'Share your goal, dates and audience on WhatsApp or through the form below. We send a written plan and quote, and work starts once you approve it.' },
 ]
 
 const values = [
@@ -172,6 +180,8 @@ export default function AboutPage() {
       <section aria-label="Platforms we work on" className="border-y border-line py-10">
         <Marquee items={platforms} label="Platforms we work on" />
       </section>
+
+      <Faq faqs={aboutFaqs} title="About PXR Infinity: FAQs" />
 
       <CtaSection title={<>Kaam dekhna hai? Let’s talk.</>} />
     </>

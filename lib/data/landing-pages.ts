@@ -192,6 +192,32 @@ const instagramPromotion: LandingPage = {
         'What happens if a page misses a date or deletes a post early',
       ],
     },
+    {
+      id: 'promotion-vs-ads',
+      eyebrow: 'Compare',
+      title: 'Instagram promotion vs Instagram ads: which works better?',
+      paragraphs: [
+        'Instagram ads buy a set number of impressions in the feed; promotion through meme pages, entertainment pages and creators puts your post where people choose to look. Ads suit offers with a link; page and creator promotion suits awareness, launches and reels you want shared. Many brands use both.',
+      ],
+      table: {
+        caption: 'Instagram promotion vs Instagram ads',
+        head: ['', 'Page and creator promotion', 'Instagram ads'],
+        rows: [
+          ['Where it appears', 'On pages and profiles people follow', 'In the feed and stories, marked as sponsored'],
+          ['How it feels', 'A post people share', 'An ad'],
+          ['Best for', 'Awareness, launches, reels', 'Offers, retargeting, direct response'],
+          ['What to measure', 'Reach, shares, saves, comments', 'Impressions, clicks, cost per result'],
+        ],
+      },
+    },
+    {
+      id: 'instagram-hindi',
+      eyebrow: 'Hinglish',
+      title: 'Instagram promotion kaise kare?',
+      paragraphs: [
+        'Pehle goal decide karo: followers, launch ya awareness. Phir sahi meme pages, entertainment pages ya creators chuno jinke followers aapke customers jaise hain, aur post ek saath live karo. Poora tareeka padho [Instagram promotion kaise kare](/blog/instagram-promotion-kaise-kare) aur [Instagram promotion kya hota hai](/blog/instagram-promotion-kya-hota-hai).',
+      ],
+    },
   ],
   proof: {
     title: 'Instagram campaigns we’ve run',
@@ -384,6 +410,32 @@ const youtubePromotion: LandingPage = {
         'Chapters on long videos, so people can jump to what they came for',
         'A pinned comment that starts the conversation',
         'An end screen pointing to the next video',
+      ],
+    },
+    {
+      id: 'promotion-vs-ads',
+      eyebrow: 'Compare',
+      title: 'YouTube promotion vs YouTube ads: which should you use?',
+      paragraphs: [
+        'YouTube ads show your video as a skippable or in-feed ad to a targeted audience; promotion sends viewers from meme pages, creators, X and entertainment pages to watch it because they want to. Ads suit a fixed view target; outside promotion brings viewers who are more likely to comment, share and subscribe. Read [YouTube promotion cost in India](/blog/youtube-promotion-cost-india).',
+      ],
+      table: {
+        caption: 'YouTube promotion vs YouTube ads',
+        head: ['', 'Outside promotion', 'YouTube ads'],
+        rows: [
+          ['Where viewers come from', 'Meme pages, creators, X, entertainment pages', 'YouTube’s ad placements'],
+          ['Viewer intent', 'Chose to click', 'Shown an ad'],
+          ['Best for', 'Launches, music videos, channel growth', 'Fixed view targets, retargeting'],
+          ['What to measure', 'Watch time, comments, subscribers gained', 'Views, view rate, cost per view'],
+        ],
+      },
+    },
+    {
+      id: 'youtube-hindi',
+      eyebrow: 'Hinglish',
+      title: 'YouTube channel promote kaise kare?',
+      paragraphs: [
+        'Upload ke pehle 48 ghante sabse zaroori hote hain. Video ko meme pages, creators aur X pe share karwao jahan aapke viewers pehle se hain, Shorts se long video tak le jao, aur har upload ke saath yeh dohrao. Shorts ke liye padho [how to go viral on YouTube Shorts](/blog/how-to-go-viral-on-youtube-shorts).',
       ],
     },
   ],

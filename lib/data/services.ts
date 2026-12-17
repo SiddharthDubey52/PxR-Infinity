@@ -100,6 +100,7 @@ export const services: Service[] = [
     ],
     idealFor: ['Startups and D2C brands', 'Celebrities and public figures', 'Film, OTT and music releases', 'Founders building authority'],
     faqs: [
+      { q: 'PR agency kya karti hai?', a: 'PR agency aapki kahani dhoondhti hai, use news portals, entertainment websites aur paps pages pe publish karwati hai, aur har live link ki report deti hai. Earned aur sponsored, dono tarah ki coverage hoti hai.', cta: { label: 'Read: PR agency kya karti hai', href: '/blog/pr-agency-kya-karti-hai' } },
       { q: 'What does a PR agency in India actually do?', a: 'A PR agency finds the story in your brand or work, gets it published by news portals, entertainment sites and social media pages, and manages how you show up in search. We combine classic media coverage with digital PR, so your coverage also travels on Instagram and X.' },
       { q: 'Which publications can you get me featured in?', a: 'It depends on your story, timing and budget. After the brief we share a media list with options across news, business and entertainment portals and paps pages, so you know where you will appear before you commit.' },
       { q: 'Do you handle press release distribution in India?', a: 'Yes. We write the release, send it to the right national, regional and entertainment desks, and follow up. You get every live link in your coverage report.' },
@@ -123,6 +124,35 @@ export const services: Service[] = [
         paragraphs: [
           'A good PR firm in India does three things: finds the angle an editor or page admin will actually use, gets it published where your audience reads, and shows you the proof. Our media coverage services cover national, regional, business and entertainment portals, plus the paparazzi and entertainment pages that carry a story on Instagram.',
           'We also offer news article publishing services for sponsored features, and we always tell you which placements are earned and which are paid. For a launch or announcement, start with [press release distribution](/services/pr-media-coverage/press-release-distribution); for appearances and events, [paps page promotion](/services/pr-media-coverage/paps-page-promotion); for a young company, our page on [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
+        ],
+      },
+      {
+        id: 'pr-vs-advertising',
+        eyebrow: 'Compare',
+        title: 'PR vs advertising: which does your brand need?',
+        paragraphs: [
+          'PR earns attention through stories that other people publish about you; advertising buys space where you control the message. Most brands need both at different times: PR builds trust and search results, ads deliver a set number of impressions on a set date. Our guide to [PR vs advertising](/blog/pr-vs-advertising) goes deeper.',
+        ],
+        table: {
+          caption: 'PR vs advertising compared',
+          head: ['', 'PR', 'Advertising'],
+          rows: [
+            ['Who publishes it', 'News portals, entertainment sites and pages', 'You, on paid placements'],
+            ['How you pay', 'A plan fee, plus sponsored placements where used', 'Per impression, click or slot'],
+            ['How it reads', 'As news or a feature, so it earns more trust', 'As an ad, clearly marked'],
+            ['Control over wording', 'Shared with the editor or page', 'Full control'],
+            ['How long it lasts', 'Articles stay in search results for years', 'Stops when the spend stops'],
+            ['Best for', 'Launches, credibility, reputation', 'Direct response and offers'],
+          ],
+        },
+      },
+      {
+        id: 'hire-pr-agency',
+        eyebrow: 'Hiring',
+        title: 'How do you hire a PR team in India?',
+        paragraphs: [
+          'Start with a one-page brief: your story, goal, dates and the outlets your audience reads. Then ask each PR firm for linked coverage from the last few months, who will pitch your story, which placements are earned and which are sponsored, and what the coverage report includes. Our [checklist of questions to ask a PR agency](/blog/questions-to-ask-a-pr-agency) has the full list.',
+          'PR company chunna hai aur Hinglish mein samajhna hai? Padho [PR agency kaise choose kare](/blog/pr-agency-kaise-choose-kare). For young companies, our page on [PR for startups](/pr-for-startups-and-d2c-brands) covers launch coverage and founder stories.',
         ],
       },
       {
@@ -240,6 +270,24 @@ export const services: Service[] = [
         'PXR Infinity is a results-led meme marketing company in India. For one reality show contestant on Rise & Fall Season 2, our campaign ran on 450+ meme pages and 143 media page posts; across our work we have built a [network of 25,000+ meme pages](/network). Every result below links to the work behind it.',
       ),
       {
+        id: 'memes-vs-influencers-vs-ads',
+        eyebrow: 'Compare',
+        title: 'Meme pages vs influencers vs ads: which should a brand use?',
+        paragraphs: [
+          'Meme pages make a brand feel shared, influencers make it feel recommended, and ads buy a set placement but are easy to skip. Awareness campaigns often use meme pages and creators together, with ads for retargeting. Our guide compares [Instagram ads vs meme pages vs influencers](/blog/instagram-ads-vs-meme-pages-vs-influencers) in detail.',
+        ],
+        table: {
+          caption: 'Meme pages vs influencers vs ads',
+          head: ['', 'Meme pages', 'Influencers', 'Ads'],
+          rows: [
+            ['How it feels to the viewer', 'A post friends share', 'A recommendation', 'An ad'],
+            ['Best for', 'Reach and sharing, launches, moments', 'Trust, demos, consideration', 'Offers with a link, retargeting'],
+            ['Speed to go live', 'Hours to days', 'Days to weeks', 'Hours'],
+            ['What to measure', 'Shares, saves, reach, comments', 'Views, engagement, link clicks', 'Impressions, clicks, conversions'],
+          ],
+        },
+      },
+      {
         // The approved starting price lives in its own "Pricing" section near the CTA (MemePricing).
         id: 'cost',
         eyebrow: 'Cost',
@@ -317,6 +365,7 @@ export const services: Service[] = [
     ],
     idealFor: ['Celebrity birthdays & announcements', 'Movie, trailer and song releases', 'Reality-show contestants', 'Brand launches'],
     faqs: [
+      { q: 'How do you trend a hashtag on X in India?', a: 'Pick a unique, easy-to-type hashtag, build a content bank, brief real communities in advance, start the push in the best time window and monitor it live. Our step-by-step guide covers each step.', cta: { label: 'Read: how to plan an X trend', href: '/blog/how-to-plan-an-x-trend-campaign' } },
       { q: 'How does an X trend campaign work?', a: 'We pick a hashtag, prepare a content bank, brief fan clubs and active communities, and start the hashtag trend campaign at a set time. Our team watches the trend live and reports the peak rank, duration and post volume.' },
       { q: 'Can you promise a #1 trend?', a: 'No honest agency can promise a specific position, because trends depend on what else is happening that day. We share realistic targets in the plan based on your fanbase and budget, and plan the timing to give you the best possible shot.' },
       { q: 'Are the accounts real?', a: 'Yes. We work with real fan communities and active accounts. Fake activity gets filtered by X and can damage your reputation.' },
@@ -352,6 +401,34 @@ export const services: Service[] = [
           'A trend is hundreds or thousands of people posting about the same thing in a short window, and that doesn’t happen by accident. First we work out what the trend is for: a release, a birthday, a finale vote, a launch. That decides the hashtag, the tone and the time.',
           'Then we build a content bank of lines, images, short clips, GIFs and fan edits, so the posts don’t all look the same. Fan clubs and communities get a brief with the hashtag, start time and content. During the push our team watches the list, keeps content going out and changes the plan if something bigger takes over. After that, you get the report.',
           'For bigger moments we add Twitter Spaces, meme pages on Instagram and media coverage, so it also reaches people who don’t use X.',
+        ],
+      },
+      {
+        id: 'trend-vs-ads',
+        eyebrow: 'Compare',
+        title: 'X trend vs X ads vs influencer posts: what is the difference?',
+        paragraphs: [
+          'An X trend puts a hashtag on India’s trending list for a few hours through many real people posting at once; X ads buy a set number of impressions; influencer posts borrow one creator’s audience. Trends suit launch days and fan moments, ads suit offers with a link, and creators suit recommendations. Our guide on [Twitter trends vs Twitter ads](/blog/twitter-trends-vs-ads) compares them in detail.',
+        ],
+        table: {
+          caption: 'X trend vs X ads vs influencer posts',
+          head: ['', 'X trend', 'X ads', 'Influencer posts'],
+          rows: [
+            ['What you get', 'A hashtag on the trending list', 'Paid impressions in the feed', 'Posts on a creator’s profile'],
+            ['Who posts', 'Many real fans and communities', 'The brand', 'The creator'],
+            ['Best for', 'Launch days, releases, fan moments', 'Offers with a link', 'Recommendations and demos'],
+            ['How long it shows', 'Hours, while the push lasts', 'As long as the budget runs', 'Stays on the creator’s profile'],
+            ['What to measure', 'Peak position, duration, post volume', 'Impressions, clicks, cost per click', 'Views, engagement, link clicks'],
+          ],
+        },
+      },
+      {
+        id: 'hire-trend-agency',
+        eyebrow: 'Hiring',
+        title: 'How do you hire a team to trend your hashtag?',
+        paragraphs: [
+          'Send the occasion, the date and who the trend is for. Then ask the agency for screenshots of recent trends with their peak position, how the communities that post are briefed, and what the report includes. Our guide to [hiring help for an X trend](/blog/hiring-help-for-an-x-trend) lists the red flags.',
+          'We run trends for [movies and OTT releases](/blog/x-trends-for-film-and-ott-releases), [brands](/blog/x-trends-for-brands-india) and [reality show contestants](/blog/x-trends-for-reality-show-contestants). Hinglish mein samajhna hai? Padho [Twitter pe trend kaise karaye](/blog/twitter-pe-trend-kaise-karaye).',
         ],
       },
       {
@@ -448,7 +525,7 @@ export const services: Service[] = [
       { q: 'Is influencer marketing or meme marketing better for brand awareness?', a: 'They do different jobs. Creators make a brand feel recommended; meme pages make it feel shared. Many awareness campaigns use both in the same week.', cta: { label: 'Read: influencer vs meme marketing for brands', href: '/blog/influencer-vs-meme-marketing-for-brands' } },
       { q: 'Nano, micro or macro influencers — which is better?', a: 'It depends on the goal. Nano and micro creators usually give better engagement and trust for the cost; macro and celebrity creators give reach and instant credibility. Most of our plans mix both.' },
       { q: 'Do you run influencer marketing for movies?', a: 'Yes. For films and web series we line up creators for reactions, reviews, reel trends and cast collaborations, timed to the trailer, songs and release week.' },
-      { q: 'Do you check for fake followers?', a: 'Yes. We review engagement patterns, audience quality and past performance before a creator is shortlisted.' },
+      { q: 'Do you check that a creator’s followers are real?', a: 'Yes. We review engagement patterns, audience quality and past performance before a creator is shortlisted.' },
       { q: 'Can you run barter (product-only) campaigns?', a: 'Yes, especially with nano and micro creators. We will tell you honestly what to expect from barter versus paid.' },
       { q: 'What does an influencer marketing agency do?', a: 'It finds creators whose audience fits your goal, checks their engagement and audience quality, negotiates rates and usage rights, writes the brief, approves drafts, schedules posts and reports results creator by creator.' },
       { q: 'Do you run influencer marketing for song promotion?', a: 'Yes. For songs we brief dance, lip-sync, comedy and lifestyle creators to use the hook as reel audio in planned waves, so the track keeps showing up in feeds after release day.' },
@@ -472,6 +549,33 @@ export const services: Service[] = [
         '/services/influencer-marketing',
         'Our results speak for us. We run creators alongside meme pages, X trends and media, the same mix behind our reality show and OTT campaigns. Every result below links to the work behind it.',
       ),
+      {
+        id: 'creator-tiers',
+        eyebrow: 'Compare',
+        title: 'Nano, micro, macro or celebrity: which influencers should you use?',
+        paragraphs: [
+          'For awareness on a budget, many nano and micro creators usually reach further and feel more personal than one big name; macro and celebrity creators add scale and credibility for a launch. The follower bands below are common industry shorthand, not fixed rules. Read [nano vs macro influencers](/blog/nano-vs-macro-influencers) for more.',
+        ],
+        table: {
+          caption: 'Influencer tiers compared',
+          head: ['Tier', 'Typical followers', 'Best for', 'Watch out for'],
+          rows: [
+            ['Nano', 'Roughly 1K–10K', 'Trust, local reach, product seeding', 'Needs many creators to add up'],
+            ['Micro', 'Roughly 10K–100K', 'Niche audiences and steady engagement', 'Audience quality varies a lot'],
+            ['Macro', 'Roughly 100K–1M', 'Reach for a launch or release', 'Higher cost per post, less personal'],
+            ['Celebrity', '1M and above', 'Scale and headlines', 'Cost, and the message can get lost'],
+          ],
+        },
+      },
+      {
+        id: 'hire-influencer-agency',
+        eyebrow: 'Hiring',
+        title: 'How do you hire the right influencer team?',
+        paragraphs: [
+          'Share your product, audience and goal, then ask each agency for a sample creator shortlist with audience data, how they check audience quality, who owns the contracts and usage rights, and a past report. Our guide on [how to choose an influencer marketing agency](/blog/how-to-choose-influencer-marketing-agency) has a full checklist.',
+          'Influencer marketing kya hai? Simple shabdon mein: aise creators ke saath kaam karna jinke followers aapke customers jaise hain, taaki woh aapke product ko apni awaaz mein recommend karein. Rates samajhne ke liye padho [influencer rates in India](/blog/influencer-marketing-rates-india).',
+        ],
+      },
       {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
         id: 'cost',
@@ -553,6 +657,8 @@ export const services: Service[] = [
     ],
     idealFor: ['Film and Bollywood actors', 'TV and OTT actors', 'Singers and musicians', 'Influencers moving into mainstream'],
     faqs: [
+      { q: 'What is a Bollywood PR agency?', a: 'A Bollywood PR agency manages media, paparazzi coverage, fan clubs and social media for film actors and other entertainment personalities, usually around releases, appearances and announcements. We do this for film, TV and OTT talent.' },
+      { q: 'What is paid PR in Bollywood?', a: 'It usually means coverage a team pays for: sponsored articles, paid posts on entertainment pages or paid paparazzi coverage. It sits next to earned coverage, which media run because they find the story newsworthy.', cta: { label: 'Read: what PR means for actors', href: '/blog/what-does-pr-mean-for-actors' } },
       { q: 'Do you offer PR for TV actors as well as film actors?', a: 'Yes. We work with TV, OTT and film actors. TV actors often need help building a fan base and media presence that carries over to film and OTT roles.' },
       { q: 'Do you sign NDAs?', a: 'Yes. Confidentiality is standard for every celebrity and talent client, and we never name clients publicly without permission.' },
       { q: 'Is celebrity PR a monthly retainer?', a: 'Usually, yes — image is built consistently, not in one week. We also run one-off campaigns for releases and big moments.' },
@@ -578,6 +684,41 @@ export const services: Service[] = [
           'Our actor PR management covers film, OTT and TV. TV actors have their own page: [PR for TV actors](/pr-for-tv-actors). Creators moving into the mainstream, see [PR for YouTubers and creators](/pr-for-youtubers-and-creators). Fan clubs and paparazzi coverage have their own services too: [fan club management](/services/celebrity-pr/fan-club-management) and [paps page promotion](/services/pr-media-coverage/paps-page-promotion).',
           // TODO(Sid): name a celebrity client here only with their written OK. City line only if confirmed:
           // "We work with clients in Mumbai, Delhi and across India."
+        ],
+      },
+      {
+        id: 'celebrity-pr-full-form',
+        eyebrow: 'Basics',
+        title: 'What does PR stand for in celebrity PR?',
+        paragraphs: [
+          'PR stands for public relations: managing how the public sees a person through media, social media, fans and events. In celebrity PR, that means the stories, photos and conversations around an actor, singer or public figure, planned so they support the career. Read [what a celebrity PR agency does](/blog/what-does-a-celebrity-pr-agency-do) for the day-to-day work.',
+        ],
+      },
+      {
+        id: 'pr-vs-talent-management',
+        eyebrow: 'Compare',
+        title: 'Celebrity PR vs talent management vs social media management',
+        paragraphs: [
+          'They are three different jobs, and many actors need all three. A PR team manages public image and media; a talent manager finds and negotiates work; a social media team runs the actor’s own accounts. See [celebrity PR vs talent management](/blog/celebrity-pr-vs-talent-management).',
+        ],
+        table: {
+          caption: 'Celebrity PR vs talent management vs social media management',
+          head: ['', 'Celebrity PR', 'Talent management', 'Social media management'],
+          rows: [
+            ['Main job', 'Public image and media', 'Finding and negotiating work', 'Running the actor’s own accounts'],
+            ['Typical work', 'Features, interviews, paps, fan clubs, crisis response', 'Auditions, brand deals, contracts, dates', 'Posts, stories, replies, content calendar'],
+            ['Measured by', 'Coverage, sentiment, search results', 'Work booked and fees', 'Engagement and follower growth'],
+            ['Usually paid as', 'Monthly retainer or per project', 'A share of earnings', 'Monthly fee'],
+          ],
+        },
+      },
+      {
+        id: 'choose-celebrity-pr-agency',
+        eyebrow: 'Hiring',
+        title: 'How to pick a PR agency for celebrities and actors',
+        paragraphs: [
+          'Look for linked results with people at a similar stage of career, a clear plan for the next three months, honesty about what is paid and earned, and a team that will answer the phone on a bad news day. Our guide on [how actors choose a PR agency](/blog/how-actors-choose-a-pr-agency) walks through it.',
+          'Celebrity PR kya hota hai? Ek team jo media, paps, fan clubs aur social media ke through decide karti hai ki log aapko kaise dekhte hain. For how “paid PR” works in Bollywood, read [what PR means for actors](/blog/what-does-pr-mean-for-actors).',
         ],
       },
       {
@@ -924,6 +1065,7 @@ export const services: Service[] = [
     ],
     idealFor: ['Film producers and studios', 'OTT platforms and production houses', 'Independent and regional films', 'Short films and digital series'],
     faqs: [
+      { q: 'What are good movie promotion ideas?', a: 'Scene memes from the teaser, a trailer-day X trend, creator reaction videos, cast appearances on paps pages, a song-led reels push and a release-week hashtag. Pick the ones that suit the film’s audience and phase.', cta: { label: 'Read: movie promotion strategy', href: '/blog/movie-promotion-strategy-india' } },
       { q: 'How early should movie promotion start?', a: 'Ideally from the first teaser, a few weeks before release. Shorter timelines are possible and work best with a bigger push in release week.' },
       { q: 'Do you promote OTT web series?', a: 'Yes. We’ve run a season-long X campaign for Prime Video’s The Alliance, covering all 42 daily episodes. Web series promotion follows the same idea: keep the conversation going episode by episode.' },
       { q: 'Do you work on regional films?', a: 'Yes. For regional film promotion we select meme pages, creators and portals that match the language and region of your audience.' },
@@ -1038,6 +1180,34 @@ export const services: Service[] = [
         'PXR Infinity is a results-led movie promotion team: for Prime Video’s The Alliance we covered all 42 daily episodes on X and planned a finale-day trend that reached #1 in India. Every result below links to the work behind it.',
       ),
       {
+        id: 'promotion-channels',
+        eyebrow: 'Compare',
+        title: 'Which channels work for digital movie promotion?',
+        paragraphs: [
+          'Each channel does one job well, so a release plan usually mixes them by phase. Meme pages make scenes shareable, X trends give release day one conversation, creators add recommendations, paps pages cover the cast, and portals carry interviews. Our [movie promotion strategy guide](/blog/movie-promotion-strategy-india) shows how to sequence them.',
+        ],
+        table: {
+          caption: 'Digital movie promotion channels compared',
+          head: ['Channel', 'What it does', 'Best phase'],
+          rows: [
+            ['Meme pages', 'Turns scenes and dialogues into posts people share', 'Teaser, songs, release week'],
+            ['X trends', 'Gives the title one hashtag people talk about', 'Trailer day, release day'],
+            ['Influencers and creators', 'Reactions, reviews and recommendations', 'Trailer and release week'],
+            ['Paps and entertainment pages', 'Cast appearances, screenings and events', 'Promotions and premieres'],
+            ['Media portals', 'Interviews, features and announcements', 'Announcement through release'],
+          ],
+        },
+      },
+      {
+        id: 'hire-movie-agency',
+        eyebrow: 'Hiring',
+        title: 'How do you hire a team to promote a film?',
+        paragraphs: [
+          'Share the release date, platform, assets you can approve and the audience you want. Ask for linked campaigns for past titles, the page and creator list before you commit, and how release-week reporting works. See [what film marketing companies in India do](/blog/film-marketing-companies-in-india-what-they-do).',
+          'Movie promotion kaise kare, budget kitna lage? Our guide to [movie promotion cost in India](/blog/movie-promotion-cost-india) explains what changes the quote.',
+        ],
+      },
+      {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price (or set campaignsStartFrom).
         id: 'cost',
         eyebrow: 'Cost',
@@ -1146,6 +1316,33 @@ export const services: Service[] = [
         'Our results speak for us: the same mix of meme pages, creators and X trends behind our reality show and OTT campaigns. Every result below links to the work behind it.',
         // TODO(Sid): add a music case study (song, label, reels created, views) once you have one you can publish.
       ),
+      {
+        id: 'song-channels',
+        eyebrow: 'Compare',
+        title: 'Which channels promote a song best?',
+        paragraphs: [
+          'Songs spread when people use them, so the strongest channels are the ones where the hook gets reused: creators and meme pages in reels, then X trends and media around release day. See how [meme pages work for song launches](/blog/meme-pages-for-song-launches).',
+        ],
+        table: {
+          caption: 'Song promotion channels compared',
+          head: ['Channel', 'What it does', 'When to use it'],
+          rows: [
+            ['Creators and reels', 'Gets the hook used in short videos', 'Release week and after'],
+            ['Meme pages', 'Puts lyrics and visuals into shareable posts', 'Teaser and release week'],
+            ['X trends', 'Gives fans one hashtag for release day', 'Release day'],
+            ['Media and portals', 'Artist interviews and features', 'Around the release'],
+            ['Fan communities', 'Keeps the song shared after the first week', 'Weeks after release'],
+          ],
+        },
+      },
+      {
+        id: 'hire-music-agency',
+        eyebrow: 'Hiring',
+        title: 'How do you hire a team to promote a song?',
+        paragraphs: [
+          'Send the release date, the hook you want people to use, the language and the audience. Ask for past song campaigns with links, which creators and pages they would use, and what the report will show. Song viral kaise kare? Read our Hinglish guide, [song viral kaise kare](/blog/song-viral-kaise-kare). For labels and artists, see [PR for music labels and artists](/pr-for-music-labels-and-artists).',
+        ],
+      },
       {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
         id: 'cost',
@@ -1319,6 +1516,33 @@ export const services: Service[] = [
         'Our results speak for us: the same team that keeps reality show contestants defended every day of a season, across Bigg Boss, Lock Upp and Rise & Fall. Every result below links to the work behind it.',
       ),
       {
+        id: 'crisis-vs-orm',
+        eyebrow: 'Compare',
+        title: 'Crisis PR vs online reputation management: what is the difference?',
+        paragraphs: [
+          'Crisis PR is the fast response in the first hours and days after a story turns; online reputation management is the slower work of making sure accurate, current coverage is what people find later. Most cases need crisis PR first, then ORM. See [online reputation management](/services/crisis-pr-reputation-management/online-reputation-management).',
+        ],
+        table: {
+          caption: 'Crisis PR vs online reputation management',
+          head: ['', 'Crisis PR', 'Online reputation management'],
+          rows: [
+            ['When', 'Hours and days after a story breaks', 'Weeks and months after'],
+            ['Main job', 'A calm, factual response and context', 'Accurate coverage and active profiles in search'],
+            ['Typical work', 'Statements, media briefings, fan and team messaging', 'New coverage, profile updates, responses to old stories'],
+            ['Measured by', 'Sentiment and how fast the story settles', 'What appears on the first page of search'],
+          ],
+        },
+      },
+      {
+        id: 'negative-news',
+        eyebrow: 'Search',
+        title: 'Can negative news be removed from Google?',
+        paragraphs: [
+          'Usually not directly. A publisher can update or remove its own article, and some content can be reported through legal or platform channels, but no agency can delete a fair news story from Google. What works honestly is publishing accurate, current coverage so it appears first, and responding to old stories with facts. Read [what online reputation management means](/blog/online-reputation-management-meaning).',
+          'Trolling ka jawab kaise dein bina baat badhaye? Padho [trolling ka jawab kaise de](/blog/trolling-ka-jawab-kaise-de).',
+        ],
+      },
+      {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
         id: 'cost',
         eyebrow: 'Cost',
@@ -1373,6 +1597,7 @@ export const services: Service[] = [
     ],
     idealFor: ['Brands and startups', 'Celebrities and public figures', 'Creators who want to focus on creating', 'Restaurants and local businesses'],
     faqs: [
+      { q: 'Social media management kya hota hai?', a: 'Aapke Instagram, YouTube, LinkedIn ya X accounts ko har mahine plan karna, content banana, post karna, comments ka jawab dena aur report dena. Hum yeh celebrities, creators aur brands ke liye karte hain.' },
       { q: 'Which platforms do you manage?', a: 'Instagram, X, YouTube (Shorts and community) and LinkedIn. We recommend focusing where your audience actually is.' },
       { q: 'Do you work with clients anywhere in India?', a: 'Yes. Social media work happens online, so we manage accounts for brands, celebrities and creators across India.' },
       { q: 'How many posts per month?', a: 'It depends on the package — see our packages page or ask for a custom plan.' },
@@ -1411,6 +1636,32 @@ export const services: Service[] = [
         '/services/social-media-management',
         'Our results speak for us: the team that runs contestants’ accounts every day of a reality show season, and the meme page network and X trends behind our campaigns. Every result below links to the work behind it.',
       ),
+      {
+        id: 'in-house-vs-agency',
+        eyebrow: 'Compare',
+        title: 'In-house team, freelancer or agency: which should you hire?',
+        paragraphs: [
+          'An in-house team knows the brand best, a freelancer is cheapest for a single platform, and an agency brings a full team plus reach beyond your own accounts. Small businesses often start with a freelancer or agency and bring it in-house later. Read [in-house vs agency social media](/blog/in-house-vs-agency-social-media).',
+        ],
+        table: {
+          caption: 'In-house vs freelancer vs agency for social media',
+          head: ['', 'In-house team', 'Freelancer', 'Agency'],
+          rows: [
+            ['Cost', 'Salaries and tools', 'Lowest for one platform', 'Monthly fee for a whole team'],
+            ['Skills', 'What you hire for', 'Usually one or two skills', 'Strategy, design, video, community'],
+            ['Reach beyond your accounts', 'Limited', 'Limited', 'Meme pages, creators and trends when needed'],
+            ['Best for', 'Large brands with steady output', 'Small, single-platform needs', 'Brands and public figures who want one team'],
+          ],
+        },
+      },
+      {
+        id: 'hire-smm',
+        eyebrow: 'Hiring',
+        title: 'How do you hire a social media team?',
+        paragraphs: [
+          'Decide which platforms matter, how many posts you need each month and who approves them. Then ask agencies for sample calendars and reports, who writes and designs, and how fast they reply to comments. Our guide to [what social media management includes](/blog/social-media-management-scope) helps you compare scopes, and [social media management cost in India](/blog/social-media-management-cost-india) explains pricing.',
+        ],
+      },
       {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
         id: 'cost',
@@ -1509,6 +1760,32 @@ export const services: Service[] = [
         '/services/personal-branding',
         'Our results speak for us, including the Rise & Fall Season 2 winner, a TV debater whose campaign ran on 246 media and meme page posts and 73 news articles. Every result below links to the work behind it.',
       ),
+      {
+        id: 'branding-vs-pr',
+        eyebrow: 'Compare',
+        title: 'Personal branding vs PR vs social media management',
+        paragraphs: [
+          'Personal branding is the long-term story of who you are and why people should trust you; PR gets that story into the media; social media management runs your accounts day to day. A personal brand uses all three. Read [personal branding kya hai](/blog/personal-branding-kya-hai) for a Hinglish explainer.',
+        ],
+        table: {
+          caption: 'Personal branding vs PR vs social media management',
+          head: ['', 'Personal branding', 'PR', 'Social media management'],
+          rows: [
+            ['Main job', 'Define and build how people see you', 'Get your story published by others', 'Run your accounts every day'],
+            ['Typical work', 'Positioning, content themes, profiles, talks', 'Features, interviews, press releases', 'Posts, replies, calendar, reports'],
+            ['Time frame', 'Months to years', 'Around news and milestones', 'Ongoing, monthly'],
+            ['Measured by', 'Inbound opportunities and search results', 'Coverage and reach', 'Engagement and growth'],
+          ],
+        },
+      },
+      {
+        id: 'hire-personal-branding',
+        eyebrow: 'Hiring',
+        title: 'How do you hire someone to build your personal brand?',
+        paragraphs: [
+          'Be clear on what you want the brand to lead to: clients, speaking, hiring, investment or roles. Then ask agencies how much of your time they need, who writes in your voice, which platforms they recommend for your goal and what they will report each month. Our [PR for YouTubers and creators](/pr-for-youtubers-and-creators) page covers creators specifically.',
+        ],
+      },
       {
         // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
         id: 'cost',
