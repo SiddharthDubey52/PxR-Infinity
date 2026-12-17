@@ -7,7 +7,7 @@
 export const quickAnswers: Record<string, string> = {
   /* ---------------- Services ---------------- */
   '/services/meme-marketing':
-    'A meme marketing agency writes original memes about your brand, film or launch and posts them on meme pages your audience already follows, then reports reach and comments page by page. PXR Infinity runs meme marketing across India in Hindi, English and regional languages; campaigns start from ₹10,000 and the team has delivered 63+ campaigns.',
+    'A meme marketing agency writes original memes about your brand, film or launch and posts them on meme pages your audience already follows, then reports reach and comments page by page. PXR Infinity runs meme marketing across India in Hindi, English and regional languages; the team has delivered 63+ campaigns.',
   '/services/brand-campaigns':
     'A brand campaign agency plans and runs the content that gets a brand talked about: memes, topical posts, X trends, creators and entertainment pages, timed to one moment. PXR Infinity runs brand awareness campaigns across India with the same meme page network (25,000+ pages) and trend team behind its reality show and OTT work.',
   '/services/x-twitter-trends':
@@ -43,7 +43,7 @@ export const quickAnswers: Record<string, string> = {
   '/services/x-twitter-trends/hashtag-campaigns':
     'A Twitter hashtag campaign is one hashtag planned hour by hour: a unique tag, a content bank of posts and images, real fan communities briefed in advance, and a push at the best time window. PXR Infinity has run 650+ X trends, three of them #1 in India for [Mridul Tiwari](/work/mridul-tiwari-bigg-boss-19-x-trends).',
   '/services/meme-marketing/meme-page-promotion':
-    'Meme page promotion means your post or reel goes live on meme pages your audience follows, chosen by niche, language and engagement quality, not follower count alone. PXR Infinity runs meme page promotion across India and reports every post with a link, from a network built over 63+ campaigns.',
+    'Meme page promotion means your post or reel goes live on meme pages your audience follows, chosen by niche, language and engagement quality, not follower count alone. PXR Infinity runs meme page promotion across India, from a network built over 63+ campaigns, and you can ask for the links to every post in your campaign.',
   '/services/pr-media-coverage/paps-page-promotion':
     'Paps page promotion gets photos and videos of an appearance, event or launch posted on paparazzi and entertainment Instagram pages the audience follows. PXR Infinity coordinates paps coverage for celebrities, contestants and brands in India; for the [Rise & Fall Season 2 winner](/work/shehzad-poonawalla-rise-and-fall-winner) it ran 246 media and meme page posts.',
   '/services/x-twitter-trends/twitter-spaces':

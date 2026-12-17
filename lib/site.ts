@@ -22,7 +22,7 @@ export const CONTACT_EMAIL = 'contact@pxrinfinity.com'
  * TODO(Sid): approve. Once approved, paste the same text on LinkedIn and in directory listings.
  */
 export const ENTITY_DESCRIPTION =
-  'PXR Infinity is an India-based PR and digital campaign agency for reality show contestants, celebrities and brands. It runs meme and moment marketing, X (Twitter) trend campaigns, influencer and paps-page campaigns, and media coverage, and has delivered 63+ campaigns, including Bigg Boss, Lock Upp and Rise & Fall contestants.'
+  'PXR Infinity is a PR and meme marketing agency in India — a viral marketing agency and Gen Z marketing agency for brands, celebrities, creators, films, music and reality-show contestants. 63+ campaigns delivered, including Bigg Boss, Lock Upp and Rise & Fall contestants.'
 
 export const site = {
   name: 'PXR Infinity',

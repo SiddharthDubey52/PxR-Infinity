@@ -278,7 +278,7 @@ const instagramPromotion: LandingPage = {
     },
     {
       q: 'What do I get in the report?',
-      a: 'A live link to every post, with the page, date, views, reach and engagement, plus notes on which pages and formats worked best.',
+      a: 'The page, date, views, reach and engagement for each placement, plus notes on which pages and formats worked best. You can ask for the links to every post in your campaign.',
     },
     {
       q: 'Are you a reels marketing agency?',
@@ -678,7 +678,7 @@ const memePagePromotion: LandingPage = {
   mainKeyword: 'meme page promotion services',
   serviceType: 'Meme page promotion services',
   promise:
-    'We place your meme, reel or post on meme pages picked for your audience, write it so it fits each page, and send you a link to every post.',
+    'We place your meme, reel or post on meme pages picked for your audience, write it so it fits each page, and you can ask for the links to every post in your campaign.',
   whatIs: {
     title: 'What is meme page promotion?',
     paragraphs: [

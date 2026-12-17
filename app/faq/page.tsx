@@ -14,7 +14,7 @@ const TITLE = 'FAQ: PR, Meme Marketing and X Trends'
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
   description:
-    'Answers to the questions clients ask most about meme marketing, brand campaigns, X trends, Bigg Boss and reality show PR, celebrity PR and working with PXR Infinity.',
+    'Answers to the questions clients ask most about meme marketing, brand campaigns, X trends, Bigg Boss and reality show PR, celebrity PR and working with us.',
   path: PATH,
 })
 

@@ -204,11 +204,11 @@ export const services: Service[] = [
     h1: 'Meme marketing agency in India — 25,000+ meme pages, memes that sell',
     metaTitle: 'Meme Marketing Agency in India – 25K+ Pages',
     metaDescription:
-      'Meme marketing agency in India for brands, films and startups: original memes, Instagram meme page promotion and regional campaigns, from ₹10,000.',
+      'Meme marketing agency in India for brands, films and startups: original memes, Instagram meme page promotion and regional campaigns.',
     mainKeyword: 'meme marketing agency in India',
     serviceType: 'Meme marketing',
     intro: [
-      'Meme marketing is getting your brand, film or launch into the memes people already share, through original memes posted on the meme pages your audience follows. PXR Infinity runs meme marketing services across a network of 25,000+ meme pages in Hindi, English and regional languages.',
+      'Meme marketing is getting your brand, film or launch into the memes people already share, through original memes posted on the meme pages your audience follows. PXR Infinity runs meme marketing services in Hindi, English and regional languages.',
       'Indians spend hours a day on meme pages. That is where culture moves first — and where ads are skipped fastest. As a meme marketing agency in India, we put your brand inside the content people already love, in a language they already speak.',
       'Our meme marketing company handles everything: we write the memes, pick the right pages for your audience — Hindi, English and regional — and run Instagram meme page promotion with scheduled posting across pages, so your campaign reaches audiences together. Funny when it should be, sharp when it needs to be, and always on-brand.',
     ],
@@ -1836,7 +1836,7 @@ export const services: Service[] = [
       { title: 'Meme and entertainment page plan', desc: 'Pages picked by audience, language and engagement quality, posting in planned waves.' },
       { title: 'X trend', desc: 'A hashtag, a content bank and real communities briefed for a launch or campaign day.' },
       { title: 'Creators and paps pages', desc: 'Creator posts in their own voice and entertainment page coverage for events and launches.' },
-      { title: 'One report', desc: 'Every post with its link, reach, engagement, trend peak and comment sentiment.' },
+      { title: 'One report', desc: 'Reach, engagement, trend peak and comment sentiment; you can ask for the links to every post in your campaign.' },
     ],
     process: [
       { title: 'Brief', desc: 'Goal, audience, product, dates, tone and the lines the brand won’t cross.' },

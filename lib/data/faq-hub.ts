@@ -72,11 +72,11 @@ export const faqGroups: HubGroup[] = [
     id: 'working-with-us',
     title: 'Working with PXR Infinity',
     faqs: [
-      { q: 'Is the reach real?', a: `Yes. ${REAL_WORK_TEXT} You get links to every post in the report.` },
+      { q: 'Is the reach real?', a: `Yes. ${REAL_WORK_TEXT}` },
       { q: 'PR team kaise hire karein?', a: 'Apna goal, dates aur budget WhatsApp pe bhejo. Hum ek short call ke baad plan aur quote share karte hain, aur kaam written plan approve hone ke baad hi start hota hai. Pehle compare karna hai? Padho [PR agency kaise choose kare](/blog/pr-agency-kaise-choose-kare).' },
       { q: 'Do you work across India?', a: 'Yes. We work with clients across India, in Hindi, English and regional languages, and plan everything remotely over WhatsApp, calls and email.' },
       { q: 'Do you work with startups?', a: 'Yes. We start with the channels that give the most attention for the budget, often meme pages and one launch-day trend. See [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).' },
-      { q: 'What do I get in the report?', a: 'Every post with its link, plus reach, engagement, comment sentiment and, for X campaigns, the trend’s peak position and duration. If something didn’t work, the report says so.' },
+      { q: 'What do I get in the report?', a: 'Reach, engagement, comment sentiment and, for X campaigns, the trend’s peak position and duration, and you can ask for the links to every post in your campaign. If something didn’t work, the report says so.' },
     ],
   },
 ]
