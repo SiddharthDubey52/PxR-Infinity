@@ -16,11 +16,19 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.pxrinf
 /** The one contact address used across the site (mailto links, footer, contact page, JSON-LD). */
 export const CONTACT_EMAIL = 'contact@pxrinfinity.com'
 
+/**
+ * The ONE description of who PXR Infinity is. Used word-for-word in the Organization JSON-LD,
+ * the /about intro, the footer blurb and /llms.txt (keep public/llms.txt in step if you edit it).
+ * TODO(Sid): approve. Once approved, paste the same text on LinkedIn and in directory listings.
+ */
+export const ENTITY_DESCRIPTION =
+  'PXR Infinity is an India-based PR and digital campaign agency for reality show contestants, celebrities and brands. It runs meme and moment marketing, X (Twitter) trend campaigns, influencer and paps-page campaigns, and media coverage, and has delivered 63+ campaigns, including Bigg Boss, Lock Upp and Rise & Fall contestants.'
+
 export const site = {
   name: 'PXR Infinity',
   legalName: 'PXR Infinity',
   tagline: 'Infinite Reach. Real Hype.',
-  alternateNames: ['pxrinfinity', 'PXR', 'PxR Infinity', 'PXRInfinity', 'PXR Infinity Agency'],
+  alternateNames: ['PXR ∞', 'PXR Infinity Agency', 'pxrinfinity', 'PXR', 'PxR Infinity', 'PXRInfinity'],
   description:
     'PXR Infinity is a PR, meme marketing and X trends agency in India. 63+ campaigns, 25,000+ meme pages, 650+ trends. Get a free proposal on WhatsApp.',
   locale: 'en_IN',
@@ -38,14 +46,16 @@ export const site = {
   socials: {
     instagram: 'https://www.instagram.com/pxrinfinity',
     x: 'https://x.com/pxrinfinity',
-    linkedin: '', // TODO: add your LinkedIn page URL, e.g. 'https://www.linkedin.com/company/pxrinfinity'
-    youtube: '',
+    linkedin: 'https://www.linkedin.com/company/pxrinfinity',
+    youtube: '', // TODO(Sid): add the YouTube channel URL if there is one
   },
 
   // Directory / review profiles. Shown as "Find us on" in the footer and on /about, and added to
   // Organization "sameAs", only once a URL is filled in. Never show a rating that isn't on the directory itself.
   directories: {
-    clutch: '', // TODO(Sid): add profile URLs — e.g. 'https://clutch.co/profile/pxr-infinity'
+    // TODO(Sid): add profile URLs once live (Clutch, Sortlist, GoodFirms, Semrush Agency Directory, Justdial,
+    // IndiaMART, Crunchbase). Each one is then linked in "Find us on" and added to Organization sameAs.
+    clutch: '', // e.g. — e.g. 'https://clutch.co/profile/pxr-infinity'
     designrush: '',
     goodfirms: '',
     googleBusiness: '',

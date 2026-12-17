@@ -15,6 +15,9 @@ import { getService } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
 import { getAllPosts } from '@/lib/blog'
 import { pageMetadata } from '@/lib/seo'
+import { MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, realReachFaq } from '@/components/sections/PageBlocks'
+import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
+import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 const d = (i: number) => ({ '--d': `${(i % 3) * 80}ms` }) as CSSProperties
 
@@ -31,6 +34,8 @@ export async function AudiencePage({ slug }: { slug: string }) {
   const work = a.caseStudies.map((c) => publishedCaseStudies.find((x) => x.slug === c && !x.noindex)).filter((c) => c !== undefined)
   const all = await getAllPosts()
   const posts = a.posts.map((p) => all.find((x) => x.slug === p)).filter((p) => p !== undefined)
+  const path = `/${a.slug}`
+  const realWork = realWorkPages.has(path)
 
   return (
     <>
@@ -40,6 +45,8 @@ export async function AudiencePage({ slug }: { slug: string }) {
           <WhatsAppButton message={`Hi PXR Infinity! I'm interested in ${a.mainKeyword}.`} />
         </div>
       </PageHero>
+
+      {quickAnswers[path] && <QuickAnswer text={quickAnswers[path]} />}
 
       <section className="pb-20 sm:pb-28">
         <div className="container-x grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:gap-20">
@@ -85,6 +92,8 @@ export async function AudiencePage({ slug }: { slug: string }) {
         </div>
       </section>
 
+      <MidCta service={a.mainKeyword.charAt(0).toUpperCase() + a.mainKeyword.slice(1)} />
+
       {a.sections.map((s, i) => (
         <section key={s.title} className="py-20 sm:py-24" aria-labelledby={`s-${i}`}>
           <div className="container-x max-w-4xl">
@@ -126,7 +135,13 @@ export async function AudiencePage({ slug }: { slug: string }) {
         </div>
       </section>
 
-      <Faq faqs={a.faqs} title={`${a.mainKeyword.charAt(0).toUpperCase()}${a.mainKeyword.slice(1)}: FAQs`} />
+      {realWork && <RealWorkBlock />}
+
+      {seasonUpdates[path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[path]} />}
+
+      {videoSlots[path] && <VideoSlot id={videoSlots[path]} />}
+
+      <Faq faqs={realWork ? [...a.faqs, realReachFaq] : a.faqs} title={`${a.mainKeyword.charAt(0).toUpperCase()}${a.mainKeyword.slice(1)}: FAQs`} />
 
       {posts.length > 0 && (
         <section className="border-t border-line py-24" aria-labelledby="reading-title">
@@ -147,7 +162,9 @@ export async function AudiencePage({ slug }: { slug: string }) {
         </section>
       )}
 
-      <CtaSection title={<>Chalo, let’s plan it together.</>} />
+      <WhoWeWorkWith currentPath={path} />
+
+      <CtaSection title={<>Chalo, let’s plan it together.</>} whatsappMessage={`Hi PXR Infinity! I'm interested in ${a.mainKeyword}.`} />
     </>
   )
 }

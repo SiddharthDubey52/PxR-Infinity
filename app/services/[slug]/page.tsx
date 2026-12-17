@@ -17,6 +17,10 @@ import { getService, services } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
 import { getAllPosts } from '@/lib/blog'
 import { pageMetadata, serviceLd } from '@/lib/seo'
+import { MemePricing, MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, realReachFaq } from '@/components/sections/PageBlocks'
+import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
+import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
+import { memeOffer } from '@/lib/data/pricing'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -51,10 +55,13 @@ export default async function ServicePage({ params }: Props) {
   const allPosts = await getAllPosts()
   const posts = s.relatedPosts.map((slug) => allPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined)
   const path = `/services/${s.slug}`
+  const isMeme = s.slug === 'meme-marketing'
+  const realWork = realWorkPages.has(path)
+  const faqs = realWork ? [...s.faqs, realReachFaq] : s.faqs
 
   return (
     <>
-      <JsonLd data={serviceLd({ name: s.name, description: s.metaDescription, path, serviceType: s.serviceType })} />
+      <JsonLd data={{ ...serviceLd({ name: s.name, description: s.metaDescription, path, serviceType: s.serviceType }), ...(isMeme ? { offers: memeOffer } : {}) }} />
 
       <PageHero
         crumbs={[
@@ -70,6 +77,8 @@ export default async function ServicePage({ params }: Props) {
           <WhatsAppButton message={`Hi PXR Infinity! I'm interested in ${s.name}.`} />
         </div>
       </PageHero>
+
+      {quickAnswers[path] && <QuickAnswer text={quickAnswers[path]} />}
 
       {/* Intro */}
       <section className="pb-20 sm:pb-28">
@@ -137,6 +146,8 @@ export default async function ServicePage({ params }: Props) {
           </ol>
         </div>
       </section>
+
+      <MidCta service={s.name} />
 
       {/* Long-form sections (hub pages) */}
       {s.sections?.map((sec) =>
@@ -228,7 +239,13 @@ export default async function ServicePage({ params }: Props) {
         </section>
       )}
 
-      <Faq faqs={s.faqs} title={`${s.name} FAQs`} />
+      {realWork && <RealWorkBlock />}
+
+      {seasonUpdates[path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[path]} />}
+
+      {videoSlots[path] && <VideoSlot id={videoSlots[path]} />}
+
+      <Faq faqs={faqs} title={`${s.name} FAQs`} />
 
       {/* Further reading */}
       {posts.length > 0 && (
@@ -262,7 +279,15 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <CtaSection defaultService={s.name} title={<>Let’s plan your {s.name.toLowerCase()} campaign.</>} />
+      <WhoWeWorkWith currentPath={path} />
+
+      {isMeme && <MemePricing />}
+
+      <CtaSection
+        defaultService={s.name}
+        whatsappMessage={`Hi PXR Infinity! I'm interested in ${s.name}.`}
+        title={<>Let’s plan your {s.ctaName ?? s.name.toLowerCase()} campaign.</>}
+      />
     </>
   )
 }

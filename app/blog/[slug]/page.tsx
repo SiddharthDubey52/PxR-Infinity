@@ -10,6 +10,7 @@ import { Faq } from '@/components/sections/Faq'
 import { formatDate, getAllPosts, getPost, getPostSlugs } from '@/lib/blog'
 import { getService } from '@/lib/data/services'
 import { AUTHOR_NAME, articleLd, pageMetadata } from '@/lib/seo'
+import { FollowOnLinkedIn } from '@/components/ui/FollowOnLinkedIn'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -74,7 +75,12 @@ export default async function BlogPostPage({ params }: Props) {
             <h1 className="mt-5 text-[clamp(1.9rem,5vw,3.25rem)] leading-[1.1] font-bold" data-hero-fade style={{ '--d': '80ms' } as CSSProperties}>{post.title}</h1>
             <p className="mt-6 text-lg text-muted">{post.description}</p>
             <p className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-faint">
-              <span>By {AUTHOR_NAME}</span>
+              <span>
+                By{' '}
+                <Link href="/about" className="underline-offset-4 hover:text-white hover:underline">
+                  {AUTHOR_NAME}
+                </Link>
+              </span>
               <span aria-hidden="true">·</span>
               <time dateTime={post.date}>{formatDate(post.date)}</time>
               {post.updated && post.updated !== post.date && (
@@ -95,6 +101,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="prose-pxr">
             <Content />
           </div>
+          <FollowOnLinkedIn />
         </div>
       </article>
 

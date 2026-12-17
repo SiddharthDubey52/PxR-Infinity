@@ -36,22 +36,23 @@ export const YouTubeIcon = (p: P) => (
 )
 
 export function SocialLinks({ className = '' }: { className?: string }) {
+  // Official profiles get rel="me" so search engines can tie them to this site.
   const items = [
-    { href: site.socials.instagram, label: 'PXR Infinity on Instagram', Icon: InstagramIcon },
-    { href: site.socials.x, label: 'PXR Infinity on X (Twitter)', Icon: XIcon },
-    { href: site.socials.linkedin, label: 'PXR Infinity on LinkedIn', Icon: LinkedInIcon },
-    { href: site.socials.youtube, label: 'PXR Infinity on YouTube', Icon: YouTubeIcon },
-    { href: waLink(), label: 'Chat with PXR Infinity on WhatsApp', Icon: WhatsAppIcon },
+    { href: site.socials.instagram, label: 'PXR Infinity on Instagram', Icon: InstagramIcon, rel: 'me noopener noreferrer' },
+    { href: site.socials.x, label: 'PXR Infinity on X (Twitter)', Icon: XIcon, rel: 'me noopener noreferrer' },
+    { href: site.socials.linkedin, label: 'PXR Infinity on LinkedIn', Icon: LinkedInIcon, rel: 'me noopener noreferrer' },
+    { href: site.socials.youtube, label: 'PXR Infinity on YouTube', Icon: YouTubeIcon, rel: 'me noopener noreferrer' },
+    { href: waLink(), label: 'Chat with PXR Infinity on WhatsApp', Icon: WhatsAppIcon, rel: 'noopener noreferrer' },
   ].filter((i) => i.href)
 
   return (
     <ul className={`flex flex-wrap gap-2 ${className}`}>
-      {items.map(({ href, label, Icon }) => (
+      {items.map(({ href, label, Icon, rel }) => (
         <li key={label}>
           <a
             href={href}
             target="_blank"
-            rel="noopener noreferrer"
+            rel={rel}
             aria-label={label}
             className="grid size-11 place-items-center rounded-full border border-line-strong text-muted transition hover:border-accent hover:bg-accent/15 hover:text-white"
           >

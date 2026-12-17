@@ -16,6 +16,7 @@
 import type { Faq } from './services'
 import { week4SubServicePages } from './landing-subpages'
 import { whyChooseLandingSection } from './why-choose'
+import { MEME_PRICE_LINE } from './pricing'
 
 export type LandingSection = {
   id: string
@@ -68,6 +69,8 @@ export type LandingPage = {
   updatedAt: string
   /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
   showLastUpdated?: boolean
+  /** One line shown in the closing CTA block (supports **bold** and [links](/path)) */
+  ctaNote?: string
 }
 
 const PENDING_RANGE = '' // TODO(Sid): replace with a confirmed ₹ range, e.g. '₹X – ₹Y'
@@ -264,7 +267,7 @@ const instagramPromotion: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Your post or reel placed on the right meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'YouTube Promotion', desc: 'Videos, Shorts and channels pushed through creators and pages.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-12-13',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -444,7 +447,8 @@ const youtubePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creator reels.', href: '/services/instagram-promotion' },
     { title: 'Movie & Web Series Promotion', desc: 'Trailer day, release week and OTT premieres.', href: '/services/movie-web-series-promotion' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-18',
+  showLastUpdated: true,
 }
 
 /* ======================================================================== */
@@ -602,7 +606,7 @@ const hashtagCampaigns: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Take the same moment to Instagram meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -742,7 +746,8 @@ const memePagePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages plus entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Hashtag Campaigns', desc: 'The same moment, on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
   ],
-  updatedAt: '2026-12-13',
+  ctaNote: MEME_PRICE_LINE, // TODO(Sid): GST extra?
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -903,7 +908,7 @@ const papsPagePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Celebrity PR', desc: 'Long-term image and media for public figures.', href: '/services/celebrity-pr' },
   ],
-  updatedAt: '2026-12-08',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 

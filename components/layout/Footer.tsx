@@ -4,7 +4,7 @@ import { Logo } from '@/components/ui/Logo'
 import { FindUsOn } from '@/components/ui/FindUsOn'
 import { SocialLinks, WhatsAppIcon } from '@/components/ui/SocialIcons'
 import { services } from '@/lib/data/services'
-import { mainNav, site, waLink } from '@/lib/site'
+import { ENTITY_DESCRIPTION, mainNav, site, waLink } from '@/lib/site'
 
 export function Footer() {
   const year = new Date().getFullYear()
@@ -21,9 +21,9 @@ export function Footer() {
         <div>
           <Logo />
           <p className="mt-5 max-w-xs text-muted">
-            <strong className="font-semibold text-white">PXR Infinity (pxrinfinity)</strong> — {site.tagline} PR, meme marketing and
-            social media for brands, celebrities and creators across India.
+            <strong className="font-semibold text-white">PXR Infinity (pxrinfinity)</strong> — {site.tagline}
           </p>
+          <p className="mt-3 max-w-xs text-sm text-muted">{ENTITY_DESCRIPTION}</p>
           <SocialLinks className="mt-6" />
           <FindUsOn className="mt-8" />
         </div>
@@ -31,7 +31,7 @@ export function Footer() {
         <nav aria-label="Company">
           <h2 className="mb-5 font-sans text-xs font-semibold tracking-[0.18em] text-faint uppercase">Company</h2>
           <ul className="space-y-3">
-            {[...mainNav, { label: 'Guides', href: '/guides' }, { label: 'Our network', href: '/network' }, { label: 'Contact', href: '/contact' }, { label: 'Company facts', href: '/about/facts' }].map((n) => (
+            {[...mainNav, { label: 'Guides', href: '/guides' }, { label: 'FAQ', href: '/faq' }, { label: 'Our network', href: '/network' }, { label: 'Contact', href: '/contact' }, { label: 'Company facts', href: '/about/facts' }].map((n) => (
               <li key={n.href}>
                 <Link href={n.href} className="text-muted transition hover:text-white">
                   {n.label}

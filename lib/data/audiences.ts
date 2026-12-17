@@ -1,5 +1,6 @@
 import type { Faq } from './services'
 import { whyChooseAudienceSection } from './why-choose'
+import { brandBlockAudience } from './brand-block'
 
 /**
  * "WHO WE WORK WITH" pages — one per audience, at /<slug>.
@@ -103,7 +104,7 @@ export const audiences: Audience[] = [
       { q: 'How early should PR start before a new show?', a: 'About a month before launch is ideal. That gives time to update your profiles, line up first interviews and get fan pages ready before the first episode airs.' },
       { q: 'Can PR help a TV actor move to OTT or films?', a: 'PR can’t get you cast, but it helps. When casting teams look you up, recent coverage and an active following make a difference, and we plan your announcement so the right portals and pages carry it.' },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -163,7 +164,8 @@ export const audiences: Audience[] = [
       { q: 'What do you do if something blows up?', a: 'We get the full context, agree a short response with you, and give your fan communities one calm line to share instead of arguing.' },
       { q: 'Is PR only for big creators?', a: 'No. Growing creators often get the most out of it, because a few good features and a meme campaign can put them in front of a much bigger audience.' },
     ],
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-18',
+    showLastUpdated: true,
   },
   {
     slug: 'pr-for-ott-shows',
@@ -192,6 +194,13 @@ export const audiences: Audience[] = [
       { title: 'Finale', desc: 'A planned finale-day trend and wrap-up coverage.' },
     ],
     sections: [
+      {
+        title: 'OTT show promotion: what a campaign includes',
+        paragraphs: [
+          'An OTT show promotion campaign usually has four parts working together. **Memes:** scenes, dialogues and characters turned into posts on meme pages whose followers match the show’s audience. **X trends:** a hashtag for the trailer, the premiere, big episodes and the finale, posted by real fan communities. **Influencers:** creators reacting to and recommending the show in their own words. **Paps and entertainment pages:** cast appearances, screenings and announcements on the pages people follow for entertainment news.',
+          'Our proof is [The Alliance on Prime Video](/work/the-alliance-prime-video-x-campaign): a new daily format with no fan base, covered on X across all 42 episodes over six weeks, ending with a #1 finale-day trend in India. For the full service, see our [movie and web series promotion](/services/movie-web-series-promotion) page.',
+        ],
+      },
       {
         title: 'Planning for the whole season',
         paragraphs: [
@@ -229,9 +238,12 @@ export const audiences: Audience[] = [
       { q: 'Can you use footage before release?', a: 'Only what you approve. Nothing from unreleased footage goes out without your sign-off.' },
       { q: 'Do you work on regional OTT shows?', a: 'Yes. We use meme pages, creators and portals that match the show’s language and audience.' },
       { q: 'How do you keep an OTT show in the conversation after release week?', a: 'With weekly content from strong episodes, character memes, fan reactions and a trend when a big episode lands, then a finale push. Our guide on the weeks after release explains the plan.', cta: { label: 'Read: keeping an OTT show alive after release', href: '/blog/ott-show-weeks-after-release' } },
+      { q: 'What is OTT show promotion?', a: 'OTT show promotion is the work that gets people to start watching a streaming series and keep watching: X trends, meme pages, creator reactions and entertainment page coverage, planned from the trailer to the finale.' },
+      { q: 'How much does OTT show promotion cost?', a: 'There is no fixed price. It depends on how many weeks we cover, which channels the plan uses (X, meme pages, creators, media) and how many big moments need a push. Share the release plan on WhatsApp and we send a plan and quote.' },
+      { q: 'Do you work with OTT platforms or with producers?', a: 'Both. We work alongside the platform’s in-house team or the producer’s agency, on memes, trends, creators and digital portals, and everything goes out with your approval.' },
       { q: 'Can you promote a web series on YouTube or a smaller platform?', a: 'Yes. For independent and YouTube series we lean on meme pages, creators and X, which suit smaller budgets, and grow the push as episodes find an audience.' },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -299,7 +311,7 @@ export const audiences: Audience[] = [
       { q: 'Do you work with independent artists?', a: 'Yes. A focused campaign with the right creators and pages can put an independent artist in front of a lot of new listeners.' },
       { q: 'What does PR for a singer include?', a: 'Interviews and features about the singer’s story, paps coverage at events, fan club coordination, X trends for releases and milestones, and guidance on their own social media.' },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -355,11 +367,14 @@ export const audiences: Audience[] = [
           'For the launch itself, see [brand launch campaigns](/services/brand-launch-campaigns). For the founder, see [personal branding](/services/personal-branding), and for a press kit, our [startup launch press kit checklist](/blog/startup-launch-press-kit).',
         ],
       },
+      brandBlockAudience(),
     ],
     services: ['brand-launch-campaigns', 'meme-marketing', 'influencer-marketing', 'pr-media-coverage'],
     caseStudies: [],
     posts: ['how-to-market-a-startup-in-india', 'pr-vs-advertising', 'what-is-meme-marketing-in-india'],
     faqs: [
+      { q: 'What does a startup marketing agency do?', a: 'It helps a young company get noticed with the budget it has: a launch plan, founder stories in the media, meme pages and creators, and X trends when there is news. We cover the attention side and work alongside whoever runs your ads.' },
+      { q: 'Do startups need a digital marketing agency or a PR agency first?', a: 'If you have nothing for people to find yet, start with attention: PR, meme pages and creators around a launch. Ads and SEO work better once people already know the name. Many startups run both with separate teams on one calendar.' },
       { q: 'What does PR for startups and D2C brands include?', a: 'Launch coverage on digital portals, founder interviews, meme marketing, creator campaigns, moment marketing and a launch-day X trend, planned together.' },
       { q: 'Is PR worth it for an early-stage startup?', a: 'Often, yes. Coverage and word of mouth keep working after the campaign ends, and a focused launch plan can go a long way on a small budget.' },
       { q: 'How is PR different from advertising?', a: 'Ads are space you pay for and control. PR is media, creators and pages talking about you. Most brands need both. Our guide on PR vs advertising goes into it.' },
@@ -368,7 +383,7 @@ export const audiences: Audience[] = [
       { q: 'Are you a digital marketing agency for startups?', a: 'Not a full-service one. We handle PR, meme marketing, creators, X trends and launch campaigns. We don’t run ads, SEO or websites, and we work alongside the team that does.' },
       { q: 'How much does startup PR cost?', a: 'It depends on the number of placements, the channels you use and whether it is a launch or a monthly plan. Our guide to PR agency cost in India explains each factor.', cta: { label: 'Read: PR agency cost in India', href: '/blog/pr-agency-charges-in-india' } },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -443,9 +458,12 @@ export const audiences: Audience[] = [
       { q: 'Who hires a PR team for a reality show contestant?', a: 'Usually the contestant’s family or manager. They hire us directly, and our work is separate from the show’s own promotion.' },
       { q: 'How do fan clubs help a reality show contestant?', a: 'Organised fan clubs share the contestant’s best moments, post voting reminders and answer criticism with one calm message. We give them one message a week, shared hashtags and a posting plan so they pull in the same direction.' },
       { q: 'What should a contestant’s family post on entry day?', a: 'A warm announcement on the contestant’s own accounts, a few photos from their life, and one hashtag fans can use all season. We prepare these before entry so nothing is rushed on the day.' },
+      { q: 'How do you go in Splitsvilla or Bigg Boss as a contestant?', a: 'Contestants are picked by each show’s casting team. A PR team can’t get anyone selected, but a clear, active profile and recent coverage make you easier to notice, and real casting calls never ask you to pay.', cta: { label: 'Read: how to get into Bigg Boss or Splitsvilla', href: '/blog/how-to-get-into-bigg-boss-or-splitsvilla' } },
+      { q: 'Does the show pay for a contestant’s PR team?', a: 'No. A personal PR team is hired and paid by the contestant, their family or their manager. The show runs promotion for the show itself, not for individual contestants.' },
+      { q: 'What happens to a contestant’s PR after eviction?', a: 'The first weeks after an exit are when interest peaks, so we plan interviews, paps coverage, fan club updates and collaborations for about six weeks, to turn the attention into work.', cta: { label: 'Read: reality show PR after eviction', href: '/blog/reality-show-pr-after-eviction' } },
       { q: 'How do you handle a bad clip of a contestant?', a: 'We share the full context quickly: what happened before and after, and the contestant’s own past words where relevant. Fan clubs get one calm response line, and we never attack other contestants or their families.' },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
 ]

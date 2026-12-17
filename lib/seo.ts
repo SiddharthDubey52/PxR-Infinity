@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { SITE_URL, absoluteUrl, sameAs, site } from './site'
+import { ENTITY_DESCRIPTION, SITE_URL, absoluteUrl, sameAs, site, waLink } from './site'
 
 export const HOME_URL = absoluteUrl('/') // 'https://www.pxrinfinity.com/'
 export const OG_IMAGE = absoluteUrl('/og-image.jpg')
@@ -92,16 +92,28 @@ export const organizationLd = () => ({
   logo: { '@type': 'ImageObject', url: LOGO_URL },
   image: OG_IMAGE,
   slogan: site.tagline,
-  description: site.description,
+  description: ENTITY_DESCRIPTION,
   email: site.email,
   telephone: site.telephone,
-  areaServed: 'IN',
+  areaServed: { '@type': 'Country', name: 'India' },
   address: address(),
+  knowsAbout: [
+    'Reality show PR',
+    'Bigg Boss PR',
+    'Celebrity PR',
+    'Meme marketing',
+    'Moment marketing',
+    'Brand campaigns',
+    'X trends',
+    'Influencer marketing',
+    'Movie promotion',
+  ],
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',
     telephone: site.telephone,
     email: site.email,
+    url: waLink(),
     areaServed: 'IN',
     availableLanguage: ['English', 'Hindi'],
   },

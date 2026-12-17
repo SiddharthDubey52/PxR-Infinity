@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import type { CSSProperties, ReactNode } from 'react'
+import type { CSSProperties } from 'react'
 import { Check } from 'lucide-react'
 import { PageHero, SectionHeading } from '@/components/ui/PageHero'
 import { ButtonLink, WhatsAppButton } from '@/components/ui/Buttons'
@@ -13,6 +13,10 @@ import { publishedCaseStudies } from '@/lib/data/work'
 import type { LandingPage, LandingSection } from '@/lib/data/landing-pages'
 import { absoluteUrl } from '@/lib/site'
 import { orgRef } from '@/lib/seo'
+import { Rich } from '@/components/ui/Rich'
+import { MidCta, QuickAnswer, SeasonUpdates, VideoSlot, WhoWeWorkWith } from '@/components/sections/PageBlocks'
+import { quickAnswers } from '@/lib/data/quick-answers'
+import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 /**
  * Layout for the new service and sub-service pages in lib/data/landing-pages.ts.
@@ -22,32 +26,7 @@ import { orgRef } from '@/lib/seo'
 const d = (i: number) => ({ '--d': `${(i % 3) * 80}ms` }) as CSSProperties
 const linkCls = 'font-semibold text-accent-light underline-offset-4 hover:underline'
 
-/** Renders [text](/path) links and **bold** inside a data string. */
-export function Rich({ text }: { text: string }) {
-  const parts: ReactNode[] = []
-  const re = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g
-  let last = 0
-  let m: RegExpExecArray | null
-  while ((m = re.exec(text))) {
-    if (m.index > last) parts.push(text.slice(last, m.index))
-    if (m[1]) {
-      parts.push(
-        <Link key={m.index} href={m[2]} className={linkCls}>
-          {m[1]}
-        </Link>,
-      )
-    } else {
-      parts.push(
-        <strong key={m.index} className="font-semibold text-white">
-          {m[3]}
-        </strong>,
-      )
-    }
-    last = re.lastIndex
-  }
-  if (last < text.length) parts.push(text.slice(last))
-  return <>{parts}</>
-}
+export { Rich }
 
 const strip = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1')
 
@@ -175,6 +154,8 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </PageHero>
 
+      {quickAnswers[page.path] && <QuickAnswer text={quickAnswers[page.path]} />}
+
       {/* What is … */}
       <section className="pb-20 sm:pb-28" aria-labelledby="what-is-title">
         <div className="container-x grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:gap-20">
@@ -243,6 +224,8 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
+      <MidCta service={page.ctaName ?? page.name} />
+
       {page.sections.map((sec) => (
         <Section key={sec.id} sec={sec} />
       ))}
@@ -295,6 +278,10 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
+      {seasonUpdates[page.path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[page.path]} />}
+
+      {videoSlots[page.path] && <VideoSlot id={videoSlots[page.path]} />}
+
       <Faq faqs={page.faqs.map((f) => ({ ...f, a: strip(f.a) }))} title={`${page.name} FAQs`} />
 
       {/* Related services */}
@@ -315,7 +302,14 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <CtaSection defaultService={page.parent?.name} title={<>Let’s plan your {page.ctaName ?? page.name.toLowerCase()} campaign.</>} />
+      <WhoWeWorkWith currentPath={page.path} />
+
+      <CtaSection
+        defaultService={page.parent?.name}
+        whatsappMessage={`Hi PXR Infinity! I'm interested in ${page.name}.`}
+        note={page.ctaNote}
+        title={<>Let’s plan your {page.ctaName ?? page.name.toLowerCase()} campaign.</>}
+      />
     </>
   )
 }

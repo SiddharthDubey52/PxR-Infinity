@@ -4,6 +4,7 @@ import { ProposalTabs } from './ProposalTabs'
 import { WhatsAppButton } from '@/components/ui/Buttons'
 import { services } from '@/lib/data/services'
 import { site } from '@/lib/site'
+import { Rich } from '@/components/ui/Rich'
 
 /** Big closing CTA with the WhatsApp contact form. */
 export function CtaSection({
@@ -14,10 +15,16 @@ export function CtaSection({
   ),
   intro = 'Tell us what you’re launching, releasing or building. You’ll get a free, no-obligation proposal within 24 hours.',
   defaultService,
+  whatsappMessage,
+  note,
 }: {
   title?: ReactNode
   intro?: string
   defaultService?: string
+  /** Pre-filled WhatsApp text, e.g. with the service name */
+  whatsappMessage?: string
+  /** Optional one-line note under the intro (e.g. the approved meme marketing starting price) */
+  note?: string
 }) {
   return (
     <section id="proposal" className="relative overflow-hidden py-24 sm:py-32" aria-labelledby="cta-title">
@@ -37,8 +44,13 @@ export function CtaSection({
           <p className="mt-6 max-w-lg text-lg text-muted" data-reveal>
             {intro}
           </p>
+          {note && (
+            <p className="mt-5 max-w-lg text-[#d4d4e2]" data-reveal>
+              <Rich text={note} />
+            </p>
+          )}
           <div className="mt-10 flex flex-col gap-4" data-reveal>
-            <WhatsAppButton label="Prefer chat? WhatsApp us" className="self-start" />
+            <WhatsAppButton label="Prefer chat? WhatsApp us" message={whatsappMessage} className="self-start" />
             <a href={`mailto:${site.email}`} className="inline-flex items-center gap-3 self-start text-muted transition hover:text-white">
               <Mail aria-hidden="true" className="size-4 text-accent-light" /> {site.email}
             </a>

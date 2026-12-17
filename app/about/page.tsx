@@ -5,6 +5,9 @@ import { Counter } from '@/components/motion/Counter'
 import { Marquee } from '@/components/sections/Marquee'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { FindUsOn } from '@/components/ui/FindUsOn'
+import { SocialLinks } from '@/components/ui/SocialIcons'
+import { RealWorkBlock } from '@/components/sections/PageBlocks'
+import { ENTITY_DESCRIPTION } from '@/lib/site'
 import Link from 'next/link'
 import { Icon } from '@/components/ui/Icon'
 import { stats, platforms } from '@/lib/data/home'
@@ -52,7 +55,7 @@ export default function AboutPage() {
             About PXR Infinity: we make the internet <span className="text-gradient">talk about you</span>.
           </>
         }
-        intro="PXR Infinity is a PR and meme marketing agency working with brands, celebrities, creators, films, music and reality-show contestants across India."
+        intro={ENTITY_DESCRIPTION}
       />
 
       {/* About the agency */}
@@ -84,7 +87,13 @@ export default function AboutPage() {
               Need the short version? See our <Link href="/about/facts" className="text-accent-light underline underline-offset-4">company facts</Link> or{' '}
               <Link href="/network" className="text-accent-light underline underline-offset-4">our network</Link>.
             </p>
+            <div className="pt-2">
+              <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-faint uppercase">Find us on</p>
+              <SocialLinks />
+            </div>
             <FindUsOn className="pt-2" />
+            {/* TODO(Sid): "Press & mentions" list. Add real articles or interviews that mention PXR Infinity
+                (outlet, headline, date, link) in lib/data/press.ts. Never invent a mention. */}
           </div>
         </div>
       </section>
@@ -106,7 +115,10 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="border-y border-line bg-bg-2 py-16" aria-label="PXR Infinity in numbers">
+      <section className="border-y border-line bg-bg-2 py-16" aria-labelledby="numbers-title">
+        <h2 id="numbers-title" className="container-x mb-10 text-2xl font-bold sm:text-3xl">
+          Our work in numbers
+        </h2>
         <dl className="container-x grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
           {stats.map((s, i) => (
             <div key={s.label} data-reveal style={{ '--d': `${i * 80}ms` } as CSSProperties} className="flex flex-col-reverse justify-end">
@@ -136,6 +148,8 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
+
+      <RealWorkBlock />
 
       {/* Values */}
       <section className="py-24 sm:py-32" aria-labelledby="values-title">

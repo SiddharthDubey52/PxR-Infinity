@@ -16,6 +16,8 @@ const trendStat = (() => {
   return `${t.value}${t.suffix}`
 })()
 import { campaignsStartFrom, promotedTitles, regionalLanguages } from './promoted'
+import { MEME_PRICE_LINE, MEME_PRICE_PLAIN } from './pricing'
+import { brandBlockService } from './brand-block'
 
 export type Faq = { q: string; a: string; cta?: { label: string; href: string } }
 
@@ -60,6 +62,8 @@ export type Service = {
   updatedAt: string
   /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
   showLastUpdated?: boolean
+  /** CTA wording when lower-casing `name` would break a proper noun, e.g. 'Bigg Boss PR' */
+  ctaName?: string
 }
 
 export const services: Service[] = [
@@ -158,7 +162,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -170,7 +174,7 @@ export const services: Service[] = [
     h1: 'Meme marketing agency in India — 25,000+ meme pages, memes that sell',
     metaTitle: 'Meme Marketing Agency in India – 25K+ Pages',
     metaDescription:
-      'Meme marketing agency in India with 25,000+ meme pages. Instagram meme page promotion and regional meme marketing for brands, films and startups.',
+      'Meme marketing agency in India for brands, films and startups: original memes, Instagram meme page promotion and regional campaigns, from ₹10,000.',
     mainKeyword: 'meme marketing agency in India',
     serviceType: 'Meme marketing',
     intro: [
@@ -195,7 +199,10 @@ export const services: Service[] = [
     ],
     idealFor: ['D2C and consumer brands', 'Apps and startups', 'Film, OTT and music releases', 'Events and launches'],
     faqs: [
-      { q: 'How much does meme marketing cost in India?', a: 'It depends on how many pages you use, their size and niche, whether we create the memes, and how long the campaign runs. Message us on WhatsApp with your goal and we’ll share a quote, or read our meme marketing cost guide first.' },
+      { q: 'What is meme marketing for brands?', a: 'It is using memes, reels and carousels about your customer’s everyday life to get a brand noticed and shared, posted on meme pages your buyers follow. It works best for awareness and launches, alongside creators and X trends.', cta: { label: 'Read: meme marketing for brands in India', href: '/blog/meme-marketing-for-brands-india' } },
+      { q: 'Which Indian brands use meme marketing?', a: 'Many well-known consumer brands in India post memes and topical content on their own handles, from food delivery apps to dairy and fintech brands. Our guide describes public examples (not our clients) and what each does well.', cta: { label: 'Read: meme marketing examples for brands', href: '/blog/meme-marketing-for-brands-india' } },
+      // TODO(Sid): GST extra? Keep page, post and reach numbers out of this answer.
+      { q: 'How much does meme marketing cost in India?', a: `${MEME_PRICE_PLAIN} Our meme marketing cost guide explains what changes the plan.` },
       { q: 'Will memes hurt a premium brand image?', a: 'Not if done right. We agree on tone and boundaries first, and premium brands often use clever, self-aware humour rather than slapstick. You approve every creative before it goes live.' },
       { q: 'How do you choose meme pages?', a: 'By audience fit, engagement quality and past performance — not just follower count. We filter out pages with fake or inactive audiences.' },
       { q: 'Do you do regional meme marketing?', a: 'Yes. Alongside Hindi and English pages, we run regional meme marketing on pages for specific languages and states, including Punjabi pages.' },
@@ -214,6 +221,7 @@ export const services: Service[] = [
         paragraphs: [
           'Meme marketing for brands works when the joke is about your customer’s life, not about your product. We find the everyday moment your product fits into, write memes around it and place them on pages your buyers already follow. That is how D2C brands, apps and startups get noticed without feeling like an ad.',
           'Meme marketing for movies starts from the film itself: a dialogue people can use, a reaction shot, a character everyone recognises. We plan memes around the teaser, trailer and release week, and our [movie promotion agency](/services/movie-web-series-promotion) team can add X trends and creators around them.',
+          'For a full walk-through with public Indian brand examples, formats and brand-safety rules, read our [guide to meme marketing for brands in India](/blog/meme-marketing-for-brands-india). When memes are one part of a wider plan with creators and X trends, see our [brand campaign agency](/services/brand-campaigns) page.',
           'As a meme campaign agency, we also run single bursts: a launch day, a sale, a match day. For a fast reaction to something the internet is talking about right now, see [moment marketing](/services/meme-marketing/moment-marketing). To place one post or reel on chosen pages, see [meme page promotion](/services/meme-marketing/meme-page-promotion).',
         ],
       },
@@ -232,18 +240,18 @@ export const services: Service[] = [
         'PXR Infinity is a results-led meme marketing company in India. For one reality show contestant on Rise & Fall Season 2, our campaign ran on 450+ meme pages and 143 media page posts; across our work we have built a [network of 25,000+ meme pages](/network). Every result below links to the work behind it.',
       ),
       {
-        // TODO(Sid): add "Starting from ₹…" only once you confirm a public starting price.
+        // The approved starting price lives in its own "Pricing" section near the CTA (MemePricing).
         id: 'cost',
         eyebrow: 'Cost',
         title: 'What affects the cost of meme marketing',
         paragraphs: [
-          'There is no fixed price. These are the things that change the quote; our guide on [meme marketing cost in India](/blog/how-much-does-meme-marketing-cost-in-india) explains each one.',
+          'Every plan is scoped to the brief. These are the things that change the quote; our guide on [meme marketing cost in India](/blog/how-much-does-meme-marketing-cost-in-india) explains each one.',
         ],
         table: {
           caption: 'What affects the cost of meme marketing',
           head: ['Factor', 'Why it changes the price'],
           rows: [
-            ['Number of pages', 'Ten pages for one post is a different plan from a hundred pages across a month.'],
+            ['Number of pages', 'A handful of pages for one post is a different plan from a large set of pages across a month.'],
             ['Page size and niche', 'Larger pages and specialist niches cost more per post.'],
             ['Who makes the memes', 'Original memes and reels written by us, or your own creative posted as-is.'],
             ['Format', 'Static memes, carousels and reels each take different work.'],
@@ -271,8 +279,9 @@ export const services: Service[] = [
           { label: 'Hinglish', title: 'Viral Marketing Kya Hai?', desc: 'Viral marketing, simple Hinglish mein.', href: '/blog/viral-marketing-kya-hai' },
         ],
       },
+          brandBlockService('/services/meme-marketing'),
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -399,7 +408,7 @@ export const services: Service[] = [
         `Our results speak for us: ${trendStat} trends run, three #1 trends in India for Mridul Tiwari in Bigg Boss 19, 210K mentions for Rajat Dalal in Bigg Boss 18, and a #1 finale-day trend for Prime Video’s The Alliance. Every result below links to the work behind it.`,
       ),
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -435,6 +444,8 @@ export const services: Service[] = [
     ],
     idealFor: ['D2C and e-commerce brands', 'Apps and fintech', 'Beauty, fashion and food', 'Film and music promotions'],
     faqs: [
+      { q: 'How do brands work with influencers in India?', a: 'Usually through a short brief, a shortlist of creators checked for audience fit and engagement, agreed deliverables and usage rights, draft approval, and a report after the posts go live. An agency handles the coordination so the brand deals with one team.' },
+      { q: 'Is influencer marketing or meme marketing better for brand awareness?', a: 'They do different jobs. Creators make a brand feel recommended; meme pages make it feel shared. Many awareness campaigns use both in the same week.', cta: { label: 'Read: influencer vs meme marketing for brands', href: '/blog/influencer-vs-meme-marketing-for-brands' } },
       { q: 'Nano, micro or macro influencers — which is better?', a: 'It depends on the goal. Nano and micro creators usually give better engagement and trust for the cost; macro and celebrity creators give reach and instant credibility. Most of our plans mix both.' },
       { q: 'Do you run influencer marketing for movies?', a: 'Yes. For films and web series we line up creators for reactions, reviews, reel trends and cast collaborations, timed to the trailer, songs and release week.' },
       { q: 'Do you check for fake followers?', a: 'Yes. We review engagement patterns, audience quality and past performance before a creator is shortlisted.' },
@@ -495,8 +506,18 @@ export const services: Service[] = [
           { label: 'ROI', title: 'Influencer Marketing ROI', desc: 'How to measure it properly.', href: '/blog/how-to-measure-influencer-roi' },
         ],
       },
+          {
+        id: 'for-brands',
+        eyebrow: 'For brands',
+        title: 'Influencer marketing for brands',
+        paragraphs: [
+          'For brands, influencer marketing works when the creator’s audience is your customer and the brief leaves room for the creator’s own voice. We shortlist creators by audience, engagement quality and past brand work, agree fair rates and usage rights, approve drafts and report every post.',
+          'For awareness, a mix of a few larger creators and many micro and nano creators usually reaches further than one big name. We often run creators alongside meme pages and a launch-day X trend; see our [brand campaigns](/services/brand-campaigns) page for how the pieces fit.',
+        ],
+      },
+      brandBlockService('/services/influencer-marketing'),
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -594,7 +615,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -646,11 +667,23 @@ export const services: Service[] = [
       { q: 'Can PR change Bigg Boss voting results?', a: 'PR can’t change how votes are counted. What it does is make sure people who already like a contestant see their best moments, know when voting is open and remember to vote. We only work with real fans, never fake votes or fake accounts.' },
       { q: 'Does Bigg Boss PR mean negative PR against other contestants?', a: 'Not with us. We don’t attack other contestants or their families. Every post is about supporting our contestant, because hate campaigns usually backfire on the person they’re meant to help.' },
       { q: 'How do I find a PR team for Bigg Boss?', a: 'Look for a team that can show real Bigg Boss results with links, tells you who will run the accounts every day, and says plainly what it won’t do. Our guide to choosing a reality show PR agency has a checklist and red flags.', cta: { label: 'Read: how to choose a reality show PR agency', href: '/blog/how-to-choose-the-best-reality-show-pr-agency' } },
+      { q: 'How much does a PR agent cost for Bigg Boss?', a: 'There is no fixed rate. It depends on when you start, how many weeks are covered, how many fan clubs, trends and media placements the plan needs, and the language of the season. We share a quote after a short brief with the family or manager.', cta: { label: 'Read: Bigg Boss PR cost', href: '/blog/bigg-boss-pr-cost' } },
+      { q: 'How do you get into Bigg Boss?', a: 'Contestants are chosen by the show’s casting team, usually from people already in the news or with a strong following. A PR team can’t get anyone selected, but an active, well-presented profile and recent coverage help you get noticed by casting teams.', cta: { label: 'Read: how to get into Bigg Boss', href: '/blog/how-to-get-into-bigg-boss-or-splitsvilla' } },
+      { q: 'How do fans vote in Bigg Boss 20?', a: 'Fans vote for nominated contestants on the official platform the channel announces, during the window between the nomination episode and the eviction episode. Our voting guide has the step-by-step methods with official links.', cta: { label: 'Read: how Bigg Boss voting works', href: '/blog/how-does-bigg-boss-voting-work' } },
       { q: 'Do you have a Bigg Boss Tamil PR team?', a: 'We plan Tamil, Telugu and other regional seasons separately, with pages, creators and content in the season’s language. See our regional Bigg Boss PR page for how that works.', cta: { label: 'Regional Bigg Boss PR', href: '/services/reality-show-pr/regional-bigg-boss' } },
     ],
     related: ['reality-show-pr', 'x-twitter-trends', 'celebrity-pr'],
     relatedPosts: ['bigg-boss-pr-cost', 'how-to-become-popular-in-bigg-boss', 'how-does-bigg-boss-voting-work'],
     sections: [
+      {
+        id: 'what-is-bigg-boss-pr',
+        eyebrow: 'Definition',
+        title: 'What is Bigg Boss PR?',
+        paragraphs: [
+          'Bigg Boss PR is the public relations work done outside the house for a contestant who can’t post, reply or explain themselves while they are inside. It covers their Instagram and X, fan clubs, episode clips and memes, X trends, voting reminders and media coverage, and it starts before entry day and runs past the finale. The aim is simple: people who like the contestant see their best moments and know when to vote.',
+          'At PXR Infinity we run it as a week-by-week season plan agreed with the family or manager: one message for fan clubs each week, clips out within hours of each episode, trends around nominations and big moments, and a calm, factual response when a clip goes against the contestant. For the meaning of the term itself, read [what PR means in Bigg Boss](/blog/what-is-pr-in-bigg-boss).',
+        ],
+      },
       {
         id: 'seasons',
         eyebrow: 'Season by season',
@@ -745,7 +778,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -792,6 +825,9 @@ export const services: Service[] = [
       { q: 'Do you also handle Bigg Boss?', a: 'Yes. Bigg Boss has its own season rhythm, so it has its own page: see our Bigg Boss PR service. This page covers the other reality formats.' },
       { q: 'Do you work on OTT reality shows?', a: 'Yes. For Prime Video’s The Alliance we ran a season-long X campaign covering all 42 daily episodes, ending with the #1 finale-day trend in India.' },
       { q: 'What happens after the contestant leaves the show?', a: 'The weeks after an exit are when interest peaks. We line up interviews, paps coverage, collabs and a steady posting plan so the attention from the season turns into a lasting audience.' },
+      { q: 'How much do PR agencies charge for a reality show contestant?', a: 'PR agencies usually quote by scope, not a fixed rate: when you start, how many weeks are covered, the size of the fan club work, and how many trends and media placements the plan needs. We share ours after a short brief.', cta: { label: 'Read: PR agency cost in India', href: '/blog/pr-agency-charges-in-india' } },
+      { q: 'Do reality show contestants get paid?', a: 'Contestants are generally paid under their contract with the production. The amount and structure are private and differ from person to person, so figures quoted online are usually guesses.', cta: { label: 'Read: do reality show contestants get paid?', href: '/blog/do-reality-show-contestants-get-paid' } },
+      { q: 'Which PR team do reality show contestants use?', a: 'Most contestants’ families or managers hire a specialist reality show PR team rather than a general PR firm, because the work is daily and season-long. Ask for linked results from past seasons before you choose.', cta: { label: 'Read: how to choose a reality show PR agency', href: '/blog/how-to-choose-the-best-reality-show-pr-agency' } },
       { q: 'How much does reality show PR cost?', a: 'It depends on the show, when you start, how many weeks we cover and how many trends, pages and media placements the plan needs. We share a quote after a short brief.' },
     ],
     related: ['bigg-boss-pr', 'x-twitter-trends', 'celebrity-pr'],
@@ -852,7 +888,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1049,7 +1085,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1130,7 +1166,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1140,13 +1176,13 @@ export const services: Service[] = [
     group: 'Brands',
     short: 'Teasers, seeding and day-one noise so your launch doesn’t go unnoticed.',
     h1: 'Brand launch campaign agency — product launches that make day one loud',
-    metaTitle: 'Brand Promotion Agency for Product Launches',
+    metaTitle: 'Product Launch Marketing Agency in India',
     metaDescription:
-      'Brand promotion agency for product launches in India: teasers, meme pages, creators, X trends and PR on day one. 25,000+ meme pages in our network.',
-    mainKeyword: 'brand promotion agency',
+      'Product launch marketing agency in India: teasers, meme pages, creators, X trends and PR on day one, for D2C brands, apps and startups.',
+    mainKeyword: 'product launch marketing agency',
     serviceType: 'Launch marketing',
     intro: [
-      'A brand promotion agency gets a new brand, product or app noticed by the people who should buy it, using teasers, meme pages, creators, X trends and media coverage that all go live together. PXR Infinity plans and runs brand launches for D2C brands, apps and startups across India.',
+      'A product launch marketing agency gets a new brand, product or app noticed by the people who should buy it, using teasers, meme pages, creators, X trends and media coverage that all go live together. PXR Infinity plans and runs brand launches for D2C brands, apps and startups across India.',
       'Most launches fail quietly. Not because the product is bad, but because nobody heard about it. As a brand launch campaign agency, we make sure every channel fires together: teasers, creators, memes, media and a moment people can talk about.',
       'We plan and run product launch marketing in India with one team and one calendar, so awareness builds before launch and peaks on the day. Startups use us as a startup marketing agency in India for launches, and as a moment marketing agency when they need to react to culture fast.',
     ],
@@ -1166,11 +1202,13 @@ export const services: Service[] = [
     ],
     idealFor: ['D2C and consumer brands', 'Apps and startups', 'New collections or product lines', 'Restaurants, events and stores'],
     faqs: [
+      { q: 'What does a product launch marketing agency do?', a: 'It plans the weeks around a launch: teasers to build curiosity, meme pages, creators, a launch-day X trend and PR going live together, then sustain posts so the launch doesn’t fade after day one. We run all of it on one calendar with one report.' },
+      { q: 'Is a launch campaign different from a brand awareness campaign?', a: 'A launch campaign has a fixed date and a clear call to action, such as download or buy. A brand awareness campaign can run at any time around a moment your audience cares about. Our brand campaigns page covers both.', cta: { label: 'See: brand campaigns', href: '/services/brand-campaigns' } },
       { q: 'How far in advance should we plan a launch?', a: 'Ideally a few weeks before launch, so creators, pages and media can be booked and teasers can run. Urgent launches can go live in as little as 48 hours.' },
       { q: 'Can you work with a small startup budget?', a: 'Yes. We’ll prioritise the channels with the best return for your category and scale up as you grow.' },
       { q: 'What is moment marketing?', a: 'Moment marketing means reacting to what the internet is talking about right now — a match, a release, a viral clip — with a quick, on-brand post. Done well, it puts your brand in the conversation for free.' },
       { q: 'Do you also handle ads?', a: 'Our focus is earned and creator-led buzz. We can work with your performance-marketing team so both run together.' },
-      { q: 'What do brand promotion services in India include?', a: 'A launch plan and big idea, a teaser campaign, meme page and creator waves, a launch-day X trend, PR coverage and moment marketing after launch, with one calendar and one report.' },
+      { q: 'What does a launch campaign include?', a: 'A launch plan and big idea, a teaser campaign, meme page and creator waves, a launch-day X trend, PR coverage and moment marketing after launch, with one calendar and one report.' },
       { q: 'Can you run app launch promotion?', a: 'Yes. For apps we use meme pages and creators that explain the app in one line, with a clear download link, and time a launch-day push so installs come in together.', cta: { label: 'Read: meme pages for app launches', href: '/blog/meme-pages-for-app-launches' } },
       { q: 'Are you a full digital marketing agency?', a: 'No. We don’t run SEO, Google or Meta ads, or websites. We run the attention side: meme pages, creators, X trends, PR and launch campaigns, and we work alongside your digital marketing or performance team.' },
     ],
@@ -1179,8 +1217,8 @@ export const services: Service[] = [
     sections: [
       {
         id: 'product-launch',
-        eyebrow: 'Product launch marketing agency',
-        title: 'Brand promotion services in India, built around launch day',
+        eyebrow: 'Launch plan',
+        title: 'Product launch marketing, built around launch day',
         paragraphs: [
           'As a product launch marketing agency, we plan backwards from launch day: what people should know a week before, what they should see on the day, and what keeps the conversation going after. Teasers build curiosity, meme pages and creators go live together, a launch-day hashtag gives people one place to talk, and PR gives the launch a story journalists can cover.',
           'App launch promotion follows the same plan with one difference: every post needs a clear reason to download now. Our guide to [meme pages for app launches](/blog/meme-pages-for-app-launches) and our [trend campaign for a product launch](/blog/trend-campaign-for-product-launch) show how. For young companies, see [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
@@ -1218,8 +1256,9 @@ export const services: Service[] = [
           ],
         },
       },
+          brandBlockService('/services/brand-launch-campaigns'),
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1298,7 +1337,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1391,7 +1430,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
   {
@@ -1489,7 +1528,166 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-18',
+    showLastUpdated: true,
+  },
+  /* ------------------------------------------------------------------ */
+  /*  Brand campaigns hub (owner of "brand campaign agency india",       */
+  /*  "brand awareness campaign agency", "brand marketing agency india", */
+  /*  "brand promotion agency", "brand promotion services india")        */
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'brand-campaigns',
+    name: 'Brand Campaigns',
+    icon: 'Sparkles',
+    group: 'Brands',
+    short: 'Brand awareness campaigns built on memes, moments, X trends, creators and entertainment pages, run by one team on one calendar.',
+    h1: 'Brand Campaigns That Get Talked About',
+    metaTitle: 'Brand Campaign Agency India: Memes & X Trends',
+    metaDescription:
+      'Brand awareness campaign agency in India: meme and moment marketing, X trends, creators and paps pages, planned as one campaign and reported with every link.',
+    mainKeyword: 'brand campaign agency india',
+    serviceType: 'Brand awareness campaigns',
+    intro: [
+      'A brand campaign team plans the idea, the content and the placements that get people talking about a brand, then runs them together and reports what happened. PXR Infinity is a brand campaign agency in India for D2C brands, startups, apps and entertainment brands. We build campaigns from the formats Indians already share: memes, topical posts, X trends, creator videos and entertainment page posts.',
+      'Most brand marketing in India is split across vendors: one for creators, one for memes, one for PR. Each does its part, nobody owns the moment, and the brand pays for reach that never adds up. We run brand promotion services as one plan with one calendar, so the meme pages, the trend, the creators and the coverage land in the same few days and feel like one story.',
+      'We are not a full-service digital marketing agency. We don’t run ads, SEO or websites. We run the attention side of brand marketing, and we work alongside your performance or media team so both run on the same dates.',
+    ],
+    deliverables: [
+      { title: 'Campaign idea', desc: 'One idea every format ladders up to, written around a moment your audience already cares about.' },
+      { title: 'Memes and topical posts', desc: 'Original memes, reels and carousels, plus fast moment marketing when culture moves.' },
+      { title: 'Meme and entertainment page plan', desc: 'Pages picked by audience, language and engagement quality, posting in planned waves.' },
+      { title: 'X trend', desc: 'A hashtag, a content bank and real communities briefed for a launch or campaign day.' },
+      { title: 'Creators and paps pages', desc: 'Creator posts in their own voice and entertainment page coverage for events and launches.' },
+      { title: 'One report', desc: 'Every post with its link, reach, engagement, trend peak and comment sentiment.' },
+    ],
+    process: [
+      { title: 'Brief', desc: 'Goal, audience, product, dates, tone and the lines the brand won’t cross.' },
+      { title: 'Idea and formats', desc: 'One campaign idea and sample creatives for your approval.' },
+      { title: 'Creator and meme-page plan', desc: 'Shortlist of pages and creators by audience fit, with a posting calendar.' },
+      { title: 'Launch day', desc: 'Pages, creators and the trend go live together; we monitor and adjust.' },
+      { title: 'Report', desc: 'Links, reach, engagement, trend peak and what to repeat next time.' },
+    ],
+    idealFor: ['D2C and consumer brands', 'Apps and startups', 'Food and beverage brands', 'Fashion and beauty labels', 'OTT and entertainment brands'],
+    faqs: [
+      { q: 'What is a brand awareness campaign?', a: 'A brand awareness campaign is a planned burst of content that gets more of the right people to notice and remember a brand. In India that usually means memes, topical posts, creators, X trends and entertainment pages around one idea and one set of dates, measured by reach, engagement and conversation rather than sales alone.' },
+      { q: 'How long does a brand campaign take?', a: 'Most campaigns need one to two weeks to plan and create, then run for a day, a week or a few waves over a month. A fast moment marketing post can go out within hours once tone and approvals are agreed.' },
+      { q: 'Do memes work for serious brands?', a: 'Yes, when the humour is about the customer’s life rather than a joke at the brand’s expense. Finance, B2B and healthcare brands use clever, self-aware memes; we agree the tone and the no-go topics first, and you approve every post.' },
+      { q: 'Can you run a campaign in regional languages?', a: 'Yes. We write and place content in Hindi, English and regional languages, using meme pages, creators and entertainment pages that speak to each state or language audience.' },
+      { q: 'How do you measure results?', a: 'Reach and views, engagement (likes, shares, saves, comments), comment sentiment, trend peak position on X and share of voice against competitors during the campaign. Every number links back to the post it came from. We don’t promise outcomes we can’t control, such as sales.' },
+      { q: 'Do you work with startups?', a: 'Yes. Many of our brand campaigns are for startups and D2C brands. We start with the channels that give the most attention for the budget, often meme pages and one launch-day trend, and add creators and PR as you grow.' },
+      { q: 'How much does meme marketing cost?', a: MEME_PRICE_PLAIN },
+      { q: 'How do I hire the right agency for a brand campaign?', a: 'Ask for linked results from past campaigns, who will run your account day to day, how pages and creators are chosen, and what the report will show. Our guide lists the questions and red flags.', cta: { label: 'Read: how to choose an agency for brand campaigns', href: '/blog/how-to-choose-a-brand-campaign-agency-india' } },
+    ],
+    related: ['meme-marketing', 'x-twitter-trends', 'influencer-marketing'],
+    relatedPosts: ['meme-marketing-for-brands-india', 'brand-awareness-campaign-ideas-india', 'how-to-choose-a-brand-campaign-agency-india'],
+    sections: [
+      {
+        id: 'brand-awareness-campaigns',
+        eyebrow: 'Campaign type',
+        title: 'Brand awareness campaigns',
+        paragraphs: [
+          'A brand awareness campaign is about being noticed and remembered by the right people, not about one viral post. We build each one around a single idea tied to something your audience already talks about: a festival, a cricket series, exam season, a big release or an everyday frustration your product fixes.',
+          'The idea then travels through the formats people share. Memes on pages your buyers follow, a short creator video in their own voice, an X trend on the main day, and entertainment page posts if there is an event or a face to show. Because everything goes live in the same window, people see the brand in several places within a few days, which is what makes it stick.',
+          'We measure awareness honestly: reach, engagement, comment sentiment and share of voice during the campaign. For a starting list of formats, read our [25 brand awareness campaign ideas for Indian brands](/blog/brand-awareness-campaign-ideas-india).',
+        ],
+      },
+      {
+        id: 'meme-moment-marketing',
+        eyebrow: 'Campaign type',
+        title: 'Meme and moment marketing for brands',
+        paragraphs: [
+          'Meme marketing puts your brand inside the content people already share with friends. We write original memes and reels around your customer’s everyday life, then place them on meme pages whose followers match your buyers, by niche, language and city.',
+          'Moment marketing is the fast version: a post about something the internet is talking about right now, published within hours. It works only with a pre-agreed tone and a quick approval path, so we set both up before the first moment arrives.',
+          'See our [meme marketing agency](/services/meme-marketing) page for formats and process, [moment marketing](/services/meme-marketing/moment-marketing) for real-time posts, and our [guide to meme marketing for brands in India](/blog/meme-marketing-for-brands-india) for examples and brand-safety rules.',
+        ],
+      },
+      {
+        id: 'x-trend-campaigns',
+        eyebrow: 'Campaign type',
+        title: 'X (Twitter) trend campaigns for launches',
+        paragraphs: [
+          'An X trend gives a launch or campaign day one place for the conversation. We plan a hashtag that is unique and easy to type, build a content bank of posts, images and short edits, brief real communities in advance and start the push in the best time window.',
+          'For brands, a trend works best when it carries something people want to talk about: a reveal, a giveaway with clear rules, a fan moment or a cause. A trend alone is visibility for a few hours, so we pair it with meme pages and creators that keep the story going after the list moves on.',
+          'Our trend team has run 650+ X trends. See [X trend campaigns](/services/x-twitter-trends) and [Twitter hashtag campaign services](/services/x-twitter-trends/hashtag-campaigns).',
+        ],
+      },
+      {
+        id: 'influencer-campaigns',
+        eyebrow: 'Campaign type',
+        title: 'Influencer campaigns',
+        paragraphs: [
+          'Creators make a brand feel recommended rather than advertised. We shortlist creators whose audience matches your customer, check engagement quality and past brand work, agree fair rates and usage rights, and write briefs that keep the message clear while letting creators sound like themselves.',
+          'For awareness, a mix of a few larger creators and many smaller ones usually reaches further than one big name. We schedule posts to land with the meme pages and trend, approve drafts before they go live and report views, reach and engagement creator by creator.',
+          'Read more on our [influencer marketing agency](/services/influencer-marketing) page.',
+        ],
+      },
+      {
+        id: 'paps-entertainment-pages',
+        eyebrow: 'Campaign type',
+        title: 'Paps and entertainment-page reach',
+        paragraphs: [
+          'Paparazzi and entertainment pages on Instagram reach audiences that follow celebrities, films and lifestyle news every day. For a brand, they work when there is something to see: a store launch, an event, a celebrity appearance, a pop-up or a collaboration.',
+          'We plan which pages to brief, what visuals they need and when they post, so coverage arrives while the event is still fresh. Entertainment news pages can also carry a brand story told well, such as a product drop tied to a release.',
+          'See [paps page promotion](/services/pr-media-coverage/paps-page-promotion) and our wider [PR and media coverage](/services/pr-media-coverage) service.',
+        ],
+      },
+      {
+        id: 'launch-campaigns',
+        eyebrow: 'Campaign type',
+        title: 'Product and app launch campaigns',
+        paragraphs: [
+          'A launch is a brand campaign with a deadline. We plan backwards from launch day: teasers that build curiosity, then meme pages, creators, a launch-day trend and PR going live together, and sustain posts in the weeks after so the launch doesn’t fade on day two.',
+          'For apps, every post needs a clear reason to download now and a working link; for products, a clear reason to try. Our [product launch marketing agency](/services/brand-launch-campaigns) page has the full launch plan, and [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands) covers founder stories and media.',
+        ],
+      },
+      {
+        id: 'industries',
+        eyebrow: 'Industries',
+        title: 'Brand campaigns by industry',
+        items: [
+          { title: 'D2C and consumer brands', desc: 'Everyday-life memes and creator demos that show where the product fits.' },
+          { title: 'Food and beverage', desc: 'Cravings, festivals and cricket moments; regional pages for local taste.' },
+          { title: 'Pet care', desc: 'Pet meme pages and pet-parent creators, where people already share every day.' },
+          { title: 'Fashion and beauty', desc: 'Creator try-ons, trend formats and paps-page reach for drops and events.' },
+          { title: 'Apps and startups', desc: 'One-line explainers on meme pages and a launch-day trend with a clear link.' },
+          { title: 'OTT and entertainment', desc: 'Scene memes, character trends and creator reactions around every release.' },
+        ],
+      },
+      whyChooseServiceSection(
+        '/services/brand-campaigns',
+        'Our brand campaigns use the same team, meme page network and trend playbook behind our reality show and OTT work: 63+ campaigns delivered, a network of 25,000+ meme pages, up to 9B+ reach delivered in a single month, and 650+ X trends run. Every result below links to the work behind it.',
+        // TODO(Sid): add a brand case study card here only with the brand's written OK. No placeholder card.
+      ),
+      {
+        id: 'what-we-report',
+        eyebrow: 'Reporting',
+        title: 'What we report after a brand campaign',
+        table: {
+          caption: 'What a PXR Infinity brand campaign report includes',
+          head: ['Metric', 'What it tells you'],
+          rows: [
+            ['Reach and views', 'How many people saw the campaign, post by post, with links.'],
+            ['Engagement', 'Likes, shares, saves and comments, and which formats earned them.'],
+            ['Comment sentiment', 'What people actually said about the brand.'],
+            ['Trend peak position', 'How high the hashtag climbed on X in India, and for how long.'],
+            ['Share of voice', 'How much of the conversation in your category the brand held during the campaign.'],
+          ],
+        },
+        note: 'We report what happened, with links. We don’t promise outcomes we can’t control, such as sales or a set trend position.',
+      },
+      {
+        // TODO(Sid): GST extra? Keep page, post and reach numbers out of this section.
+        id: 'pricing-approach',
+        eyebrow: 'Pricing',
+        title: 'How brand campaigns are priced',
+        paragraphs: [
+          'Every campaign is scoped to the brief; share yours on WhatsApp for a plan and quote.',
+          MEME_PRICE_LINE,
+        ],
+      },
+    ],
+    updatedAt: '2026-12-18',
     showLastUpdated: true,
   },
 ]

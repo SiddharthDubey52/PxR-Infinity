@@ -4,6 +4,8 @@
  */
 import type { LandingPage } from './landing-pages'
 import { whyChooseLandingSection } from './why-choose'
+import { MEME_PRICE_LINE } from './pricing'
+import { brandBlockLanding } from './brand-block'
 
 const PENDING_RANGE = '' // TODO(Sid): replace with a confirmed ₹ range, e.g. '₹X – ₹Y'
 
@@ -127,7 +129,7 @@ const twitterSpaces: LandingPage = {
     { title: 'Hashtag Campaigns', desc: 'One hashtag, one moment, run live.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'Fan Club Management', desc: 'Organised fan clubs that show up every time.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -212,6 +214,7 @@ const momentMarketing: LandingPage = {
         'Can you get approval in time?',
       ],
     },
+    brandBlockLanding('/services/meme-marketing/moment-marketing'),
   ],
   proof: {
     title: 'Speed in our campaigns',
@@ -231,6 +234,8 @@ const momentMarketing: LandingPage = {
     ],
   },
   faqs: [
+    { q: 'What is an example of moment marketing in India?', a: 'Amul’s topical ads are the best-known Indian example: for decades the brand has reacted to news, sport and films with a quick, witty creative. Food delivery apps and streaming platforms do the same on social media today. These are public examples, not our clients.' },
+    { q: 'How fast does moment marketing need to be?', a: 'Usually within hours, while people are still talking about the moment. That is only possible when tone, no-go topics and the approval path are agreed in advance.' },
     { q: 'What does a moment marketing agency do?', a: 'It watches what people are talking about, picks moments that fit your brand, makes topical content fast and gets it live while the moment is still hot.' },
     { q: 'How fast can you post?', a: 'Planned moments are ready before they happen. For surprise moments, speed depends on how quickly your team can approve; we agree a fast-track path in advance.' },
     { q: 'What if a moment is sensitive?', a: 'We skip it. No-go topics are agreed before we start, and every post gets a human check.' },
@@ -242,7 +247,8 @@ const momentMarketing: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Push your best posts on the right pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-13',
+  ctaNote: MEME_PRICE_LINE, // TODO(Sid): GST extra?
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -368,7 +374,7 @@ const trailerPromotion: LandingPage = {
     { title: 'Hashtag Campaigns', desc: 'A trailer-day hashtag push on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'YouTube Promotion', desc: 'More of the right viewers for the trailer itself.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -482,7 +488,8 @@ const fanClubManagement: LandingPage = {
     { title: 'Twitter Spaces', desc: 'Live audio rooms for fans.', href: '/services/x-twitter-trends/twitter-spaces' },
     { title: 'Bigg Boss PR', desc: 'Full PR for Bigg Boss contestants.', href: '/services/bigg-boss-pr' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-18',
+  showLastUpdated: true,
 }
 
 /* /services/pr-media-coverage/press-release-distribution */
@@ -595,7 +602,8 @@ const pressReleaseDistribution: LandingPage = {
     { title: 'Paps Page Promotion', desc: 'Appearances on paparazzi pages.', href: '/services/pr-media-coverage/paps-page-promotion' },
     { title: 'Brand Launch Campaigns', desc: 'Launches that make day one loud.', href: '/services/brand-launch-campaigns' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-18',
+  showLastUpdated: true,
 }
 
 /* /services/crisis-pr-reputation-management/online-reputation-management */
@@ -706,7 +714,8 @@ const onlineReputationManagement: LandingPage = {
     { title: 'Press Release Distribution', desc: 'Accurate stories in the right outlets.', href: '/services/pr-media-coverage/press-release-distribution' },
     { title: 'Personal Branding', desc: 'A strong, accurate presence built over time.', href: '/services/personal-branding' },
   ],
-  updatedAt: '2026-11-28',
+  updatedAt: '2026-12-18',
+  showLastUpdated: true,
 }
 
 /* /services/reality-show-pr/regional-bigg-boss */
@@ -823,7 +832,7 @@ const regionalBiggBoss: LandingPage = {
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'One message across every fan club.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-12-13',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -949,7 +958,7 @@ const splitsvilla: LandingPage = {
     { title: 'Fan Club Management', desc: 'Organised fans for every moment.', href: '/services/celebrity-pr/fan-club-management' },
     { title: 'Instagram Promotion', desc: 'Grow after the show.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-13',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
@@ -1079,6 +1088,9 @@ const lockUpp: LandingPage = {
     { q: 'How do I get a PR team for a Lock Upp contestant?', a: 'Contact us on WhatsApp or through the form on this page. We talk to the family or manager, agree the plan and who holds the accounts, and start with the entry-day setup.' },
     { q: 'How early should a contestant hire PR?', a: 'Before the season premiere. Contestants who start their outside team before entry get the strongest first week. We can also join mid-season.' },
     { q: 'Have you worked on Lock Upp before?', a: 'Yes. We have run campaigns for Lock Upp contestants in Season 1 and Season 2, alongside Bigg Boss 17–20 and Rise & Fall.' },
+    { q: 'Who runs a Lock Upp contestant’s accounts while they are inside?', a: 'Usually the family or manager hands access to a small, trusted team. We run the accounts day to day in the contestant’s voice and agree in advance what we will and won’t say for them.' },
+    { q: 'How is Lock Upp PR different from Bigg Boss PR?', a: 'The daily work is similar, but Lock Upp is built around Judgement Days, secrets and powers inside the jail, so the response after a reveal matters more than weekly voting reminders.', cta: { label: 'Read: Lock Upp vs Bigg Boss PR', href: '/blog/lock-upp-vs-bigg-boss-pr' } },
+    { q: 'What does a Lock Upp PR team cost?', a: 'There is no fixed price. It depends on when you start, how many weeks are covered, and how many fan clubs, trends and media placements the plan needs. We share a quote after a short brief with the family or manager.' },
     { q: 'Is it confidential?', a: 'Yes. We never name contestants we work with without permission.' },
     { q: 'Can you promise a win?', a: 'No. Results depend on the show and how it runs. We commit to consistent, honest support outside the jail every day of the season.' },
   ],
@@ -1087,7 +1099,7 @@ const lockUpp: LandingPage = {
     { title: 'Bigg Boss PR', desc: 'Our full Bigg Boss playbook.', href: '/services/bigg-boss-pr' },
     { title: 'Reality Show Contestant PR', desc: 'For contestants and families.', href: '/pr-for-reality-show-contestants' },
   ],
-  updatedAt: '2026-12-08',
+  updatedAt: '2026-12-18',
   showLastUpdated: true,
 }
 
