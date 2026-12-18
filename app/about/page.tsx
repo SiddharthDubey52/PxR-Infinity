@@ -95,6 +95,9 @@ export default function AboutPage() {
               Need the short version? See our <Link href="/about/facts" className="text-accent-light underline underline-offset-4">company facts</Link> or{' '}
               <Link href="/network" className="text-accent-light underline underline-offset-4">our network</Link>.
             </p>
+            <p className="text-base text-muted">
+              Comparing agencies? Read <Link href="/why-pxr-infinity" className="text-accent-light underline underline-offset-4">why clients choose PXR Infinity</Link>.
+            </p>
             <div className="pt-2">
               <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-faint uppercase">Find us on</p>
               <SocialLinks />

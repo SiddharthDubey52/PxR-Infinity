@@ -21,6 +21,8 @@ import { MemePricing, MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSl
 import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 import { memeOffer } from '@/lib/data/pricing'
+import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
+import { extraFaqs } from '@/lib/data/extra-sections'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -57,7 +59,7 @@ export default async function ServicePage({ params }: Props) {
   const path = `/services/${s.slug}`
   const isMeme = s.slug === 'meme-marketing'
   const realWork = realWorkPages.has(path)
-  const faqs = realWork ? [...s.faqs, realReachFaq] : s.faqs
+  const faqs = [...s.faqs, ...(extraFaqs[path] ?? []), ...(realWork ? [realReachFaq] : [])]
 
   return (
     <>
@@ -240,6 +242,9 @@ export default async function ServicePage({ params }: Props) {
       )}
 
       {realWork && <RealWorkBlock />}
+
+      <ExtraSections path={path} />
+      <WhyPxr path={path} />
 
       {seasonUpdates[path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[path]} />}
 

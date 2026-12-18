@@ -104,7 +104,7 @@ export const audiences: Audience[] = [
       { q: 'How early should PR start before a new show?', a: 'About a month before launch is ideal. That gives time to update your profiles, line up first interviews and get fan pages ready before the first episode airs.' },
       { q: 'Can PR help a TV actor move to OTT or films?', a: 'PR can’t get you cast, but it helps. When casting teams look you up, recent coverage and an active following make a difference, and we plan your announcement so the right portals and pages carry it.' },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -164,7 +164,7 @@ export const audiences: Audience[] = [
       { q: 'What do you do if something blows up?', a: 'We get the full context, agree a short response with you, and give your fan communities one calm line to share instead of arguing.' },
       { q: 'Is PR only for big creators?', a: 'No. Growing creators often get the most out of it, because a few good features and a meme campaign can put them in front of a much bigger audience.' },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -243,7 +243,7 @@ export const audiences: Audience[] = [
       { q: 'Do you work with OTT platforms or with producers?', a: 'Both. We work alongside the platform’s in-house team or the producer’s agency, on memes, trends, creators and digital portals, and everything goes out with your approval.' },
       { q: 'Can you promote a web series on YouTube or a smaller platform?', a: 'Yes. For independent and YouTube series we lean on meme pages, creators and X, which suit smaller budgets, and grow the push as episodes find an audience.' },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -311,7 +311,7 @@ export const audiences: Audience[] = [
       { q: 'Do you work with independent artists?', a: 'Yes. A focused campaign with the right creators and pages can put an independent artist in front of a lot of new listeners.' },
       { q: 'What does PR for a singer include?', a: 'Interviews and features about the singer’s story, paps coverage at events, fan club coordination, X trends for releases and milestones, and guidance on their own social media.' },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -383,7 +383,7 @@ export const audiences: Audience[] = [
       { q: 'Are you a digital marketing agency for startups?', a: 'Not a full-service one. We handle PR, meme marketing, creators, X trends and launch campaigns. We don’t run ads, SEO or websites, and we work alongside the team that does.' },
       { q: 'How much does startup PR cost?', a: 'It depends on the number of placements, the channels you use and whether it is a launch or a monthly plan. Our guide to PR agency cost in India explains each factor.', cta: { label: 'Read: PR agency cost in India', href: '/blog/pr-agency-charges-in-india' } },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -463,7 +463,7 @@ export const audiences: Audience[] = [
       { q: 'What happens to a contestant’s PR after eviction?', a: 'The first weeks after an exit are when interest peaks, so we plan interviews, paps coverage, fan club updates and collaborations for about six weeks, to turn the attention into work.', cta: { label: 'Read: reality show PR after eviction', href: '/blog/reality-show-pr-after-eviction' } },
       { q: 'How do you handle a bad clip of a contestant?', a: 'We share the full context quickly: what happened before and after, and the contestant’s own past words where relevant. Fan clubs get one calm response line, and we never attack other contestants or their families.' },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
 ]

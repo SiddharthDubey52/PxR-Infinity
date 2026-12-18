@@ -463,6 +463,10 @@ html.has-cursor select {
 .prose-pxr a:hover {
   text-decoration-color: currentColor;
 }
+.prose-pxr aside a {
+  color: #fff;
+  text-decoration: none;
+}
 .prose-pxr strong {
   color: #fff;
 }

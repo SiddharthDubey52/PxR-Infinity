@@ -81,6 +81,25 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <section className="border-t border-line py-16" aria-labelledby="why-title">
+        <div className="container-x max-w-3xl">
+          <h2 id="why-title" className="text-2xl font-bold sm:text-3xl">
+            Not sure which service you need?
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-[#d4d4e2]">
+            If you want memes, creators, X trends and PR on one calendar, start with our{' '}
+            <Link href="/services/brand-campaigns" className="font-semibold text-accent-light underline-offset-4 hover:underline">
+              brand campaign agency
+            </Link>{' '}
+            page. If you are comparing agencies, read{' '}
+            <Link href="/why-pxr-infinity" className="font-semibold text-accent-light underline-offset-4 hover:underline">
+              why clients choose PXR Infinity
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       <CtaSection />
     </>
   )

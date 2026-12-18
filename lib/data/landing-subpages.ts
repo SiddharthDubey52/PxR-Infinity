@@ -129,7 +129,7 @@ const twitterSpaces: LandingPage = {
     { title: 'Hashtag Campaigns', desc: 'One hashtag, one moment, run live.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'Fan Club Management', desc: 'Organised fan clubs that show up every time.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -248,7 +248,7 @@ const momentMarketing: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
   ctaNote: MEME_PRICE_LINE, // TODO(Sid): GST extra?
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -374,7 +374,7 @@ const trailerPromotion: LandingPage = {
     { title: 'Hashtag Campaigns', desc: 'A trailer-day hashtag push on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
     { title: 'YouTube Promotion', desc: 'More of the right viewers for the trailer itself.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -488,7 +488,7 @@ const fanClubManagement: LandingPage = {
     { title: 'Twitter Spaces', desc: 'Live audio rooms for fans.', href: '/services/x-twitter-trends/twitter-spaces' },
     { title: 'Bigg Boss PR', desc: 'Full PR for Bigg Boss contestants.', href: '/services/bigg-boss-pr' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -602,7 +602,7 @@ const pressReleaseDistribution: LandingPage = {
     { title: 'Paps Page Promotion', desc: 'Appearances on paparazzi pages.', href: '/services/pr-media-coverage/paps-page-promotion' },
     { title: 'Brand Launch Campaigns', desc: 'Launches that make day one loud.', href: '/services/brand-launch-campaigns' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -714,7 +714,7 @@ const onlineReputationManagement: LandingPage = {
     { title: 'Press Release Distribution', desc: 'Accurate stories in the right outlets.', href: '/services/pr-media-coverage/press-release-distribution' },
     { title: 'Personal Branding', desc: 'A strong, accurate presence built over time.', href: '/services/personal-branding' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -832,7 +832,7 @@ const regionalBiggBoss: LandingPage = {
     { title: 'Reality Show PR', desc: 'PR for every reality format.', href: '/services/reality-show-pr' },
     { title: 'Fan Club Management', desc: 'One message across every fan club.', href: '/services/celebrity-pr/fan-club-management' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -958,7 +958,7 @@ const splitsvilla: LandingPage = {
     { title: 'Fan Club Management', desc: 'Organised fans for every moment.', href: '/services/celebrity-pr/fan-club-management' },
     { title: 'Instagram Promotion', desc: 'Grow after the show.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -1099,7 +1099,7 @@ const lockUpp: LandingPage = {
     { title: 'Bigg Boss PR', desc: 'Our full Bigg Boss playbook.', href: '/services/bigg-boss-pr' },
     { title: 'Reality Show Contestant PR', desc: 'For contestants and families.', href: '/pr-for-reality-show-contestants' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 

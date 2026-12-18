@@ -7,9 +7,10 @@ import { JsonLd } from '@/components/ui/JsonLd'
 import { ServiceCard } from '@/components/sections/HomeSections'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { Faq } from '@/components/sections/Faq'
-import { formatDate, getAllPosts, getPost, getPostSlugs } from '@/lib/blog'
+import { formatDate, getAllPosts, getHeadings, getPost, getPostSlugs } from '@/lib/blog'
 import { getService } from '@/lib/data/services'
 import { AUTHOR_NAME, articleLd, pageMetadata } from '@/lib/seo'
+import { QuickAnswer } from '@/components/sections/PageBlocks'
 import { FollowOnLinkedIn } from '@/components/ui/FollowOnLinkedIn'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -42,7 +43,8 @@ export default async function BlogPostPage({ params }: Props) {
   const related = post.relatedServices.map(getService).filter((s) => s !== undefined)
   const all = (await getAllPosts()).filter((p) => p.slug !== post.slug)
   const picked = (post.relatedPosts ?? []).map((slug) => all.find((p) => p.slug === slug)).filter((p) => p !== undefined)
-  const others = [...picked, ...all.filter((p) => !picked.includes(p) && p.category === post.category), ...all]
+  const fill = all.filter((p) => !p.pickedOnly)
+  const others = [...picked, ...fill.filter((p) => !picked.includes(p) && p.category === post.category), ...fill]
     .filter((p, i, arr) => arr.indexOf(p) === i)
     .slice(0, 3)
 
@@ -56,10 +58,11 @@ export default async function BlogPostPage({ params }: Props) {
           datePublished: post.date,
           dateModified: post.updated,
           type: 'BlogPosting',
+          inLanguage: post.lang,
         })}
       />
 
-      <article>
+      <article lang={post.lang}>
         <header className="relative overflow-hidden pt-32 pb-12 sm:pt-40">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
             <div className="mesh mesh-a -top-40 left-[20%] size-[520px] bg-accent/35" />
@@ -83,11 +86,11 @@ export default async function BlogPostPage({ params }: Props) {
               </span>
               <span aria-hidden="true">·</span>
               <time dateTime={post.date}>{formatDate(post.date)}</time>
-              {post.updated && post.updated !== post.date && (
+              {post.updated && (
                 <>
                   <span aria-hidden="true">·</span>
                   <span>
-                    Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time>
+                    {post.updated === post.date ? 'Last updated' : 'Updated'} <time dateTime={post.updated}>{formatDate(post.updated)}</time>
                   </span>
                 </>
               )}
@@ -97,7 +100,23 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </header>
 
+        {post.quickAnswer && <QuickAnswer text={post.quickAnswer} narrow />}
+
         <div className="container-x max-w-3xl pb-20">
+          {post.toc && (
+            <nav aria-label="In this guide" className="mb-12 rounded-3xl border border-line p-6 sm:p-8">
+              <p className="font-semibold text-white">{post.lang?.startsWith('hi') ? 'इस गाइड में' : 'In this guide'}</p>
+              <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
+                {getHeadings(post.slug).map((h) => (
+                  <li key={h.id}>
+                    <a href={`#${h.id}`} className="inline-block py-1 text-muted underline-offset-4 transition hover:text-white hover:underline">
+                      {h.text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
           <div className="prose-pxr">
             <Content />
           </div>
@@ -105,7 +124,11 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       </article>
 
-      {post.faqs && post.faqs.length > 0 && <Faq faqs={post.faqs} title="Quick answers" />}
+      {post.faqs && post.faqs.length > 0 && (
+        <div lang={post.lang}>
+          <Faq faqs={post.faqs} title={post.lang?.startsWith('hi') ? 'आम सवाल' : 'Quick answers'} />
+        </div>
+      )}
 
       {related.length > 0 && (
         <section className="border-t border-line py-20" aria-labelledby="rel-svc">
@@ -140,7 +163,7 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       </section>
 
-      <CtaSection />
+      <CtaSection {...(post.ctaTopic ? { whatsappMessage: `Hi PXR Infinity! I'm interested in ${post.ctaTopic}.` } : {})} />
     </>
   )
 }

@@ -17,6 +17,8 @@ import { getAllPosts } from '@/lib/blog'
 import { pageMetadata } from '@/lib/seo'
 import { MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, realReachFaq } from '@/components/sections/PageBlocks'
 import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
+import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
+import { extraFaqs } from '@/lib/data/extra-sections'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 const d = (i: number) => ({ '--d': `${(i % 3) * 80}ms` }) as CSSProperties
@@ -137,11 +139,14 @@ export async function AudiencePage({ slug }: { slug: string }) {
 
       {realWork && <RealWorkBlock />}
 
+      <ExtraSections path={path} />
+      <WhyPxr path={path} />
+
       {seasonUpdates[path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[path]} />}
 
       {videoSlots[path] && <VideoSlot id={videoSlots[path]} />}
 
-      <Faq faqs={realWork ? [...a.faqs, realReachFaq] : a.faqs} title={`${a.mainKeyword.charAt(0).toUpperCase()}${a.mainKeyword.slice(1)}: FAQs`} />
+      <Faq faqs={[...a.faqs, ...(extraFaqs[path] ?? []), ...(realWork ? [realReachFaq] : [])]} title={`${a.mainKeyword.charAt(0).toUpperCase()}${a.mainKeyword.slice(1)}: FAQs`} />
 
       {posts.length > 0 && (
         <section className="border-t border-line py-24" aria-labelledby="reading-title">

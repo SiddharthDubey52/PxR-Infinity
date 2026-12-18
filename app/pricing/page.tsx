@@ -12,6 +12,9 @@ import { CtaSection } from '@/components/sections/CtaSection'
 import { pricingFaqs, pricingPlans } from '@/lib/data/home'
 import { waLink } from '@/lib/site'
 import { pageMetadata } from '@/lib/seo'
+import { Rich } from '@/components/ui/Rich'
+import { LastUpdated } from '@/components/ui/LastUpdated'
+import { MEME_PRICE_LINE } from '@/lib/data/pricing'
 
 export const metadata: Metadata = pageMetadata({
   title: 'PR and Meme Marketing Packages',
@@ -122,6 +125,24 @@ export default function PricingPage() {
                 PR agency charges in India: what affects the cost →
               </span>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* The approved starting price. Keep page, post and reach numbers out of this section. */}
+      <section className="border-t border-line py-16" aria-labelledby="starting-price-title">
+        <div className="container-x max-w-3xl">
+          <h2 id="starting-price-title" className="text-2xl font-bold sm:text-3xl">
+            Where pricing starts
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-[#d4d4e2]">
+            <Rich text={MEME_PRICE_LINE} />
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-[#d4d4e2]">
+            <Rich text="Other services are quoted on WhatsApp after your brief. To see what moves a quote, read [what a brand campaign costs in India](/blog/brand-campaign-cost-india)." />
+          </p>
+          <div className="mt-6">
+            <LastUpdated date="2026-12-19" path="/pricing" name="PR and Meme Marketing Packages" />
           </div>
         </div>
       </section>

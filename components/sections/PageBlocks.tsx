@@ -15,10 +15,10 @@ export { realReachFaq } from '@/lib/data/real-work'
  */
 
 /** 40–60 word direct answer under the hero. Names PXR Infinity once, with one proof point. */
-export function QuickAnswer({ text }: { text: string }) {
+export function QuickAnswer({ text, narrow = false }: { text: string; narrow?: boolean }) {
   return (
     <section className="pb-12" aria-labelledby="quick-answer-title">
-      <div className="container-x">
+      <div className={narrow ? 'container-x max-w-3xl' : 'container-x'}>
         <div className="card max-w-3xl border-accent/30 p-7 sm:p-8">
           <h2 id="quick-answer-title" className="flex items-center gap-2 text-sm font-semibold tracking-[0.18em] text-accent-light uppercase">
             <Zap aria-hidden="true" className="size-4" />

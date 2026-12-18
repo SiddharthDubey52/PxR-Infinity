@@ -10,7 +10,7 @@ import { REAL_WORK_TEXT } from './real-work'
 export type HubFaq = { q: string; a: string }
 export type HubGroup = { id: string; title: string; faqs: HubFaq[] }
 
-export const FAQ_HUB_UPDATED = '2026-12-18'
+export const FAQ_HUB_UPDATED = '2026-12-19'
 
 export const faqGroups: HubGroup[] = [
   {
@@ -91,4 +91,19 @@ export const glossary: { term: string; def: string }[] = [
   { term: 'Meme page promotion', def: 'Meme page promotion is placing a brand’s meme, reel or post on independent meme pages whose followers match its customers. Pages are chosen by niche, language and engagement quality. See [meme page promotion](/services/meme-marketing/meme-page-promotion).' },
   { term: 'Fan army', def: 'A fan army is an organised group of fan clubs and fan pages supporting one celebrity or contestant. It works best with one shared message and a posting plan. See [fan club management](/services/celebrity-pr/fan-club-management).' },
   { term: 'Voting appeal', def: 'A voting appeal is a clear post asking supporters to vote for a nominated contestant, with how and where to vote. Good appeals are simple, well timed and positive. See [Bigg Boss PR](/services/bigg-boss-pr).' },
+  { term: 'Brand campaign', def: 'A brand campaign is a planned set of content built around one idea, over a set period, to change how many people know a brand or what they think of it. It is judged by attention and opinion more than by immediate sales. See our [brand campaign agency](/services/brand-campaigns) page.' },
+  { term: 'Brand awareness', def: 'Brand awareness is how easily people recognise your brand and remember it when they need what you sell. It grows from recognition, to recall, to being the first name that comes to mind. See the [types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns).' },
+  { term: 'Brand promotion', def: 'Brand promotion is everything you do to put a brand in front of the right people, from PR and memes to ads and events. It works best when every channel repeats the same message. See [how to launch and promote a brand](/blog/how-to-launch-and-promote-a-brand-in-india).' },
+  { term: 'Social media campaign', def: 'A social media campaign is a themed series of posts with a goal, a start and an end, unlike everyday posting. It often mixes reels, creators and one clear action for followers. See [social media management](/services/social-media-management).' },
+  { term: 'Viral marketing', def: 'Viral marketing is making content that people choose to pass on, so it spreads beyond the audience you placed it with. It can be planned for but never promised. See [meme marketing](/services/meme-marketing).' },
+  { term: 'Meme marketing', def: 'Meme marketing uses jokes and formats people already share to get a brand, film or launch noticed. The joke is usually about the customer’s life, with the brand in a small role. See our [meme marketing agency](/services/meme-marketing) page.' },
+  { term: 'UGC (user-generated content)', def: 'UGC is content about a brand made by its customers or fans, such as photos, reviews, videos and memes. Brands need permission before reusing it. See the [UGC campaign guide](/blog/ugc-campaign-guide).' },
+  { term: 'Influencer campaign', def: 'An influencer campaign is a planned group of posts by creators, working towards one goal for a brand. It includes choosing creators, a brief, approvals, disclosure labels and a report. See the [influencer campaign guide](/blog/influencer-campaign-guide-india).' },
+  { term: 'Hashtag campaign', def: 'A hashtag campaign asks many people to post with the same tag in the same period, usually on X or Instagram. The tag should be short, easy to say and not already in use. See the [hashtag campaign plan](/blog/hashtag-campaign-planning-template).' },
+  { term: 'Teaser campaign', def: 'A teaser campaign gives hints about something new before it is revealed, to build curiosity for launch day. It suits products with a real surprise. See [brand launch campaigns](/services/brand-launch-campaigns).' },
+  { term: 'Guerrilla marketing', def: 'Guerrilla marketing is an unexpected stunt or installation in a public place, done on a small budget to get people talking. Permissions and safety come first. See [types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns#15-guerrilla-marketing).' },
+  { term: 'Experiential marketing', def: 'Experiential marketing lets people try a brand for themselves, through events, pop-ups, rides or workshops. It suits products that are better felt than described. See [types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns#16-experiential-marketing).' },
+  { term: 'Cause marketing', def: 'Cause marketing is when a brand supports a social issue connected to what it does, usually with a partner organisation. It needs a long commitment to be believed. See [types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns#17-cause-marketing).' },
+  { term: 'Co-branding', def: 'Co-branding is when two brands put both their names on one product or offer. It works when they share customers without competing. See [types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns#13-brand-collaborations-and-co-branding).' },
+  { term: 'Celebrity endorsement', def: 'Celebrity endorsement is a well-known person publicly supporting a brand, normally under a paid contract. Endorsers should check the claims and disclose the paid link. See [celebrity endorsement in India](/blog/celebrity-endorsement-india).' },
 ]

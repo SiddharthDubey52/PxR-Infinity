@@ -192,7 +192,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -329,7 +329,7 @@ export const services: Service[] = [
       },
           brandBlockService('/services/meme-marketing'),
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -485,7 +485,7 @@ export const services: Service[] = [
         `Our results speak for us: ${trendStat} trends run, three #1 trends in India for Mridul Tiwari in Bigg Boss 19, 210K mentions for Rajat Dalal in Bigg Boss 18, and a #1 finale-day trend for Prime Video’s The Alliance. Every result below links to the work behind it.`,
       ),
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -621,7 +621,7 @@ export const services: Service[] = [
       },
       brandBlockService('/services/influencer-marketing'),
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -756,7 +756,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -919,7 +919,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1029,7 +1029,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1255,7 +1255,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1363,7 +1363,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1455,7 +1455,7 @@ export const services: Service[] = [
       },
           brandBlockService('/services/brand-launch-campaigns'),
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1561,7 +1561,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1681,7 +1681,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   {
@@ -1805,7 +1805,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
   /* ------------------------------------------------------------------ */
@@ -1964,7 +1964,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-19',
     showLastUpdated: true,
   },
 ]

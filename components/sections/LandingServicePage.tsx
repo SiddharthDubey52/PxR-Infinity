@@ -16,6 +16,8 @@ import { orgRef } from '@/lib/seo'
 import { Rich } from '@/components/ui/Rich'
 import { MidCta, QuickAnswer, SeasonUpdates, VideoSlot, WhoWeWorkWith } from '@/components/sections/PageBlocks'
 import { quickAnswers } from '@/lib/data/quick-answers'
+import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
+import { extraFaqs } from '@/lib/data/extra-sections'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 /**
@@ -278,11 +280,14 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
+      <ExtraSections path={page.path} />
+      <WhyPxr path={page.path} />
+
       {seasonUpdates[page.path] && <SeasonUpdates title={SEASON_UPDATES_TITLE} updates={seasonUpdates[page.path]} />}
 
       {videoSlots[page.path] && <VideoSlot id={videoSlots[page.path]} />}
 
-      <Faq faqs={page.faqs.map((f) => ({ ...f, a: strip(f.a) }))} title={`${page.name} FAQs`} />
+      <Faq faqs={[...page.faqs, ...(extraFaqs[page.path] ?? [])].map((f) => ({ ...f, a: strip(f.a) }))} title={`${page.name} FAQs`} />
 
       {/* Related services */}
       <section className="border-t border-line py-24" aria-labelledby="related-title">

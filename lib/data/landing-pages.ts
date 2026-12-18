@@ -293,7 +293,7 @@ const instagramPromotion: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Your post or reel placed on the right meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'YouTube Promotion', desc: 'Videos, Shorts and channels pushed through creators and pages.', href: '/services/youtube-promotion' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -499,7 +499,7 @@ const youtubePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creator reels.', href: '/services/instagram-promotion' },
     { title: 'Movie & Web Series Promotion', desc: 'Trailer day, release week and OTT premieres.', href: '/services/movie-web-series-promotion' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -658,7 +658,7 @@ const hashtagCampaigns: LandingPage = {
     { title: 'Meme Page Promotion', desc: 'Take the same moment to Instagram meme pages.', href: '/services/meme-marketing/meme-page-promotion' },
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -799,7 +799,7 @@ const memePagePromotion: LandingPage = {
     { title: 'Hashtag Campaigns', desc: 'The same moment, on X.', href: '/services/x-twitter-trends/hashtag-campaigns' },
   ],
   ctaNote: MEME_PRICE_LINE, // TODO(Sid): GST extra?
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 
@@ -960,7 +960,7 @@ const papsPagePromotion: LandingPage = {
     { title: 'Instagram Promotion', desc: 'Meme pages, entertainment pages and creators.', href: '/services/instagram-promotion' },
     { title: 'Celebrity PR', desc: 'Long-term image and media for public figures.', href: '/services/celebrity-pr' },
   ],
-  updatedAt: '2026-12-18',
+  updatedAt: '2026-12-19',
   showLastUpdated: true,
 }
 

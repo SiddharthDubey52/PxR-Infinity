@@ -207,6 +207,7 @@ export const articleLd = (a: {
   dateModified?: string
   image?: string
   type?: 'Article' | 'BlogPosting'
+  inLanguage?: string
 }) => ({
   '@context': 'https://schema.org',
   '@type': a.type ?? 'Article',
@@ -219,5 +220,5 @@ export const articleLd = (a: {
   dateModified: a.dateModified ?? a.datePublished,
   author: { '@type': 'Organization', name: AUTHOR_NAME, url: absoluteUrl('/about') },
   publisher: orgRef(),
-  inLanguage: 'en-IN',
+  inLanguage: a.inLanguage ?? 'en-IN',
 })

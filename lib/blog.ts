@@ -2,6 +2,7 @@ import 'server-only'
 import fs from 'node:fs'
 import path from 'node:path'
 import type { ComponentType } from 'react'
+import { slugify } from './slug'
 
 /**
  * BLOG — add a post by creating content/blog/<slug>.mdx with an exported `metadata` object.
@@ -32,6 +33,16 @@ export type PostMeta = {
   guide?: boolean
   /** true → page exists but is noindex, and is left out of the blog list, guides, sitemap and related posts */
   draft?: boolean
+  /** 40–60 word direct answer, shown in a card above the article */
+  quickAnswer?: string
+  /** true → never auto-fills another post's "Keep reading" box (only hand-picked links), so existing links stay put */
+  pickedOnly?: boolean
+  /** true → table of contents built from the article's H2s */
+  toc?: boolean
+  /** Campaign type pre-filled in the closing WhatsApp message */
+  ctaTopic?: string
+  /** Page language when it is not English, e.g. 'hi-IN' */
+  lang?: string
 }
 
 export type Post = PostMeta & { slug: string; readingMinutes: number; words: number }
@@ -43,6 +54,15 @@ export function getPostSlugs(): string[] {
     .readdirSync(BLOG_DIR)
     .filter((f) => f.endsWith('.mdx'))
     .map((f) => f.replace(/\.mdx$/, ''))
+}
+
+/** H2s of a post, in order, with the same ids mdx-components.tsx gives them. */
+export function getHeadings(slug: string): { id: string; text: string }[] {
+  const raw = fs.readFileSync(path.join(BLOG_DIR, `${slug}.mdx`), 'utf8')
+  return [...raw.matchAll(/^## (.+)$/gm)].map((m) => {
+    const text = m[1].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '').trim()
+    return { id: slugify(text), text }
+  })
 }
 
 function countWords(slug: string) {
