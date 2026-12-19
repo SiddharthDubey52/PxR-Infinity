@@ -8,6 +8,7 @@ import { hasPress, pressUpdatedAt } from '@/lib/data/press'
 import { audiences } from '@/lib/data/audiences'
 import { timelineIndexable, timelineUpdatedAt } from '@/lib/data/timeline'
 import { allLandingPages } from '@/lib/data/landing-pages'
+import { agencyHubs } from '@/lib/data/agency-hubs'
 
 /**
  * Only pages meant to be indexed. `lastModified` comes from each page's `updatedAt`
@@ -60,6 +61,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: day(l.updatedAt),
       changeFrequency: 'monthly' as const,
       priority: 0.75,
+    })),
+    ...agencyHubs.map((h) => ({
+      url: absoluteUrl(h.path),
+      lastModified: day(h.updatedAt),
+      changeFrequency: 'monthly' as const,
+      priority: 0.85,
     })),
   ]
 }
