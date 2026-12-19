@@ -19,6 +19,8 @@ for (const vp of viewports) {
     })
 
     test(`no horizontal overflow on any page @ ${vp.name}`, async ({ page }) => {
+      // visits every page in one test, so the time limit grows with the number of pages
+      test.setTimeout(Math.max(90_000, allPages.length * 3_000))
       await skipIntro(page)
       const offenders: string[] = []
       for (const path of allPages) {

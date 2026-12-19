@@ -67,6 +67,8 @@ test.describe('home page SEO', () => {
 })
 
 test('every page has one H1 and a canonical on the Vercel domain', async ({ page }) => {
+  // visits every page in one test, so the time limit grows with the number of pages
+  test.setTimeout(Math.max(90_000, allPages.length * 3_000))
   await skipIntro(page)
   for (const path of allPages) {
     await page.goto(path, { waitUntil: 'load' })
@@ -96,6 +98,8 @@ test('robots.txt, sitemap.xml, og-image and icons', async ({ request }) => {
 })
 
 test('meta robots, keywords and unique titles/descriptions', async ({ page }) => {
+  // visits every page in one test, so the time limit grows with the number of pages
+  test.setTimeout(Math.max(90_000, allPages.length * 3_000))
   await skipIntro(page)
   const titles = new Map<string, string>()
   const descs = new Map<string, string>()

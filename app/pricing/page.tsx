@@ -34,7 +34,7 @@ export default function PricingPage() {
             PR and meme marketing packages. <span className="text-gradient">Pricing on WhatsApp.</span>
           </>
         }
-        intro="Every campaign is custom, so we share pricing directly on WhatsApp — along with a free proposal within 24 hours."
+        intro="Every campaign is custom, so most services are quoted on WhatsApp after your brief, along with a free proposal within 24 hours."
       >
         <WhatsAppButton label="Get pricing on WhatsApp" message="Hi PXR Infinity, I’d like to know your pricing." />
       </PageHero>
@@ -92,7 +92,7 @@ export default function PricingPage() {
           ))}
         </div>
         <p className="container-x mt-8 text-center text-sm text-faint">
-          Pricing is shared only on WhatsApp, based on your goal and the pages, creators and media your campaign needs.
+          Meme marketing campaigns start from ₹10,000. Other services are quoted on WhatsApp after your brief.
         </p>
       </section>
 

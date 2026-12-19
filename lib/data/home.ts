@@ -3,6 +3,7 @@
  */
 import type { Faq } from './services'
 import { waLink } from '../site'
+import { MEME_PRICE_PLAIN } from './pricing'
 
 // `value` animates from 0 when it's a number string (commas allowed).
 // TODO(Sid): confirm each stat below with screenshots before relying on it
@@ -128,7 +129,7 @@ export const homeFaqs: Faq[] = [
   },
 ]
 
-// Pricing is shared only on WhatsApp — no prices are shown on the site.
+// The only public price is the approved meme marketing line (lib/data/pricing.ts); everything else is quoted after the brief.
 export const pricingPlans = [
   {
     name: 'Starter',
@@ -172,8 +173,8 @@ export const pricingPlans = [
 
 export const pricingFaqs: Faq[] = [
   {
-    q: 'Why don’t you show prices on the website?',
-    a: 'Costs depend on which meme pages, creators and media outlets suit your audience, and those vary a lot. Message us on WhatsApp with your brief and we’ll share pricing directly, with a free proposal within 24 hours.',
+    q: 'Why aren’t all prices listed?',
+    a: `Every campaign is different, so most services are quoted after we see your brief. ${MEME_PRICE_PLAIN}`,
     cta: { label: 'Get pricing on WhatsApp', href: waLink('Hi PXR Infinity, I’d like to know your pricing.') },
   },
   { q: 'Is there a minimum budget?', a: 'Tell us your goal on WhatsApp and we’ll recommend what’s realistic — from a single campaign to a full season.' },
