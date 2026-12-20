@@ -9,7 +9,7 @@ import { Preloader } from '@/components/motion/Preloader'
 import { Cursor } from '@/components/motion/Cursor'
 import { Spotlight } from '@/components/motion/Spotlight'
 import { MarqueeDirection } from '@/components/motion/MarqueeDirection'
-import { SITE_URL, site } from '@/lib/site'
+import { SITE_URL, site, xHandle } from '@/lib/site'
 
 // Self-hosted Fontshare fonts (/public/fonts). Clash Display = headings, Satoshi = body.
 const clash = localFont({
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     locale: site.locale,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'PXR Infinity — Infinite reach. Real hype.' }],
   },
-  twitter: { card: 'summary_large_image', images: ['/og-image.jpg'] },
+  twitter: { card: 'summary_large_image', site: xHandle, creator: xHandle, images: ['/og-image.jpg'] },
   robots: {
     index: true,
     follow: true,

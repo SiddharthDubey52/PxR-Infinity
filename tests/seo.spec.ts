@@ -40,6 +40,7 @@ test.describe('home page SEO', () => {
     await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', /PXR Infinity/)
     await expect(page.locator('meta[property="og:image"]').first()).toHaveAttribute('content', `${SITE_URL}/og-image.jpg`)
     await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image')
+    await expect(page.locator('meta[name="twitter:site"]')).toHaveAttribute('content', '@PXRInfinity')
     // only rendered once a real Search Console code is set in lib/site.ts
     await expect(page.locator('meta[name="google-site-verification"]')).toHaveCount(site.googleSiteVerification ? 1 : 0)
     await expect(page.locator('html')).toHaveAttribute('lang', 'en-IN')

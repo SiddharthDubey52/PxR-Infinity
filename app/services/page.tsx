@@ -7,6 +7,7 @@ import Link from 'next/link'
 import { services } from '@/lib/data/services'
 import { audiences } from '@/lib/data/audiences'
 import { SectionHeading } from '@/components/ui/PageHero'
+import { ClusterHubCards } from '@/components/sections/ClusterLinks'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
@@ -61,6 +62,8 @@ export default function ServicesPage() {
           </section>
         )
       })}
+
+      <ClusterHubCards linked={new Set(services.map((s) => `/services/${s.slug}`))} />
 
       <section className="border-t border-line py-24" aria-labelledby="who-title">
         <div className="container-x">

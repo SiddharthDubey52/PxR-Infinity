@@ -15,10 +15,13 @@ import { getService } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
 import { getAllPosts } from '@/lib/blog'
 import { pageMetadata } from '@/lib/seo'
-import { MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, realReachFaq } from '@/components/sections/PageBlocks'
+import { MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, clientTypes, realReachFaq } from '@/components/sections/PageBlocks'
 import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
 import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
-import { extraFaqs } from '@/lib/data/extra-sections'
+import { extraFaqs, extraSections } from '@/lib/data/extra-sections'
+import { whyPxr } from '@/lib/data/why-pxr'
+import { ClusterLinks } from '@/components/sections/ClusterLinks'
+import { linkedPaths } from '@/lib/clusters'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 const d = (i: number) => ({ '--d': `${(i % 3) * 80}ms` }) as CSSProperties
@@ -166,6 +169,11 @@ export async function AudiencePage({ slug }: { slug: string }) {
           </div>
         </section>
       )}
+
+      <ClusterLinks
+        current={path}
+        linked={linkedPaths(a.intro.slice(1), a.sections, quickAnswers[path], extraSections[path], whyPxr[path], clientTypes, services.map((s) => `/services/${s.slug}`), a.posts.map((p) => `/blog/${p}`))}
+      />
 
       <WhoWeWorkWith currentPath={path} />
 

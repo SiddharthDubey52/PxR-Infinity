@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { ENTITY_DESCRIPTION, SITE_URL, absoluteUrl, sameAs, site, waLink } from './site'
+import { ENTITY_DESCRIPTION, SITE_URL, absoluteUrl, sameAs, site, waLink, xHandle } from './site'
 
 export const HOME_URL = absoluteUrl('/') // 'https://www.pxrinfinity.com/'
 export const OG_IMAGE = absoluteUrl('/og-image.jpg')
@@ -58,6 +58,8 @@ export function pageMetadata({
     },
     twitter: {
       card: 'summary_large_image',
+      site: xHandle,
+      creator: xHandle,
       title,
       description,
       images: [OG_IMAGE],
@@ -169,6 +171,8 @@ export const websiteLd = () => ({
 export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
+  // Without its own name, Search Console lists the breadcrumb trail as "Unnamed item"
+  name: items.length ? `${items[items.length - 1].name} breadcrumb` : 'Home breadcrumb',
   itemListElement: [{ name: 'Home', path: '/' }, ...items].map((it, i) => ({
     '@type': 'ListItem',
     position: i + 1,

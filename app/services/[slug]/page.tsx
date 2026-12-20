@@ -17,12 +17,15 @@ import { getService, services } from '@/lib/data/services'
 import { publishedCaseStudies } from '@/lib/data/work'
 import { getAllPosts } from '@/lib/blog'
 import { pageMetadata, serviceLd } from '@/lib/seo'
-import { MemePricing, MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, realReachFaq } from '@/components/sections/PageBlocks'
+import { MemePricing, MidCta, QuickAnswer, RealWorkBlock, SeasonUpdates, VideoSlot, WhoWeWorkWith, clientTypes, realReachFaq } from '@/components/sections/PageBlocks'
 import { quickAnswers, realWorkPages } from '@/lib/data/quick-answers'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 import { memeOffer } from '@/lib/data/pricing'
 import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
-import { extraFaqs } from '@/lib/data/extra-sections'
+import { extraFaqs, extraSections } from '@/lib/data/extra-sections'
+import { whyPxr } from '@/lib/data/why-pxr'
+import { ClusterCallout, ClusterLinks } from '@/components/sections/ClusterLinks'
+import { linkedPaths } from '@/lib/clusters'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -60,6 +63,16 @@ export default async function ServicePage({ params }: Props) {
   const isMeme = s.slug === 'meme-marketing'
   const realWork = realWorkPages.has(path)
   const faqs = [...s.faqs, ...(extraFaqs[path] ?? []), ...(realWork ? [realReachFaq] : [])]
+
+  const linked = linkedPaths(
+    { ...s, faqs: s.faqs.map((f) => f.cta?.href) },
+    quickAnswers[path],
+    extraSections[path],
+    whyPxr[path],
+    clientTypes,
+    related.map((r) => `/services/${r.slug}`),
+    posts.map((p) => `/blog/${p.slug}`),
+  )
 
   return (
     <>
@@ -137,7 +150,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="py-24 sm:py-28" aria-labelledby="process-title">
         <div className="container-x">
           <SectionHeading eyebrow="How we run it" title={<span id="process-title">Our process</span>} />
-          <ol className="grid gap-4 md:grid-cols-4">
+          <ol className={`grid gap-x-4 gap-y-10 ${s.process.length === 5 ? 'md:grid-cols-3 lg:grid-cols-5' : 'md:grid-cols-4'}`}>
             {s.process.map((p, i) => (
               <li key={p.title} className="relative border-t border-accent/40 pt-6" data-reveal style={d(i)}>
                 <span className="font-display text-4xl font-bold text-white/10">{String(i + 1).padStart(2, '0')}</span>
@@ -150,6 +163,8 @@ export default async function ServicePage({ params }: Props) {
       </section>
 
       <MidCta service={s.name} />
+
+      <ClusterCallout current={path} />
 
       {/* Long-form sections (hub pages) */}
       {s.sections?.map((sec) =>
@@ -271,6 +286,8 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
       )}
+
+      <ClusterLinks current={path} linked={linked} />
 
       {/* Related services */}
       <section className="border-t border-line py-24" aria-labelledby="related-title">

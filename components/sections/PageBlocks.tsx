@@ -76,7 +76,7 @@ export function MidCta({ service, note }: { service: string; note?: string }) {
 }
 
 /** "Who we work with": every client type, each linked to the page made for it. */
-const clientTypes = [
+export const clientTypes = [
   { title: 'Brands', desc: 'Brand awareness, meme and moment campaigns.', href: '/services/brand-campaigns' },
   { title: 'D2C brands and startups', desc: 'Launches, PR and creator campaigns.', href: '/pr-for-startups-and-d2c-brands' },
   { title: 'Production houses and OTT', desc: 'Film, series and trailer promotion.', href: '/services/movie-web-series-promotion' },
@@ -85,8 +85,9 @@ const clientTypes = [
   { title: 'Musicians and creators', desc: 'Song launches and creator PR.', href: '/pr-for-music-labels-and-artists' },
 ]
 
-export function WhoWeWorkWith({ currentPath }: { currentPath: string }) {
-  const items = clientTypes.filter((c) => c.href !== currentPath)
+/** `linked`: paths to leave out because the page already links to them. */
+export function WhoWeWorkWith({ currentPath, linked }: { currentPath: string; linked?: Set<string> }) {
+  const items = clientTypes.filter((c) => c.href !== currentPath && !linked?.has(c.href))
   return (
     <section className="border-t border-line py-20" aria-labelledby="who-we-work-with-title">
       <div className="container-x">

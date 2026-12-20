@@ -45,7 +45,7 @@ export const site = {
   // Social profiles (also used in Organization JSON-LD "sameAs"). Leave '' to hide one.
   socials: {
     instagram: 'https://www.instagram.com/pxrinfinity',
-    x: 'https://x.com/pxrinfinity',
+    x: 'https://x.com/PXRInfinity',
     linkedin: 'https://www.linkedin.com/company/pxrinfinity',
     youtube: '', // TODO(Sid): add the YouTube channel URL if there is one
   },
@@ -66,6 +66,9 @@ export const site = {
   googleSiteVerification: '', // TODO_PASTE_CODE — the tag is only output once this is filled in
 
 } as const
+
+/** '@PXRInfinity', from the X profile URL. Used in the twitter:site and twitter:creator tags. */
+export const xHandle = `@${site.socials.x.split('/').pop()}`
 
 export const absoluteUrl = (path = '/') => new URL(path, SITE_URL).toString()
 

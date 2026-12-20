@@ -1,0 +1,450 @@
+{
+  "updatedAt": "2026-12-20",
+  "groups": {
+    "x-trends": {
+      "topic": "Twitter (X) trends",
+      "oneLine": "Hashtag trends planned hour by hour and carried by real fan communities.",
+      "pillar": {
+        "path": "/services/x-twitter-trends",
+        "keyword": "Twitter trend agency in India",
+        "anchors": [
+          "Twitter trend agency in India",
+          "Twitter trend services",
+          "X (Twitter) trend agency",
+          "Twitter trend team at PXR Infinity"
+        ]
+      },
+      "twins": [
+        { "path": "/twitter-trending-agency-india", "keyword": "Twitter promotion services" }
+      ],
+      "subServices": [
+        { "path": "/services/x-twitter-trends/hashtag-campaigns", "keyword": "Twitter hashtag campaign services" },
+        { "path": "/services/x-twitter-trends/twitter-spaces", "keyword": "Twitter Spaces promotion" }
+      ],
+      "crossGroups": [
+        "movie-promotion",
+        "meme-marketing"
+      ],
+      "supporting": [
+        "biggest-twitter-trends-in-india",
+        "twitter-trend-rules",
+        "twitter-campaign-guide",
+        "how-to-plan-an-x-trend-campaign",
+        "how-x-trends-are-created-for-celebrities",
+        "twitter-trend-price-india",
+        "twitter-trend-budget-planner",
+        "how-long-does-a-twitter-trend-last",
+        "best-time-to-trend-on-x",
+        "best-time-to-post-on-x-india",
+        "hashtag-campaign-planning-template",
+        "do-hashtags-still-work-on-x",
+        "twitter-trends-vs-ads",
+        "x-trends-for-brands-india",
+        "trend-campaign-for-product-launch",
+        "x-trends-for-film-and-ott-releases",
+        "x-trends-for-music-releases",
+        "x-trends-for-reality-show-contestants",
+        "birthday-trend-on-x",
+        "one-trend-or-a-series",
+        "what-if-a-trend-doesnt-chart",
+        "hiring-help-for-an-x-trend",
+        "x-campaign-reporting",
+        "how-do-x-spaces-work",
+        "x-space-run-sheet",
+        "twitter-pe-trend-kaise-karaye",
+        "biggest-bigg-boss-trends-on-x-season-by-season"
+      ]
+    },
+    "meme-marketing": {
+      "topic": "meme marketing",
+      "oneLine": "Original memes on pages your customers already follow, in Hindi, English and regional languages.",
+      "pillar": {
+        "path": "/services/meme-marketing",
+        "keyword": "meme marketing agency in India",
+        "anchors": [
+          "meme marketing agency in India",
+          "meme marketing services",
+          "meme marketing team at PXR Infinity",
+          "meme marketing agency"
+        ]
+      },
+      "twins": [
+        { "path": "/services/meme-marketing-agency-india", "keyword": "Meme marketing company" }
+      ],
+      "subServices": [
+        { "path": "/services/meme-marketing/meme-page-promotion", "keyword": "Meme page promotion services" }
+      ],
+      "crossGroups": [
+        "moment-marketing",
+        "influencer-marketing"
+      ],
+      "supporting": [
+        "what-is-meme-marketing-in-india",
+        "meme-marketing-for-brands-india",
+        "meme-marketing-examples-india",
+        "how-much-does-meme-marketing-cost-in-india",
+        "meme-marketing-pricing-models",
+        "meme-marketing-on-a-small-budget",
+        "meme-marketing-roi-india",
+        "meme-marketing-brief-template",
+        "meme-formats-for-indian-brands",
+        "meme-marketing-mistakes",
+        "meme-marketing-for-b2b",
+        "how-to-choose-a-meme-marketing-agency",
+        "how-to-pick-meme-pages-for-promotion",
+        "regional-meme-pages-india",
+        "meme-page-campaign-timeline",
+        "meme-pages-for-app-launches",
+        "meme-pages-for-song-launches",
+        "ad-disclosure-on-meme-pages",
+        "meme-marketing-kya-hai",
+        "viral-marketing-kya-hai"
+      ]
+    },
+    "moment-marketing": {
+      "topic": "moment marketing",
+      "oneLine": "Topical posts on cricket, festivals and viral moments, with approvals agreed in advance.",
+      "pillar": {
+        "path": "/services/meme-marketing/moment-marketing",
+        "keyword": "moment marketing agency in India",
+        "anchors": [
+          "moment marketing agency in India",
+          "moment marketing services",
+          "moment marketing team at PXR Infinity"
+        ]
+      },
+      "twins": [],
+      "subServices": [],
+      "crossGroups": [
+        "meme-marketing",
+        "social-media-management"
+      ],
+      "supporting": [
+        "what-is-moment-marketing",
+        "moment-marketing-examples-india",
+        "moment-marketing-approval-workflow"
+      ]
+    },
+    "movie-promotion": {
+      "topic": "movie promotion",
+      "oneLine": "Trailer day, release week and the weeks after for films, web series and OTT shows.",
+      "lead": "Need this done for your film or show?",
+      "pillar": {
+        "path": "/services/movie-web-series-promotion",
+        "keyword": "movie promotion agency in India",
+        "anchors": [
+          "movie promotion agency in India",
+          "movie promotion services",
+          "movie promotion team at PXR Infinity",
+          "film and web series promotion agency"
+        ]
+      },
+      "twins": [
+        { "path": "/movie-promotion-agency-india", "keyword": "Movie marketing agency" }
+      ],
+      "subServices": [
+        { "path": "/services/movie-web-series-promotion/trailer-promotion", "keyword": "Trailer promotion services" },
+        { "path": "/services/movie-web-series-promotion/film-pr", "keyword": "Film PR company" }
+      ],
+      "crossGroups": [
+        "x-trends",
+        "pr-agency"
+      ],
+      "supporting": [
+        "movie-promotion-strategy-india",
+        "movie-promotion-cost-india",
+        "film-marketing-companies-in-india-what-they-do",
+        "how-to-market-an-independent-film-india",
+        "ott-vs-theatrical-film-marketing",
+        "teaser-vs-trailer-promotion",
+        "trailer-reaction-videos",
+        "how-to-promote-a-web-series",
+        "indie-web-series-promotion",
+        "web-series-instagram-promotion",
+        "web-series-fan-communities",
+        "ott-show-launch-plan",
+        "ott-show-weeks-after-release",
+        "regional-ott-series-launch",
+        "questions-before-hiring-a-series-launch-team"
+      ]
+    },
+    "celebrity-pr": {
+      "topic": "celebrity PR",
+      "oneLine": "Media, paps, fan clubs and calm handling of difficult days for actors and public figures.",
+      "lead": "Need this done for you or your artist?",
+      "pillar": {
+        "path": "/services/celebrity-pr",
+        "keyword": "celebrity PR agency in India",
+        "anchors": [
+          "celebrity PR agency in India",
+          "celebrity PR services",
+          "celebrity PR team at PXR Infinity",
+          "celebrity PR agency"
+        ]
+      },
+      "twins": [
+        { "path": "/celebrity-pr-agency-india", "keyword": "Bollywood PR agency" }
+      ],
+      "subServices": [
+        { "path": "/services/celebrity-pr/fan-club-management", "keyword": "Fan club management services" },
+        { "path": "/pr-for-tv-actors", "keyword": "PR for TV actors" }
+      ],
+      "crossGroups": [
+        "x-trends",
+        "pr-agency"
+      ],
+      "supporting": [
+        "what-does-a-celebrity-pr-agency-do",
+        "celebrity-pr-cost-india",
+        "celebrity-image-management-guide",
+        "celebrity-pr-vs-talent-management",
+        "who-is-on-a-celebrity-pr-team",
+        "who-runs-an-actors-social-media",
+        "what-does-pr-mean-for-actors",
+        "how-actors-choose-a-pr-agency",
+        "publicist-vs-pr-agency-for-actors",
+        "pr-for-new-and-indie-actors",
+        "celebrity-pr-for-debut-actors",
+        "tv-actor-pr-plan-first-90-days",
+        "tv-to-ott-actor-pr",
+        "actor-pr-calendar",
+        "media-kit-checklist-for-actors",
+        "pr-glossary-for-actors",
+        "pr-for-singers-india",
+        "crisis-pr-guide-for-indian-celebrities",
+        "trolling-ka-jawab-kaise-de",
+        "how-to-start-an-official-fan-club",
+        "how-to-build-a-fan-base-on-social-media",
+        "fan-following-kaise-badhaye"
+      ],
+      "moreGuides": {
+        "title": "Bigg Boss and reality shows",
+        "posts": [
+          "what-is-pr-in-bigg-boss",
+          "bigg-boss-pr-cost",
+          "how-does-bigg-boss-voting-work",
+          "how-to-become-popular-in-bigg-boss",
+          "how-to-get-into-bigg-boss-or-splitsvilla",
+          "how-to-prepare-pr-before-entering-a-reality-show",
+          "how-to-choose-the-best-reality-show-pr-agency",
+          "how-celebrities-manage-pr-in-reality-shows",
+          "bigg-boss-pr-how-contestants-build-fan-armies",
+          "bigg-boss-campaign-mistakes",
+          "bigg-boss-contestant-family-guide",
+          "bigg-boss-contestant-team-roles",
+          "bigg-boss-mein-vote-kaise-badhaye",
+          "bigg-boss-nomination-process",
+          "bigg-boss-pr-agreement-checklist",
+          "bigg-boss-voting-myths",
+          "bigg-boss-wildcard-entry-pr",
+          "are-bigg-boss-vote-counts-public",
+          "bigg-boss-telugu-fan-army-guide",
+          "bigg-boss-voting-telugu",
+          "telugu-content-for-bigg-boss-contestants",
+          "regional-bigg-boss-seasons-what-changes",
+          "how-does-lock-upp-voting-work",
+          "lock-upp-contestant-pr-guide",
+          "lock-upp-vs-bigg-boss-pr",
+          "splitsvilla-contestant-social-media-guide",
+          "splitsvilla-couple-content-guide",
+          "fan-club-guide-for-contestants",
+          "low-screen-time-reality-show",
+          "reality-show-bad-clip-response-plan",
+          "reality-show-fan-army-kaise-banaye",
+          "reality-show-pr-after-eviction",
+          "reality-show-pr-for-ott-and-live-shows",
+          "reality-show-pr-vs-personal-pr",
+          "do-reality-show-contestants-get-paid",
+          "top-reality-tv-media-pages-on-instagram-india"
+        ]
+      }
+    },
+    "social-media-management": {
+      "topic": "social media management",
+      "oneLine": "Monthly content, community replies and reporting for your brand accounts.",
+      "pillar": {
+        "path": "/services/social-media-management",
+        "keyword": "social media management agency in India",
+        "anchors": [
+          "social media management agency in India",
+          "social media management agency",
+          "social media management team at PXR Infinity"
+        ]
+      },
+      "twins": [
+        { "path": "/services/social-media-management-agency-india", "keyword": "Social media management services" }
+      ],
+      "subServices": [
+        { "path": "/services/social-media-management/instagram-management", "keyword": "Instagram management services" }
+      ],
+      "crossGroups": [
+        "influencer-marketing",
+        "moment-marketing"
+      ],
+      "supporting": [
+        "what-is-social-media-management",
+        "social-media-management-scope",
+        "social-media-management-cost-india",
+        "in-house-vs-agency-social-media",
+        "how-to-choose-a-social-media-management-company",
+        "social-media-audit-checklist",
+        "content-pillars-for-indian-brands",
+        "instagram-content-calendar-india",
+        "monthly-social-media-report-template",
+        "reels-strategy-for-brands-india",
+        "how-to-go-viral-on-instagram-reels",
+        "reel-viral-kaise-kare",
+        "instagram-pe-famous-kaise-bane",
+        "linkedin-personal-branding-guide"
+      ]
+    },
+    "pr-agency": {
+      "topic": "PR and media coverage",
+      "oneLine": "News coverage, press releases and paps pages for brands, films and people.",
+      "pillar": {
+        "path": "/services/pr-media-coverage",
+        "keyword": "PR agency in India",
+        "anchors": [
+          "PR agency in India",
+          "PR agency services",
+          "PR agency team at PXR Infinity",
+          "PR and media coverage agency"
+        ]
+      },
+      "twins": [
+        {
+          "path": "/",
+          "keyword": "PXR Infinity, PR and meme marketing agency",
+          "callout": "Mainly need news coverage, press releases or paps? Start with our [anchor] page."
+        }
+      ],
+      "subServices": [
+        { "path": "/services/pr-media-coverage/press-release-distribution", "keyword": "Press release distribution in India" },
+        { "path": "/services/pr-media-coverage/paps-page-promotion", "keyword": "Paps page promotion" },
+        { "path": "/pr-agency-in-delhi", "keyword": "PR agency in Delhi" },
+        { "path": "/pr-agency-in-mumbai", "keyword": "PR agency in Mumbai" }
+      ],
+      "crossGroups": [
+        "celebrity-pr",
+        "brand-promotion"
+      ],
+      "supporting": [
+        "pr-agency-meaning",
+        "what-is-digital-pr",
+        "pr-vs-advertising",
+        "pr-agency-charges-in-india",
+        "pr-retainer-vs-project",
+        "how-to-choose-a-pr-agency-in-india",
+        "questions-to-ask-a-pr-agency",
+        "pr-campaign-guide",
+        "how-to-get-media-coverage-in-india",
+        "startup-launch-press-kit",
+        "online-reputation-management-meaning",
+        "paparazzi-in-bollywood-explained",
+        "paparazzi-coverage-how-it-works",
+        "how-paps-pages-pick-stories",
+        "pap-pages-vs-entertainment-news-pages",
+        "paparazzi-coverage-report",
+        "paps-coverage-for-brand-launches",
+        "personal-branding-examples",
+        "personal-branding-cost-india",
+        "personal-branding-kya-hai",
+        "pr-agency-kya-karti-hai",
+        "pr-agency-kaise-choose-kare",
+        "top-entertainment-news-pages-on-instagram-india"
+      ]
+    },
+    "influencer-marketing": {
+      "topic": "influencer marketing",
+      "oneLine": "Creators matched to your audience, briefed properly and reported one by one.",
+      "pillar": {
+        "path": "/services/influencer-marketing",
+        "keyword": "influencer marketing agency in India",
+        "anchors": [
+          "influencer marketing agency in India",
+          "influencer marketing agency",
+          "influencer marketing team at PXR Infinity"
+        ]
+      },
+      "twins": [
+        { "path": "/services/influencer-marketing-agency-india", "keyword": "Influencer marketing services" }
+      ],
+      "subServices": [
+        { "path": "/services/influencer-marketing/instagram-influencer-marketing", "keyword": "Instagram influencer marketing" }
+      ],
+      "crossGroups": [
+        "meme-marketing",
+        "social-media-management"
+      ],
+      "supporting": [
+        "what-is-influencer-marketing",
+        "influencer-marketing-examples-india",
+        "influencer-campaign-guide-india",
+        "influencer-marketing-rates-india",
+        "how-to-choose-influencer-marketing-agency",
+        "influencer-marketing-platform-vs-agency",
+        "nano-vs-macro-influencers",
+        "micro-influencer-marketing-india",
+        "how-many-nano-influencers",
+        "nano-influencer-barter-vs-paid",
+        "influencer-marketing-for-regional-brands",
+        "influencer-audience-quality-check",
+        "influencer-campaign-brief-template",
+        "influencer-marketing-contract-checklist",
+        "how-to-measure-influencer-roi",
+        "influencer-vs-meme-marketing-for-brands",
+        "instagram-ads-vs-meme-pages-vs-influencers",
+        "ugc-campaign-guide",
+        "celebrity-endorsement-india",
+        "song-viral-kaise-kare"
+      ]
+    },
+    "brand-promotion": {
+      "topic": "brand promotion and launches",
+      "oneLine": "Launches and steady buzz through memes, creators, X trends and PR on one calendar.",
+      "pillar": {
+        "path": "/services/brand-promotion-agency-india",
+        "keyword": "brand promotion agency in India",
+        "anchors": [
+          "brand promotion agency in India",
+          "brand promotion services",
+          "brand promotion team at PXR Infinity",
+          "brand promotion agency"
+        ]
+      },
+      "twins": [
+        { "path": "/services/brand-launch-campaigns", "keyword": "Product launch marketing agency" },
+        { "path": "/services/brand-campaigns", "keyword": "Brand campaign agency" }
+      ],
+      "subServices": [
+        { "path": "/services/instagram-promotion", "keyword": "Instagram promotion services" },
+        { "path": "/services/youtube-promotion", "keyword": "YouTube promotion services" }
+      ],
+      "crossGroups": [
+        "influencer-marketing",
+        "pr-agency"
+      ],
+      "supporting": [
+        "product-launch-ideas-india",
+        "how-to-launch-and-promote-a-brand-in-india",
+        "app-launch-marketing-plan",
+        "how-to-market-a-startup-in-india",
+        "brand-awareness-campaign-ideas-india",
+        "types-of-brand-awareness-campaigns",
+        "how-to-increase-brand-awareness",
+        "brand-campaign-examples-india",
+        "brand-campaign-cost-india",
+        "how-to-choose-a-brand-campaign-agency-india",
+        "branding-marketing-rules-explained",
+        "atl-btl-ttl-marketing",
+        "instagram-promotion-cost-india",
+        "youtube-promotion-cost-india",
+        "how-to-go-viral-on-youtube-shorts",
+        "brand-promotion-kaise-kare",
+        "brand-promotion-kya-hota-hai",
+        "instagram-promotion-kaise-kare",
+        "instagram-promotion-kya-hota-hai"
+      ]
+    }
+  }
+}

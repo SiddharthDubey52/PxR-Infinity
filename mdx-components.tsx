@@ -5,7 +5,7 @@ import { CampaignCta } from '@/components/sections/CampaignCta'
 import { slugify } from '@/lib/slug'
 
 /** Plain text of a heading, for its anchor id (so a table of contents can link to it). */
-const textOf = (n: ReactNode): string =>
+export const textOf = (n: ReactNode): string =>
   typeof n === 'string' || typeof n === 'number'
     ? String(n)
     : Array.isArray(n)
@@ -15,7 +15,7 @@ const textOf = (n: ReactNode): string =>
         : ''
 
 /** Styles + internal links for blog posts written in MDX. */
-const components: MDXComponents = {
+export const mdxComponents = {
   CampaignCta,
   a: ({ href = '', children, ...rest }: ComponentPropsWithoutRef<'a'>) =>
     href.startsWith('#') ? (
@@ -41,8 +41,8 @@ const components: MDXComponents = {
       <table {...props} />
     </div>
   ),
-}
+} satisfies MDXComponents
 
 export function useMDXComponents(): MDXComponents {
-  return components
+  return mdxComponents
 }

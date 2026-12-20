@@ -7,6 +7,7 @@ import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { ClientsGrid } from '@/components/sections/ClientsGrid'
 import { PressStrip } from '@/components/sections/PressStrip'
+import { ClusterCallout } from '@/components/sections/ClusterLinks'
 import { JsonLd } from '@/components/ui/JsonLd'
 import { homeFaqs } from '@/lib/data/home'
 import { homeTestimonials } from '@/lib/data/testimonials'
@@ -47,6 +48,7 @@ export default function HomePage() {
         title="Sab kuch poocho. We’ll answer."
         intro="Pricing, timelines, reporting, reality-show PR and confidentiality — the questions we get most."
       />
+      <ClusterCallout current="/" />
       <CtaSection />
     </>
   )

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import type { CSSProperties } from 'react'
+import type { ComponentPropsWithoutRef, CSSProperties } from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Breadcrumbs } from '@/components/ui/PageHero'
@@ -7,10 +7,13 @@ import { JsonLd } from '@/components/ui/JsonLd'
 import { ServiceCard } from '@/components/sections/HomeSections'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { Faq } from '@/components/sections/Faq'
-import { formatDate, getAllPosts, getHeadings, getPost, getPostSlugs } from '@/lib/blog'
+import { formatDate, getAllPosts, getHeadings, getKeepReading, getPost, getPostSlugs } from '@/lib/blog'
 import { getService } from '@/lib/data/services'
 import { AUTHOR_NAME, articleLd, pageMetadata } from '@/lib/seo'
 import { QuickAnswer } from '@/components/sections/PageBlocks'
+import { ClusterCallout, ClusterLinks } from '@/components/sections/ClusterLinks'
+import { mdxComponents, textOf } from '@/mdx-components'
+import { slugify } from '@/lib/slug'
 import { FollowOnLinkedIn } from '@/components/ui/FollowOnLinkedIn'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -41,12 +44,19 @@ export default async function BlogPostPage({ params }: Props) {
   const { Content } = post
   const path = `/blog/${post.slug}`
   const related = post.relatedServices.map(getService).filter((s) => s !== undefined)
-  const all = (await getAllPosts()).filter((p) => p.slug !== post.slug)
-  const picked = (post.relatedPosts ?? []).map((slug) => all.find((p) => p.slug === slug)).filter((p) => p !== undefined)
-  const fill = all.filter((p) => !p.pickedOnly)
-  const others = [...picked, ...fill.filter((p) => !picked.includes(p) && p.category === post.category), ...fill]
-    .filter((p, i, arr) => arr.indexOf(p) === i)
-    .slice(0, 3)
+  const others = getKeepReading(post, await getAllPosts())
+  // The main-page callout goes after the first section, i.e. just before the second H2
+  const calloutBefore = getHeadings(post.slug)[1]?.id
+  const BaseH2 = mdxComponents.h2
+  const h2 = (props: ComponentPropsWithoutRef<'h2'>) =>
+    slugify(textOf(props.children)) === calloutBefore ? (
+      <>
+        <ClusterCallout current={path} lang={post.lang} />
+        <BaseH2 {...props} />
+      </>
+    ) : (
+      <BaseH2 {...props} />
+    )
 
   return (
     <>
@@ -118,7 +128,7 @@ export default async function BlogPostPage({ params }: Props) {
             </nav>
           )}
           <div className="prose-pxr">
-            <Content />
+            <Content components={{ h2 }} />
           </div>
           <FollowOnLinkedIn />
         </div>
@@ -162,6 +172,8 @@ export default async function BlogPostPage({ params }: Props) {
           </ul>
         </div>
       </section>
+
+      <ClusterLinks current={path} />
 
       <CtaSection {...(post.ctaTopic ? { whatsappMessage: `Hi PXR Infinity! I'm interested in ${post.ctaTopic}.` } : {})} />
     </>

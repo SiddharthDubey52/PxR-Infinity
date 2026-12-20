@@ -11,6 +11,8 @@ import { InfoTable } from '@/components/sections/ExtraSections'
 import { MemePricing, MidCta, RealWorkBlock } from '@/components/sections/PageBlocks'
 import { agencyHubs, HUB_ENTITY_LINE, type AgencyHub, type HubCard } from '@/lib/data/agency-hubs'
 import { getAllPosts } from '@/lib/blog'
+import { ClusterCallout, ClusterLinks } from '@/components/sections/ClusterLinks'
+import { linkedPaths } from '@/lib/clusters'
 import { absoluteUrl } from '@/lib/site'
 import { orgRef } from '@/lib/seo'
 
@@ -133,6 +135,8 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
 
       <MidCta service={hub.topic} />
 
+      <ClusterCallout current={hub.path} />
+
       <section className="border-t border-line py-20 sm:py-24" aria-labelledby="proof-title">
         <div className="container-x">
           <SectionHeading eyebrow="Proof" title={<span id="proof-title">{hub.proof.title}</span>} />
@@ -228,6 +232,8 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
           </div>
         </section>
       )}
+
+      <ClusterLinks current={hub.path} linked={linkedPaths({ ...hub, path: undefined, faqs: undefined }, guides, others)} />
 
       <section className="border-t border-line py-20" aria-labelledby="more-title">
         <div className="container-x">

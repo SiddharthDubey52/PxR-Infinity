@@ -173,6 +173,15 @@ export const extraSections: Record<string, ExtraSection[]> = {
         '**Report.** Results creator by creator, plus who to work with again.',
       ],
     },
+    {
+      id: 'cities',
+      eyebrow: 'Where we work',
+      title: 'Clients in Mumbai, Delhi NCR and across India',
+      paragraphs: [
+        'We run creator campaigns for brands in Mumbai, Delhi NCR and the rest of the country. Planning happens over calls and WhatsApp, so your city changes the creator list, not the service. A café in Gurugram needs people who eat out nearby. A beauty brand in Mumbai may want creators in Lucknow and Indore, because that is where its orders come from.',
+        'Tell us where your customers live and which language they use. We shortlist by audience city, not by the creator’s address, and plan product delivery before anyone promises a posting date.',
+      ],
+    },
   ],
 
   '/services/social-media-management': [
@@ -208,6 +217,15 @@ export const extraSections: Record<string, ExtraSection[]> = {
         '**Finish the sentence.** Start a line your customers can complete, and post the best ones.',
         '**Festival countdown.** One small, useful post a day before a festival.',
         '**Behind the launch.** Show what went wrong as well as what went right.',
+      ],
+    },
+    {
+      id: 'cities',
+      eyebrow: 'Where we work',
+      title: 'Clients in Mumbai, Delhi NCR and across India',
+      paragraphs: [
+        'We manage accounts for brands and public figures in Mumbai, Delhi NCR and across India. Calendars, approvals and reports are shared online, which suits teams that are rarely in one room anyway. Your staff can film everyday clips on a phone, and we plan, edit, post and reply.',
+        'The city still shapes the content. Monsoon posts make sense in Mumbai weeks before they do in Delhi, and a Delhi winter joke means little in Chennai. We keep a local calendar for the places you sell in, with Hindi, English or a regional language as needed.',
       ],
     },
   ],

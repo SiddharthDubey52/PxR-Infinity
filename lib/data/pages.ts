@@ -3,12 +3,12 @@
  * Update `updatedAt` whenever you change a page's content (it becomes the sitemap's lastModified).
  */
 export const staticPages = [
-  { path: '/', updatedAt: '2026-12-18', priority: 1, changeFrequency: 'weekly' },
-  { path: '/services', updatedAt: '2026-12-19', priority: 0.9, changeFrequency: 'monthly' },
+  { path: '/', updatedAt: '2026-12-20', priority: 1, changeFrequency: 'weekly' },
+  { path: '/services', updatedAt: '2026-12-20', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/work', updatedAt: '2026-11-25', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/pricing', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/about', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'yearly' },
-  { path: '/blog', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'weekly' },
+  { path: '/blog', updatedAt: '2026-12-20', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/contact', updatedAt: '2026-12-18', priority: 0.8, changeFrequency: 'yearly' },
   { path: '/guides', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/why-pxr-infinity', updatedAt: '2026-12-19', priority: 0.8, changeFrequency: 'monthly' },

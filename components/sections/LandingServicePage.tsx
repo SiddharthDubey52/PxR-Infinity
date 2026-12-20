@@ -14,10 +14,13 @@ import type { LandingPage, LandingSection } from '@/lib/data/landing-pages'
 import { absoluteUrl } from '@/lib/site'
 import { orgRef } from '@/lib/seo'
 import { Rich } from '@/components/ui/Rich'
-import { MidCta, QuickAnswer, SeasonUpdates, VideoSlot, WhoWeWorkWith } from '@/components/sections/PageBlocks'
+import { MidCta, QuickAnswer, SeasonUpdates, VideoSlot, WhoWeWorkWith, clientTypes } from '@/components/sections/PageBlocks'
 import { quickAnswers } from '@/lib/data/quick-answers'
 import { ExtraSections, WhyPxr } from '@/components/sections/ExtraSections'
-import { extraFaqs } from '@/lib/data/extra-sections'
+import { extraFaqs, extraSections } from '@/lib/data/extra-sections'
+import { whyPxr } from '@/lib/data/why-pxr'
+import { ClusterLinks } from '@/components/sections/ClusterLinks'
+import { linkedPaths } from '@/lib/clusters'
 import { SEASON_UPDATES_TITLE, seasonUpdates, videoSlots } from '@/lib/data/page-extras'
 
 /**
@@ -129,7 +132,9 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
     ...(page.parent ? [page.parent] : []),
     { name: page.name, path: page.path },
   ]
-  const work = page.proof.caseStudies
+  // The breadcrumb to the parent page isn't counted: it is navigation, not a link in the text
+  const linked = linkedPaths({ ...page, parent: undefined, faqs: page.faqs.map((f) => f.cta?.href) }, quickAnswers[page.path], extraSections[page.path], whyPxr[page.path], clientTypes)
+  const work = (page.proof?.caseStudies ?? [])
     .map((slug) => publishedCaseStudies.find((c) => c.slug === slug))
     .filter((c) => c !== undefined)
 
@@ -214,7 +219,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
       <section className="py-24 sm:py-28" aria-labelledby="process-title">
         <div className="container-x">
           <SectionHeading eyebrow="How we run it" title={<span id="process-title">Our process, in {page.process.length} steps</span>} />
-          <ol className="grid gap-4 md:grid-cols-3 lg:grid-cols-5">
+          <ol className={`grid gap-x-4 gap-y-10 md:grid-cols-3 ${page.process.length === 5 ? 'lg:grid-cols-5' : ''}`}>
             {page.process.map((p, i) => (
               <li key={p.title} className="relative border-t border-accent/40 pt-6" data-reveal style={d(i)}>
                 <span className="font-display text-4xl font-bold text-white/10">{String(i + 1).padStart(2, '0')}</span>
@@ -233,6 +238,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
       ))}
 
       {/* Real examples */}
+      {page.proof && (
       <section className="border-t border-line py-24 sm:py-28" aria-labelledby="proof-title">
         <div className="container-x">
           <SectionHeading eyebrow="Real examples" title={<span id="proof-title">{page.proof.title}</span>} />
@@ -258,6 +264,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
           )}
         </div>
       </section>
+      )}
 
       {/* Pricing guide */}
       <section className="border-t border-line py-24 sm:py-28" aria-labelledby="pricing-title">
@@ -289,6 +296,8 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
 
       <Faq faqs={[...page.faqs, ...(extraFaqs[page.path] ?? [])].map((f) => ({ ...f, a: strip(f.a) }))} title={`${page.name} FAQs`} />
 
+      <ClusterLinks current={page.path} linked={linked} />
+
       {/* Related services */}
       <section className="border-t border-line py-24" aria-labelledby="related-title">
         <div className="container-x">
@@ -307,7 +316,7 @@ export function LandingServicePage({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <WhoWeWorkWith currentPath={page.path} />
+      <WhoWeWorkWith currentPath={page.path} linked={page.uniqueLinks ? linkedPaths(page) : undefined} />
 
       <CtaSection
         defaultService={page.parent?.name}

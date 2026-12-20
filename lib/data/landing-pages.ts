@@ -15,6 +15,7 @@
 
 import type { Faq } from './services'
 import { week4SubServicePages } from './landing-subpages'
+import { cityPages, clusterSubServicePages } from './landing-cluster-pages'
 import { whyChooseLandingSection } from './why-choose'
 import { MEME_PRICE_LINE } from './pricing'
 
@@ -58,7 +59,8 @@ export type LandingPage = {
   /** Long-form sections after the process */
   sections: LandingSection[]
   /** Real examples: slugs of published case studies + short, verified context */
-  proof: { title: string; paragraphs: string[]; caseStudies: string[] }
+  /** Left out on pages that must not link to case studies */
+  proof?: { title: string; paragraphs: string[]; caseStudies: string[] }
   pricing: {
     title: string
     paragraphs: string[]
@@ -69,6 +71,8 @@ export type LandingPage = {
   updatedAt: string
   /** Show a visible "Last updated {updatedAt}" line and WebPage dateModified JSON-LD */
   showLastUpdated?: boolean
+  /** "Who we work with" skips pages this page already links to */
+  uniqueLinks?: boolean
   /** One line shown in the closing CTA block (supports **bold** and [links](/path)) */
   ctaNote?: string
 }
@@ -968,10 +972,10 @@ const papsPagePromotion: LandingPage = {
 export const landingServices = { instagramPromotion, youtubePromotion }
 
 /** Sub-service pages, served by app/services/[slug]/[sub]/page.tsx. */
-export const subServicePages: LandingPage[] = [hashtagCampaigns, memePagePromotion, papsPagePromotion, ...week4SubServicePages]
+export const subServicePages: LandingPage[] = [hashtagCampaigns, memePagePromotion, papsPagePromotion, ...week4SubServicePages, ...clusterSubServicePages]
 
 export const getSubServicePage = (slug: string, sub: string) =>
   subServicePages.find((p) => p.path === `/services/${slug}/${sub}`)
 
 /** Every landing page, for the sitemap. */
-export const allLandingPages: LandingPage[] = [instagramPromotion, youtubePromotion, ...subServicePages]
+export const allLandingPages: LandingPage[] = [instagramPromotion, youtubePromotion, ...subServicePages, ...Object.values(cityPages)]

@@ -118,3 +118,9 @@ In Search Console, add the `https://www.pxrinfinity.com/` property, submit its s
 - The hero visual is a CSS glow with two decorative glass cards (desktop only, `aria-hidden`). There is no 3D or canvas on the site.
 - The custom cursor, spotlight, Lenis, tilt, magnetic buttons and canvas particles only run on desktop with a fine pointer.
 - `prefers-reduced-motion` turns off the loading logo, reveals, marquees, particles, 3D, parallax, tilt, pinned scroll story and smooth scroll.
+
+## Keyword clusters and internal links
+
+`seo/clusters.json` maps every service group to its main page, second page, sub-services and supporting blog posts. The link blocks (`components/sections/ClusterLinks.tsx`) are built from it.
+
+Adding a blog post: create the `.mdx` file, then add its slug to one group in `seo/clusters.json` and set `updatedAt` there to today's date (it feeds the sitemap's lastmod). `tests/clusters.spec.ts` fails if a post is missing from the map.

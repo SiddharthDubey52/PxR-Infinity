@@ -2,6 +2,7 @@ import 'server-only'
 import fs from 'node:fs'
 import path from 'node:path'
 import type { ComponentType } from 'react'
+import type { MDXProps } from 'mdx/types'
 import { slugify } from './slug'
 
 /**
@@ -71,10 +72,10 @@ function countWords(slug: string) {
   return body.split(/\s+/).filter(Boolean).length
 }
 
-export async function getPost(slug: string): Promise<(Post & { Content: ComponentType }) | null> {
+export async function getPost(slug: string): Promise<(Post & { Content: ComponentType<MDXProps> }) | null> {
   if (!getPostSlugs().includes(slug)) return null
   const mod = (await import(`@/content/blog/${slug}.mdx`)) as {
-    default: ComponentType
+    default: ComponentType<MDXProps>
     metadata: PostMeta
   }
   const faqWords = (mod.metadata.faqs ?? []).reduce((n, f) => n + `${f.q} ${f.a}`.split(/\s+/).length, 0)
@@ -89,6 +90,16 @@ export async function getAllPosts(): Promise<Post[]> {
     .filter((p): p is NonNullable<typeof p> => p !== null && !p.draft)
     .map(({ Content: _c, ...meta }) => meta) // eslint-disable-line @typescript-eslint/no-unused-vars
     .sort((a, b) => (a.date === b.date ? a.title.localeCompare(b.title) : a.date < b.date ? 1 : -1))
+}
+
+/** The three "Keep reading" posts: hand-picked first, then the newest from the same category. */
+export function getKeepReading(post: Post, allPosts: Post[]): Post[] {
+  const all = allPosts.filter((p) => p.slug !== post.slug)
+  const picked = (post.relatedPosts ?? []).map((slug) => all.find((p) => p.slug === slug)).filter((p) => p !== undefined)
+  const fill = all.filter((p) => !p.pickedOnly)
+  return [...picked, ...fill.filter((p) => !picked.includes(p) && p.category === post.category), ...fill]
+    .filter((p, i, arr) => arr.indexOf(p) === i)
+    .slice(0, 3)
 }
 
 export const formatDate = (d: string) =>
