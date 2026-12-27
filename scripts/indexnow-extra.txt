@@ -1,0 +1,22 @@
+# Extra URLs for IndexNow, one per line: <YYYY-MM-DD> <url>. Sent by scripts/indexnow.mjs only while the date
+# is inside the same 3-day window as sitemap lastmod, so old lines expire on their own. Use it for URLs that left the sitemap
+# (e.g. redirected pages), so search engines re-crawl them and see the redirect.
+# 2026-12-27: 18 retired blog posts, now 301/308 to the page that covers them.
+2026-12-27 https://www.pxrinfinity.com/blog/how-many-nano-influencers
+2026-12-27 https://www.pxrinfinity.com/blog/nano-influencer-barter-vs-paid
+2026-12-27 https://www.pxrinfinity.com/blog/one-trend-or-a-series
+2026-12-27 https://www.pxrinfinity.com/blog/what-if-a-trend-doesnt-chart
+2026-12-27 https://www.pxrinfinity.com/blog/hiring-help-for-an-x-trend
+2026-12-27 https://www.pxrinfinity.com/blog/twitter-trend-budget-planner
+2026-12-27 https://www.pxrinfinity.com/blog/trend-campaign-for-product-launch
+2026-12-27 https://www.pxrinfinity.com/blog/x-space-run-sheet
+2026-12-27 https://www.pxrinfinity.com/blog/regional-ott-series-launch
+2026-12-27 https://www.pxrinfinity.com/blog/questions-before-hiring-a-series-launch-team
+2026-12-27 https://www.pxrinfinity.com/blog/meme-marketing-on-a-small-budget
+2026-12-27 https://www.pxrinfinity.com/blog/meme-page-campaign-timeline
+2026-12-27 https://www.pxrinfinity.com/blog/meme-pages-for-app-launches
+2026-12-27 https://www.pxrinfinity.com/blog/pap-pages-vs-entertainment-news-pages
+2026-12-27 https://www.pxrinfinity.com/blog/paps-coverage-for-brand-launches
+2026-12-27 https://www.pxrinfinity.com/blog/reality-show-bad-clip-response-plan
+2026-12-27 https://www.pxrinfinity.com/blog/reality-show-pr-for-ott-and-live-shows
+2026-12-27 https://www.pxrinfinity.com/blog/tv-actor-pr-plan-first-90-days

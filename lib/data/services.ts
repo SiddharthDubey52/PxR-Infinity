@@ -427,7 +427,7 @@ export const services: Service[] = [
         eyebrow: 'Hiring',
         title: 'How do you hire a team to trend your hashtag?',
         paragraphs: [
-          'Send the occasion, the date and who the trend is for. Then ask the agency for screenshots of recent trends with their peak position, how the communities that post are briefed, and what the report includes. Our guide to [hiring help for an X trend](/blog/hiring-help-for-an-x-trend) lists the red flags.',
+          'Send the occasion, the date and who the trend is for. Then ask the agency for screenshots of recent trends with their peak position, how the communities that post are briefed, and what the report includes. Our guide to [hiring help for an X trend](/blog/how-to-plan-an-x-trend-campaign) lists the red flags.',
           'We run trends for [movies and OTT releases](/blog/x-trends-for-film-and-ott-releases), [brands](/blog/x-trends-for-brands-india) and [reality show contestants](/blog/x-trends-for-reality-show-contestants). Hinglish mein samajhna hai? Padho [Twitter pe trend kaise karaye](/blog/twitter-pe-trend-kaise-karaye).',
         ],
       },
@@ -461,8 +461,6 @@ export const services: Service[] = [
           { label: 'Sub-service', title: 'Twitter Hashtag Campaign Services', desc: 'One hashtag, planned hour by hour.', href: '/services/x-twitter-trends/hashtag-campaigns' },
           { label: 'Sub-service', title: 'Twitter Spaces Promotion', desc: 'Live audio rooms planned, promoted and hosted.', href: '/services/x-twitter-trends/twitter-spaces' },
           { label: 'Timing', title: 'Best Time to Trend on Twitter', desc: 'Picking the window for a push.', href: '/blog/best-time-to-trend-on-x' },
-          { label: 'Planning', title: 'How Many Trend Days Do You Need?', desc: 'A worksheet for X campaigns.', href: '/blog/twitter-trend-budget-planner' },
-          { label: 'Hiring', title: 'Hiring Help for an X Trend', desc: 'Questions to ask and red flags.', href: '/blog/hiring-help-for-an-x-trend' },
           { label: 'Hashtags', title: 'Do Hashtags Still Work on X?', desc: 'What hashtags do now.', href: '/blog/do-hashtags-still-work-on-x' },
           { label: 'Brands', title: 'X Trends for Brands in India', desc: 'When trends work for brands.', href: '/blog/x-trends-for-brands-india' },
           { label: 'Hinglish', title: 'Twitter Pe Trend Kaise Karaye?', desc: 'Step-by-step, Hinglish mein.', href: '/blog/twitter-pe-trend-kaise-karaye' },
@@ -603,7 +601,6 @@ export const services: Service[] = [
           { label: 'Cost', title: 'Influencer Marketing Rates in India', desc: 'What creators charge and why.', href: '/blog/influencer-marketing-rates-india' },
           { label: 'Choosing', title: 'How to Choose an Influencer Marketing Agency', desc: 'What to check before you sign.', href: '/blog/how-to-choose-influencer-marketing-agency' },
           { label: 'Creators', title: 'Nano vs Macro Influencers', desc: 'Which to pick for your goal.', href: '/blog/nano-vs-macro-influencers' },
-          { label: 'Planning', title: 'How Many Nano Influencers Do You Need?', desc: 'Sizing a nano campaign.', href: '/blog/how-many-nano-influencers' },
           { label: 'Vetting', title: 'Influencer Audience Quality Check', desc: 'How to vet a creator.', href: '/blog/influencer-audience-quality-check' },
           { label: 'Brief', title: 'Influencer Campaign Brief Template', desc: 'A brief you can copy.', href: '/blog/influencer-campaign-brief-template' },
           { label: 'Contract', title: 'Influencer Contract Checklist', desc: 'What to agree before content goes live.', href: '/blog/influencer-marketing-contract-checklist' },
@@ -1406,7 +1403,7 @@ export const services: Service[] = [
       { q: 'What is moment marketing?', a: 'Moment marketing means reacting to what the internet is talking about right now — a match, a release, a viral clip — with a quick, on-brand post. Done well, it puts your brand in the conversation for free.' },
       { q: 'Do you also handle ads?', a: 'Our focus is earned and creator-led buzz. We can work with your performance-marketing team so both run together.' },
       { q: 'What does a launch campaign include?', a: 'A launch plan and big idea, a teaser campaign, meme page and creator waves, a launch-day X trend, PR coverage and moment marketing after launch, with one calendar and one report.' },
-      { q: 'Can you run app launch promotion?', a: 'Yes. For apps we use meme pages and creators that explain the app in one line, with a clear download link, and time a launch-day push so installs come in together.', cta: { label: 'Read: meme pages for app launches', href: '/blog/meme-pages-for-app-launches' } },
+      { q: 'Can you run app launch promotion?', a: 'Yes. For apps we use meme pages and creators that explain the app in one line, with a clear download link, and time a launch-day push so installs come in together.', cta: { label: 'Read: meme pages for app launches', href: '/blog/meme-marketing-for-brands-india' } },
       { q: 'Are you a full digital marketing agency?', a: 'No. We don’t run SEO, Google or Meta ads, or websites. We run the attention side: meme pages, creators, X trends, PR and launch campaigns, and we work alongside your digital marketing or performance team.' },
     ],
     related: ['meme-marketing', 'influencer-marketing', 'pr-media-coverage'],
@@ -1418,7 +1415,7 @@ export const services: Service[] = [
         title: 'Product launch marketing, built around launch day',
         paragraphs: [
           'As a product launch marketing agency, we plan backwards from launch day: what people should know a week before, what they should see on the day, and what keeps the conversation going after. Teasers build curiosity, meme pages and creators go live together, a launch-day hashtag gives people one place to talk, and PR gives the launch a story journalists can cover.',
-          'App launch promotion follows the same plan with one difference: every post needs a clear reason to download now. Our guide to [meme pages for app launches](/blog/meme-pages-for-app-launches) and our [trend campaign for a product launch](/blog/trend-campaign-for-product-launch) show how. For young companies, see [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
+          'App launch promotion follows the same plan with one difference: every post needs a clear reason to download now. Our guide to [meme pages for app launches](/blog/meme-marketing-for-brands-india) and our [trend campaign for a product launch](/blog/x-trends-for-brands-india) show how. For young companies, see [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands).',
         ],
       },
       {
@@ -1507,7 +1504,7 @@ export const services: Service[] = [
         eyebrow: 'Celebrity reputation management',
         title: 'Crisis PR for reality show contestants and celebrities',
         paragraphs: [
-          'Most of our crisis work starts with a clip: a fight on a reality show, an old post, an interview line taken out of context. The contestant or celebrity often can’t speak, so the response has to come from the team outside, quickly, calmly and with the full context. Our [24-hour plan for a bad contestant clip](/blog/reality-show-bad-clip-response-plan) shows how that works.',
+          'Most of our crisis work starts with a clip: a fight on a reality show, an old post, an interview line taken out of context. The contestant or celebrity often can’t speak, so the response has to come from the team outside, quickly, calmly and with the full context. Our [24-hour plan for a bad contestant clip](/blog/how-celebrities-manage-pr-in-reality-shows) shows how that works.',
           'For long-term work on search results and profiles, see [online reputation management](/services/crisis-pr-reputation-management/online-reputation-management) and our explainer on [what ORM means](/blog/online-reputation-management-meaning). For celebrities, our [crisis PR guide for Indian celebrities](/blog/crisis-pr-guide-for-indian-celebrities) covers the first 48 hours.',
         ],
       },
