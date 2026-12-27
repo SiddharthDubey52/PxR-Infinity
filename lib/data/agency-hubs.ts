@@ -268,7 +268,7 @@ export const influencerHub: AgencyHub = {
       '**Film, OTT and music teams** who want reactions, hooks and reels around a release',
       '**Regional brands** looking for creators who speak like their customers',
     ],
-    notFor: 'If you have a tiny budget and one product, start by sending it to a few small creators yourself. Our guide on [barter vs paid deals](/blog/nano-influencer-barter-vs-paid) explains how.',
+    notFor: 'If you have a tiny budget and one product, start by sending it to a few small creators yourself. Our guide on [barter vs paid deals](/blog/nano-vs-macro-influencers) explains how.',
   },
   depth: {
     eyebrow: 'Choose a tier',

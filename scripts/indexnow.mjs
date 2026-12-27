@@ -3,6 +3,7 @@
  *
  * - Only on Vercel production builds (VERCEL_ENV=production); does nothing locally or on previews.
  * - Sends the sitemap URLs whose <lastmod> is within the last 3 days, i.e. the pages this deploy changed.
+ * - Also sends dated lines from scripts/indexnow-extra.txt inside the same window (URLs no longer in the sitemap, e.g. redirects).
  * - Never fails the build: every error is logged and the script exits 0.
  * - Key file: public/9cf807e02f9fd0270ca399016e36ba0f.txt → https://www.pxrinfinity.com/9cf807e02f9fd0270ca399016e36ba0f.txt
  *
@@ -30,10 +31,14 @@ async function main() {
   }
   const xml = fs.readFileSync(file, 'utf8')
   const since = Date.now() - WINDOW_DAYS * 86_400_000
-  const urls = [...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)]
+  const extraFile = path.join(process.cwd(), 'scripts', 'indexnow-extra.txt')
+  const extra = fs.existsSync(extraFile)
+    ? [...fs.readFileSync(extraFile, 'utf8').matchAll(/^(\d{4}-\d{2}-\d{2})\s+(\S+)\s*$/gm)].map(([line, day, loc]) => [line, loc, `${day}T00:00:00+05:30`])
+    : []
+  const urls = [...[...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)], ...extra]
     .filter(([, , lastmod]) => new Date(lastmod).getTime() >= since)
     .map(([, loc]) => loc)
-    .filter((u) => u.startsWith(SITE))
+    .filter((u, i, all) => u.startsWith(SITE) && all.indexOf(u) === i)
     .slice(0, 10_000)
   if (urls.length === 0) {
     console.log('[indexnow] no recently changed URLs')
