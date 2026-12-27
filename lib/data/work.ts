@@ -188,7 +188,7 @@ export const caseStudies: CaseStudy[] = [
     results: [
       { value: '42', label: 'Daily episodes covered' },
       { value: '#1', label: 'Finale-day trend in India' },
-      { value: 'Season 2', label: 'Renewed by Prime Video' },
+      { value: '6', label: 'Weeks of X coverage' },
     ],
     faqs: [
       {
@@ -197,7 +197,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         q: 'How did the finale-day trend perform?',
-        a: 'The finale-day trend reached #1 in India, and Prime Video renewed the show for Season 2.',
+        a: 'The finale-day trend reached #1 in India.',
       },
     ],
     gallery: [],

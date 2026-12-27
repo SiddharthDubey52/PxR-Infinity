@@ -1128,7 +1128,7 @@ export const services: Service[] = [
         eyebrow: 'X trend proof',
         title: 'X trends for releases',
         paragraphs: [
-          'For Prime Video’s The Alliance we ran X coverage across all 42 daily episodes of the six-week season and planned a finale-day trend that reached #1 in India. The show was renewed for Season 2.',
+          'For Prime Video’s The Alliance we ran X coverage across all 42 daily episodes of the six-week season and planned a finale-day trend that reached #1 in India.',
           'For films and series we usually trend on trailer day, release day and the premiere, with meme pages and creators running alongside so it reaches Instagram too. There are more examples on our X trends page.',
         ],
       },

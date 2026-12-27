@@ -344,7 +344,7 @@ const trailerPromotion: LandingPage = {
   proof: {
     title: 'Release trends we’ve run',
     paragraphs: [
-      'For Prime Video’s The Alliance we covered all 42 daily episodes over a six-week season and planned a finale-day trend that reached #1 in India. The show was renewed for Season 2. Trailer campaigns use the same playbook, packed into one day.',
+      'For Prime Video’s The Alliance we covered all 42 daily episodes over a six-week season and planned a finale-day trend that reached #1 in India. Trailer campaigns use the same playbook, packed into one day.',
     ],
     caseStudies: ['the-alliance-prime-video-x-campaign'],
   },

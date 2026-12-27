@@ -177,7 +177,7 @@ export const audiences: Audience[] = [
     h1: 'PR for OTT shows, from premiere to finale',
     intro: [
       'An OTT show doesn’t get an opening weekend. It gets a premiere, and then it has to stay in the conversation long enough for people to start watching and keep watching. PR for OTT shows covers that whole run: announcement, trailer, premiere week and every week after.',
-      'We run OTT campaigns across X, meme pages, creators and media. For Prime Video’s The Alliance, a daily reality show, we covered all 42 episodes on X over six weeks and planned a finale-day trend that reached #1 in India. The show was renewed for Season 2.',
+      'We run OTT campaigns across X, meme pages, creators and media. For Prime Video’s The Alliance, a daily reality show, we covered all 42 episodes on X over six weeks and planned a finale-day trend that reached #1 in India.',
     ],
     challenges: [
       { title: 'A crowded release calendar', desc: 'New shows drop every week, often on the same day as yours.' },
@@ -233,7 +233,7 @@ export const audiences: Audience[] = [
     posts: ['x-trends-for-film-and-ott-releases', 'meme-marketing-examples-india', 'how-to-plan-an-x-trend-campaign'],
     faqs: [
       { q: 'What does PR for OTT shows include?', a: 'X campaigns through the season, meme pages using your scenes, creator reactions, portal coverage and cast interviews, plus bigger pushes for the trailer, premiere and finale.' },
-      { q: 'Have you worked on an OTT show before?', a: 'Yes. For Prime Video’s The Alliance we covered all 42 daily episodes on X over the six-week season. The finale-day trend reached #1 in India and the show was renewed for Season 2.' },
+      { q: 'Have you worked on an OTT show before?', a: 'Yes. For Prime Video’s The Alliance we covered all 42 daily episodes on X over the six-week season. The finale-day trend reached #1 in India.' },
       { q: 'When should OTT promotion start?', a: 'From the announcement or first look if you can, so people know the name before the trailer drops. A shorter run can still work with a bigger premiere week.' },
       { q: 'Can you use footage before release?', a: 'Only what you approve. Nothing from unreleased footage goes out without your sign-off.' },
       { q: 'Do you work on regional OTT shows?', a: 'Yes. We use meme pages, creators and portals that match the show’s language and audience.' },
