@@ -10,7 +10,7 @@ export const staticPages = [
   { path: '/about', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'yearly' },
   { path: '/blog', updatedAt: '2026-12-20', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/contact', updatedAt: '2026-12-18', priority: 0.8, changeFrequency: 'yearly' },
-  { path: '/guides', updatedAt: '2026-12-19', priority: 0.7, changeFrequency: 'weekly' },
+  { path: '/guides', updatedAt: '2026-12-29', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/why-pxr-infinity', updatedAt: '2026-12-19', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/network', updatedAt: '2026-11-26', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/join-network', updatedAt: '2026-11-26', priority: 0.6, changeFrequency: 'yearly' },
