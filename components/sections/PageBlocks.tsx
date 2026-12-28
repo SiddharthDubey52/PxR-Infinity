@@ -63,9 +63,9 @@ export function MidCta({ service, note }: { service: string; note?: string }) {
             <p className="text-xl font-semibold">Talk to us about {service}</p>
             <p className="mt-2 text-muted">{note ?? 'Share your brief on WhatsApp and we’ll send a plan and quote, usually within 24 hours.'}</p>
           </div>
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-            <WhatsAppButton message={`Hi PXR Infinity! I'm interested in ${service}.`} label="Share your brief" />
-            <a href={`mailto:${site.email}?subject=${encodeURIComponent(service)}`} className="text-muted underline-offset-4 transition hover:text-white hover:underline">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center lg:shrink-0">
+            <WhatsAppButton message={`Hi PXR Infinity! I'm interested in ${service}.`} label="Share your brief" className="whitespace-nowrap" />
+            <a href={`mailto:${site.email}?subject=${encodeURIComponent(service)}`} className="whitespace-nowrap text-muted underline-offset-4 transition hover:text-white hover:underline">
               or email {site.email}
             </a>
           </div>

@@ -21,7 +21,7 @@ export const quickAnswers: Record<string, string> = {
   '/services/reality-show-pr':
     'A reality show PR agency is the team outside the show for a contestant: it runs their accounts, organises fan clubs, shares episode clips and memes, plans X trends and voting appeals, and handles media. PXR Infinity was the PR team behind the [Rise & Fall Season 2 winner](/work/shehzad-poonawalla-rise-and-fall-winner) and has run Bigg Boss and Lock Upp campaigns.',
   '/services/movie-web-series-promotion':
-    'A movie promotion agency gets a film or web series talked about online before and after release: meme pages, X trends, creators, entertainment pages and media coverage around the teaser, trailer and release week. PXR Infinity ran a six-week X campaign for [Prime Video’s The Alliance](/work/the-alliance-prime-video-x-campaign) that ended with a #1 finale-day trend in India.',
+    'Movie promotion, also called film promotion, gets a film or web series talked about online before and after release: meme pages, X trends, creators, entertainment pages and media coverage around the teaser, trailer and release week. PXR Infinity ran a six-week X campaign for [Prime Video’s The Alliance](/work/the-alliance-prime-video-x-campaign) that ended with a #1 finale-day trend in India.',
   '/services/music-album-promotion':
     'Music promotion gets a song heard and used: creators and meme pages using the hook in reels, X trends on release day, media features and fan communities sharing it. PXR Infinity promotes songs and albums for labels and independent artists in India, using the same network of 25,000+ meme pages it uses for brands.',
   '/services/brand-launch-campaigns':

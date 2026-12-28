@@ -351,7 +351,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
 
   /* ------------------------------ Film, OTT, music ------------------------------ */
   '/services/movie-web-series-promotion': {
-    service: 'film and series promotion',
+    service: 'movie promotion',
     text: [
       'A release has one or two weeks to become a conversation, and the poster has done its job long before that. We work on the part where audiences take over: which line becomes a meme, which character gets fan edits, what people argue about after the first show. Then we make sure that conversation is visible, on X, on meme pages and on entertainment pages.',
       'We have done this for a brand-new title with no existing fans, posting through every daily episode until it had some. That taught us to read what viewers respond to and change the plan mid-run, rather than sticking to assets chosen months earlier. Production houses keep control of spoilers and approvals; we keep a bank of cleared scenes ready. For small films we pick two or three channels and do those properly.',
@@ -360,6 +360,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
       '[The Alliance on Prime Video](' + ALLIANCE + '): all 42 episodes covered, with a #1 finale-day trend in India.',
       '650+ X trends run, so a trailer-day or release-day push is planned by a practised team.',
       '25,000+ meme pages for scene memes, in Hindi, English and regional languages.',
+      '63+ campaigns delivered, with [each published result linked to the work behind it](/work).',
     ],
   },
   '/services/movie-web-series-promotion/trailer-promotion': {

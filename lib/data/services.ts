@@ -1035,14 +1035,14 @@ export const services: Service[] = [
     icon: 'Clapperboard',
     group: 'Entertainment',
     short: 'Trailer buzz, meme campaigns and release-week hype for films and OTT shows.',
-    h1: 'Movie promotion agency in India — web series, OTT and trailer promotion',
-    metaTitle: 'Movie Promotion Agency India for Films & OTT',
+    h1: 'Movie promotion in India for films, web series and OTT',
+    metaTitle: 'Movie Promotion in India for Films & OTT',
     metaDescription:
-      'Movie promotion agency India for films, web series and OTT: trailer day, meme pages, creators and X trends. A #1 finale-day trend for The Alliance.',
-    mainKeyword: 'movie promotion agency India',
+      'Movie promotion in India for films, web series and OTT: trailer day, meme pages, creators and X trends. A #1 finale-day trend for The Alliance.',
+    mainKeyword: 'movie promotion',
     serviceType: 'Film and OTT promotion',
     intro: [
-      'Movie promotion is getting people talking about a film or series before and during release: trailer-day buzz, memes from its scenes, X trends, creator reactions and media coverage, planned phase by phase. PXR Infinity is a film promotion agency for producers, studios and OTT platforms, and ran the X campaign behind Prime Video’s The Alliance.',
+      'Movie promotion is getting people talking about a film or series before and during release: trailer-day buzz, memes from its scenes, X trends, creator reactions and media coverage, planned phase by phase. PXR Infinity handles film promotion for producers, studios and OTT platforms, and ran the X campaign behind Prime Video’s The Alliance.',
       'A release has one shot. If people aren’t talking about it in the first week, the algorithm and the audience move on. As a movie promotion agency in India, we build that first-week conversation — because digital buzz now decides footfalls and watch-time as much as posters ever did.',
       'From trailer promotion to release week, we handle web series promotion and work as an OTT promotion agency for platforms and producers: memes from your scenes, trending hashtags, creator reactions and constant media presence. For regional film promotion, we pick pages and creators that speak your audience’s language.',
     ],
@@ -1062,6 +1062,7 @@ export const services: Service[] = [
     ],
     idealFor: ['Film producers and studios', 'OTT platforms and production houses', 'Independent and regional films', 'Short films and digital series'],
     faqs: [
+      { q: 'What is film promotion?', a: 'Film promotion is the work that makes audiences aware of a film and want to watch it: posters, trailers, interviews, events and online buzz from memes, X trends and creators. Movie promotion and film promotion mean the same thing. We handle the digital side.' },
       { q: 'What are good movie promotion ideas?', a: 'Scene memes from the teaser, a trailer-day X trend, creator reaction videos, cast appearances on paps pages, a song-led reels push and a release-week hashtag. Pick the ones that suit the film’s audience and phase.', cta: { label: 'Read: movie promotion strategy', href: '/blog/movie-promotion-strategy-india' } },
       { q: 'How early should movie promotion start?', a: 'Ideally from the first teaser, a few weeks before release. Shorter timelines are possible and work best with a bigger push in release week.' },
       { q: 'Do you promote OTT web series?', a: 'Yes. We’ve run a season-long X campaign for Prime Video’s The Alliance, covering all 42 daily episodes. Web series promotion follows the same idea: keep the conversation going episode by episode.' },
@@ -1107,7 +1108,7 @@ export const services: Service[] = [
       {
         id: 'measure',
         eyebrow: 'Reporting',
-        title: 'How we measure a release campaign',
+        title: 'How we measure a film promotion campaign',
         paragraphs: [
           'Each phase gets its own numbers, so you can see what it did. Meme pages and creators: posts, reach and engagement, with every link. X: peak position in India, how long each trend lasted and the post count X showed. Media: every coverage link with the outlet and date. Around release we also track how much people are talking about the title.',
           'You get a short update after each phase and a full report at the end. If something didn’t work, we’ll say so and change the next phase.',
@@ -1172,10 +1173,6 @@ export const services: Service[] = [
           // TODO(Sid): confirm the regional languages you have actually run film campaigns in (lib/data/promoted.ts → regionalLanguages).
         ],
       },
-      whyChooseServiceSection(
-        '/services/movie-web-series-promotion',
-        'PXR Infinity is a results-led movie promotion team: for Prime Video’s The Alliance we covered all 42 daily episodes on X and planned a finale-day trend that reached #1 in India. Every result below links to the work behind it.',
-      ),
       {
         id: 'promotion-channels',
         eyebrow: 'Compare',
@@ -1252,7 +1249,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    updatedAt: '2026-12-19',
+    updatedAt: '2026-12-28',
     showLastUpdated: true,
   },
   {

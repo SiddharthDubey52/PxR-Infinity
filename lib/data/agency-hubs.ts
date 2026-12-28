@@ -547,14 +547,14 @@ export const brandPromotionHub: AgencyHub = {
   oneLine: 'Launches and steady buzz through memes, creators, X and PR.',
   topic: 'brand promotion',
   serviceType: 'Brand promotion',
-  mainKeyword: 'brand promotion agency',
-  metaTitle: 'Brand Promotion Agency in India',
-  metaDescription: 'Brand promotion agency in India for launches and everyday buzz: memes, creators, X trends, PR and social in one plan. Share your brief on WhatsApp.',
-  h1: 'Brand promotion agency in India for launches and everyday buzz',
+  mainKeyword: 'brand promotion',
+  metaTitle: 'Brand Promotion Services in India',
+  metaDescription: 'Brand promotion services in India for launches and everyday buzz: memes, creators, X trends, PR and social in one plan. Share your brief on WhatsApp.',
+  h1: 'Brand promotion in India for launches and everyday buzz',
   answer:
-    'PXR Infinity is a digital brand promotion agency in India. We promote brands, apps and products through meme pages, creators, X trends, entertainment pages, PR and social media, planned on one calendar. It suits D2C brands, startups and entertainment companies that want people talking about them at launch and after it.',
+    'Brand promotion gets people who don’t know your brand yet to notice it and remember it. PXR Infinity runs brand promotion in India through meme pages, creators, X trends, entertainment pages, PR and social media, planned on one calendar. It suits D2C brands, apps, startups and entertainment companies, at launch and after it.',
   what: {
-    title: 'What our brand promotion work covers',
+    title: 'What our brand promotion services cover',
     paragraphs: [
       'A brand promotion agency gets your name in front of people who don’t know you yet, often enough that they remember it. That can happen on the ground, in malls and on roads, or online, where people spend their evenings. We do the online half.',
       'We are clear about this because the same phrase covers very different companies. If you need hoardings, sampling booths or a roadshow, hire an activation company. We can run the online side beside them.',
@@ -569,7 +569,7 @@ export const brandPromotionHub: AgencyHub = {
     ],
   },
   process: {
-    title: 'How we promote a brand, from brief to report',
+    title: 'How brand promotion works with us, from brief to report',
     lead: 'Brand promotion works best as one plan with a start date, not five activities that happen to share a logo.',
     steps: [
       { title: 'Find the bottleneck', desc: 'Do people not know you, not trust you, or not remember you? Each needs a different plan.' },
@@ -603,7 +603,7 @@ export const brandPromotionHub: AgencyHub = {
     ],
   },
   why: {
-    title: 'Why brands choose PXR Infinity for promotion',
+    title: 'Why brands choose PXR Infinity for brand promotion',
     paragraphs: [
       'Most launches lose energy in the gaps between vendors. The meme agency posts on Tuesday, the creators on Friday and the article lands a week later, so nobody sees a campaign. We hold memes, creators, X, PR and social in one team, and everything reaches people in the same few days.',
       'We can also move quickly. A campaign can go live in as little as 48 hours after you approve the plan, because the pages and people are already in place.',
@@ -642,8 +642,10 @@ export const brandPromotionHub: AgencyHub = {
       ],
     },
   },
-  faqTitle: 'Brand promotion agency: FAQs',
+  faqTitle: 'Brand promotion: FAQs',
   faqs: [
+    { q: 'What is brand promotion?', a: 'Brand promotion is any activity that makes more people notice and remember a brand: ads, PR, social media, creators, memes, events or offers. Online brand promotion usually mixes two or three of these around a launch or a season.' },
+    { q: 'What are some brand promotion ideas that work online?', a: 'A meme series about the problem your product solves, creators using the product in their normal videos, a launch-day X trend, a post on a big cricket or film day, founder posts from behind the scenes, and a regional version for one state. Pick two or three, not all of them.' },
     { q: 'What does a brand promotion agency do?', a: 'It plans and runs the activity that makes people aware of a brand: launches, memes, creators, PR, social media or on-ground events. PXR Infinity covers the digital side across India.' },
     { q: 'How can I get brand promotion for a small business?', a: 'Start with one clear message, a well-kept Instagram page and a short burst on pages or creators that reach your buyers. Measure it, then repeat what worked before adding channels.' },
     { q: 'What are the 7 types of promotion?', a: 'A common list is advertising, public relations, sales promotion, personal selling, direct marketing, digital or social media promotion, and events or sponsorship. Most brands need two or three at a time, not all seven.' },
@@ -657,7 +659,7 @@ export const brandPromotionHub: AgencyHub = {
     'Looking for campaign types in detail? Our [brand campaigns](/services/brand-campaigns) page explains each one, and [product launch campaigns](/services/brand-launch-campaigns) covers launch day.',
   formService: 'Brand Campaigns',
   ctaTitle: 'Let’s get people saying your brand’s name.',
-  updatedAt: UPDATED,
+  updatedAt: '2026-12-28',
 }
 
 export const twitterHub: AgencyHub = {
@@ -666,15 +668,16 @@ export const twitterHub: AgencyHub = {
   oneLine: 'Hashtag trends planned and run with real communities on X.',
   topic: 'a Twitter (X) trend',
   serviceType: 'Twitter trending services',
-  mainKeyword: 'twitter trending services',
-  metaTitle: 'Twitter Trending Services in India',
-  metaDescription: 'Twitter trending services in India from a team with 650+ X trends run: hashtag, timing, content bank, live push and report. Send us your date.',
-  h1: 'Twitter trending services in India, run with real communities',
+  mainKeyword: 'twitter promotion',
+  metaTitle: 'Twitter Promotion Services in India',
+  metaDescription: 'Twitter promotion services in India from the team behind 650+ X trends: hashtag, timing, content bank, live push and report. Send us your date.',
+  h1: 'Twitter promotion services in India, run with real communities',
   answer:
-    'PXR Infinity is a Twitter trending agency in India that has run 650+ trends on X. Our Twitter trending services cover the hashtag, timing, content bank, community briefing, live push and report. Brands, film and OTT teams, celebrities and fan clubs hire us for launches, releases, birthdays and finales.',
+    'PXR Infinity offers Twitter promotion services in India and has run 650+ trends on X. We plan the hashtag, timing, content bank, community briefing, live push and report for trends and hashtag campaigns. Brands, film and OTT teams, celebrities and fan clubs hire us for launches, releases, birthdays and finales.',
   what: {
-    title: 'What our Twitter trending services include',
+    title: 'What our Twitter promotion services include',
     paragraphs: [
+      'Twitter promotion means getting the right people on X to see and talk about your launch, release or cause on the day it matters. Most of our Twitter promotion work is a planned trend or a hashtag campaign, run with real communities rather than ads.',
       'Twitter trending services help a hashtag or phrase rise on X’s trending list by getting many real people to post about it in the same short window. The list rewards a sudden rise, so preparation matters more than the push itself.',
       'You get a planned event with a script, not a tag and a hope.',
     ],
@@ -730,7 +733,7 @@ export const twitterHub: AgencyHub = {
     ],
   },
   why: {
-    title: 'Why hire PXR Infinity to trend on Twitter',
+    title: 'Why hire PXR Infinity for Twitter promotion',
     paragraphs: [
       'Practice. After 650+ trends we know which slots are crowded, which tags people mistype and when to stop pushing. The same team has meme pages and entertainment pages, so the trend also reaches people on Instagram who never open X.',
       'We are direct about the limit too. X decides what appears on its list. We promise the plan, the work and a truthful report. Nobody can honestly sell you a fixed rank.',
@@ -744,7 +747,7 @@ export const twitterHub: AgencyHub = {
     ],
   },
   who: {
-    title: 'Who hires a Twitter trending agency',
+    title: 'Who hires us for Twitter promotion',
     items: [
       '**Film, OTT and music teams** on trailer day, release day or finale day',
       '**Brands** with a launch, a sale or a cause worth talking about',
@@ -769,8 +772,9 @@ export const twitterHub: AgencyHub = {
       ],
     },
   },
-  faqTitle: 'Twitter trending services: FAQs',
+  faqTitle: 'Twitter promotion services: FAQs',
   faqs: [
+    { q: 'What are Twitter promotion services?', a: 'They are services that get a brand, film, show or person talked about on X (Twitter). Ours are planned trends and hashtag campaigns: the tag, timing, content bank, community briefing, live monitoring and a report.' },
     { q: 'What are Twitter trending services?', a: 'They are services that plan and run a coordinated push so a hashtag or phrase can rise on X’s trending list. They cover the tag, timing, content, community briefing, live monitoring and a report.' },
     { q: 'How much does it cost to trend on Twitter in India?', a: 'It depends on the time slot, how much content is needed, how many communities are involved and whether it is one day or a series. Ours is a custom quote: share your date and brief on WhatsApp or the contact form.' },
     { q: 'Can you promise a #1 trend?', a: 'No. X’s system decides the list, and news can change it in minutes. We have reached #1 in India several times, but we promise the plan and an honest report, not a rank.' },
@@ -784,7 +788,7 @@ export const twitterHub: AgencyHub = {
     'Our [X / Twitter trends](/services/x-twitter-trends) page lists recent trends and service options. If the trend is one part of a launch, see [brand campaigns](/services/brand-campaigns).',
   formService: 'X / Twitter Trends',
   ctaTitle: 'Got a date? Let’s plan the trend.',
-  updatedAt: UPDATED,
+  updatedAt: '2026-12-28',
 }
 
 export const movieHub: AgencyHub = {
