@@ -1,0 +1,554 @@
+{
+  "pages": [
+    {
+      "handle": "pubity",
+      "name": "Pubity",
+      "category": "Memes",
+      "followers": "43.2M",
+      "followersNumber": 43200000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/pubity.webp",
+      "approved": false
+    },
+    {
+      "handle": "voompla",
+      "name": "Voompla",
+      "category": "Bollywood",
+      "followers": "19.5M",
+      "followersNumber": 19500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/voompla.webp",
+      "approved": false
+    },
+    {
+      "handle": "viralbhayani",
+      "name": "Viral Bhayani",
+      "category": "Bollywood",
+      "followers": "16M",
+      "followersNumber": 16000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/viralbhayani.webp",
+      "approved": false
+    },
+    {
+      "handle": "filmy.fusions",
+      "name": "Filmy Fusions",
+      "category": "Bollywood",
+      "followers": "15.6M",
+      "followersNumber": 15600000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/filmy.fusions.webp",
+      "approved": false
+    },
+    {
+      "handle": "humoursfamily",
+      "name": "Humours Family",
+      "category": "Memes",
+      "followers": "13.5M",
+      "followersNumber": 13500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/humoursfamily.webp",
+      "approved": false
+    },
+    {
+      "handle": "trolls_official",
+      "name": "Trolls Official",
+      "category": "Memes",
+      "followers": "11.3M",
+      "followersNumber": 11300000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/trolls_official.webp",
+      "approved": false
+    },
+    {
+      "handle": "cultindians",
+      "name": "Cult Indians",
+      "category": "India",
+      "followers": "9M",
+      "followersNumber": 9000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/cultindians.webp",
+      "approved": false
+    },
+    {
+      "handle": "ghantaa",
+      "name": "Ghantaa",
+      "category": "Memes",
+      "followers": "8.1M",
+      "followersNumber": 8100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/ghantaa.webp",
+      "approved": false
+    },
+    {
+      "handle": "bollygyaan",
+      "name": "Bollygyaan",
+      "category": "Bollywood",
+      "followers": "7.8M",
+      "followersNumber": 7800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/bollygyaan.webp",
+      "approved": false
+    },
+    {
+      "handle": "adultsociety",
+      "name": "Adult Society",
+      "category": "Memes",
+      "followers": "7.7M",
+      "followersNumber": 7700000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/adultsociety.webp",
+      "approved": false
+    },
+    {
+      "handle": "log.kya.sochenge",
+      "name": "Log Kya Sochenge",
+      "category": "Memes",
+      "followers": "7M",
+      "followersNumber": 7000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/log.kya.sochenge.webp",
+      "approved": false
+    },
+    {
+      "handle": "theviralcinema",
+      "name": "The Viral Cinema",
+      "category": "Bollywood",
+      "followers": "5.6M",
+      "followersNumber": 5600000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/theviralcinema.webp",
+      "approved": false
+    },
+    {
+      "handle": "the_deep_thinker",
+      "name": "The Deep Thinker",
+      "category": "Quotes",
+      "followers": "4.8M",
+      "followersNumber": 4800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/the_deep_thinker.webp",
+      "approved": false
+    },
+    {
+      "handle": "indianbuzz.in",
+      "name": "Indian Buzz",
+      "category": "News and facts",
+      "followers": "4.6M",
+      "followersNumber": 4600000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/indianbuzz.in.webp",
+      "approved": false
+    },
+    {
+      "handle": "laughtercolours",
+      "name": "Laughter Colours",
+      "category": "Memes",
+      "followers": "4.1M",
+      "followersNumber": 4100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/laughtercolours.webp",
+      "approved": false
+    },
+    {
+      "handle": "motivation_line_",
+      "name": "Motivation Line",
+      "category": "Quotes",
+      "followers": "4M",
+      "followersNumber": 4000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/motivation_line_.webp",
+      "approved": false
+    },
+    {
+      "handle": "theindianhumours",
+      "name": "The Indian Humours",
+      "category": "Memes",
+      "followers": "3.9M",
+      "followersNumber": 3900000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/theindianhumours.webp",
+      "approved": false
+    },
+    {
+      "handle": "thexplorenation",
+      "name": "The Xplore Nation",
+      "category": "News and facts",
+      "followers": "3.8M",
+      "followersNumber": 3800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thexplorenation.webp",
+      "approved": false
+    },
+    {
+      "handle": "thetatvaindia",
+      "name": "The Tatva",
+      "category": "News and facts",
+      "followers": "3.5M",
+      "followersNumber": 3500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thetatvaindia.webp",
+      "approved": false
+    },
+    {
+      "handle": "theindiancasm",
+      "name": "The Indiancasm",
+      "category": "Memes",
+      "followers": "3.4M",
+      "followersNumber": 3400000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/theindiancasm.webp",
+      "approved": false
+    },
+    {
+      "handle": "sarifdunia",
+      "name": "Sarif Dunia",
+      "category": "Memes",
+      "followers": "3.3M",
+      "followersNumber": 3300000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/sarifdunia.webp",
+      "approved": false
+    },
+    {
+      "handle": "dekhbhai",
+      "name": "Dekh Bhai",
+      "category": "News and facts",
+      "followers": "3M",
+      "followersNumber": 3000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/dekhbhai.webp",
+      "approved": false
+    },
+    {
+      "handle": "thejustbenchers",
+      "name": "The Just Benchers",
+      "category": "College",
+      "followers": "2.8M",
+      "followersNumber": 2800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thejustbenchers.webp",
+      "approved": false
+    },
+    {
+      "handle": "theindianhomies",
+      "name": "The Indian Homies",
+      "category": "Memes",
+      "followers": "2.8M",
+      "followersNumber": 2800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/theindianhomies.webp",
+      "approved": false
+    },
+    {
+      "handle": "indiansclass",
+      "name": "Indians Class",
+      "category": "News and facts",
+      "followers": "2.7M",
+      "followersNumber": 2700000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/indiansclass.webp",
+      "approved": false
+    },
+    {
+      "handle": "thevirallaugh",
+      "name": "The Viral Laugh",
+      "category": "Memes",
+      "followers": "2.5M",
+      "followersNumber": 2500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thevirallaugh.webp",
+      "approved": false
+    },
+    {
+      "handle": "filmygags",
+      "name": "Filmy Gags",
+      "category": "Bollywood",
+      "followers": "2.5M",
+      "followersNumber": 2500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/filmygags.webp",
+      "approved": false
+    },
+    {
+      "handle": "wildcasm",
+      "name": "Wildcasm",
+      "category": "Memes",
+      "followers": "2.4M",
+      "followersNumber": 2400000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/wildcasm.webp",
+      "approved": false
+    },
+    {
+      "handle": "ourindianworld",
+      "name": "Our Indian World",
+      "category": "India",
+      "followers": "2.3M",
+      "followersNumber": 2300000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/ourindianworld.webp",
+      "approved": false
+    },
+    {
+      "handle": "trollsshub.in",
+      "name": "Trollss Hub",
+      "category": "Memes",
+      "followers": "2.3M",
+      "followersNumber": 2300000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/trollsshub.in.webp",
+      "approved": false
+    },
+    {
+      "handle": "sakhtlogg",
+      "name": "Sakht Log",
+      "category": "Memes",
+      "followers": "2.3M",
+      "followersNumber": 2300000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/sakhtlogg.webp",
+      "approved": false
+    },
+    {
+      "handle": "scratchedstories",
+      "name": "Scratched Stories",
+      "category": "Quotes",
+      "followers": "2.2M",
+      "followersNumber": 2200000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/scratchedstories.webp",
+      "approved": false
+    },
+    {
+      "handle": "tube.indian",
+      "name": "Tube Indian",
+      "category": "News and facts",
+      "followers": "2.1M",
+      "followersNumber": 2100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/tube.indian.webp",
+      "approved": false
+    },
+    {
+      "handle": "sarcasmicfeeds",
+      "name": "Sarcasmic Feeds",
+      "category": "Memes",
+      "followers": "2.1M",
+      "followersNumber": 2100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/sarcasmicfeeds.webp",
+      "approved": false
+    },
+    {
+      "handle": "hindustan",
+      "name": "Hindustan",
+      "category": "India",
+      "followers": "2.1M",
+      "followersNumber": 2100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/hindustan.webp",
+      "approved": false
+    },
+    {
+      "handle": "viralsarcasm",
+      "name": "Viral Sarcasm",
+      "category": "Memes",
+      "followers": "2.1M",
+      "followersNumber": 2100000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/viralsarcasm.webp",
+      "approved": false
+    },
+    {
+      "handle": "humourshouse",
+      "name": "Humours House",
+      "category": "Memes",
+      "followers": "2M",
+      "followersNumber": 2000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/humourshouse.webp",
+      "approved": false
+    },
+    {
+      "handle": "ourindiantrolls",
+      "name": "Our Indian Trolls",
+      "category": "Memes",
+      "followers": "2M",
+      "followersNumber": 2000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/ourindiantrolls.webp",
+      "approved": false
+    },
+    {
+      "handle": "areyindians",
+      "name": "Arey Indians",
+      "category": "Memes",
+      "followers": "2M",
+      "followersNumber": 2000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/areyindians.webp",
+      "approved": false
+    },
+    {
+      "handle": "dekhidiot",
+      "name": "Dekh Idiot",
+      "category": "Memes",
+      "followers": "2M",
+      "followersNumber": 2000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/dekhidiot.webp",
+      "approved": false
+    },
+    {
+      "handle": "just.lol.things",
+      "name": "Just Lol Things",
+      "category": "Memes",
+      "followers": "1.9M",
+      "followersNumber": 1900000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/just.lol.things.webp",
+      "approved": false
+    },
+    {
+      "handle": "memecentral.teb",
+      "name": "Meme Central",
+      "category": "Memes",
+      "followers": "1.9M",
+      "followersNumber": 1900000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/memecentral.teb.webp",
+      "approved": false
+    },
+    {
+      "handle": "_life.of.school._",
+      "name": "Life Of School",
+      "category": "College",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/_life.of.school._.webp",
+      "approved": false
+    },
+    {
+      "handle": "schoolwalapayar",
+      "name": "School Wala Payar",
+      "category": "College",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/schoolwalapayar.webp",
+      "approved": false
+    },
+    {
+      "handle": "laughtervillla",
+      "name": "Laughter Villa",
+      "category": "Memes",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/laughtervillla.webp",
+      "approved": false
+    },
+    {
+      "handle": "indianjokes.in",
+      "name": "Indian Jokes",
+      "category": "Memes",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/indianjokes.in.webp",
+      "approved": false
+    },
+    {
+      "handle": "thesocietytrolls",
+      "name": "The Society Trolls",
+      "category": "Memes",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thesocietytrolls.webp",
+      "approved": false
+    },
+    {
+      "handle": "quirkybharat",
+      "name": "Quirky Bharat",
+      "category": "Memes",
+      "followers": "1.8M",
+      "followersNumber": 1800000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/quirkybharat.webp",
+      "approved": false
+    },
+    {
+      "handle": "sarcasticschool_",
+      "name": "Sarcastic School",
+      "category": "College",
+      "followers": "1.7M",
+      "followersNumber": 1700000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/sarcasticschool_.webp",
+      "approved": false
+    },
+    {
+      "handle": "life_of_stud",
+      "name": "Life Of Stud",
+      "category": "Memes",
+      "followers": "1.7M",
+      "followersNumber": 1700000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/life_of_stud.webp",
+      "approved": false
+    },
+    {
+      "handle": "ourviralcasm",
+      "name": "Our Viralcasm",
+      "category": "Memes",
+      "followers": "1.7M",
+      "followersNumber": 1700000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/ourviralcasm.webp",
+      "approved": false
+    },
+    {
+      "handle": "justlastbenchers",
+      "name": "Just Last Benchers",
+      "category": "College",
+      "followers": "1.6M",
+      "followersNumber": 1600000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/justlastbenchers.webp",
+      "approved": false
+    },
+    {
+      "handle": "_life.of.student_",
+      "name": "Life Of Student",
+      "category": "College",
+      "followers": "1.6M",
+      "followersNumber": 1600000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/_life.of.student_.webp",
+      "approved": false
+    },
+    {
+      "handle": "thehumourchat",
+      "name": "The Humour Chat",
+      "category": "Memes",
+      "followers": "1.5M",
+      "followersNumber": 1500000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/thehumourchat.webp",
+      "approved": false
+    },
+    {
+      "handle": "desh",
+      "name": "Desh",
+      "category": "India",
+      "followers": "1M",
+      "followersNumber": 1000000,
+      "followersChecked": "2026-12-28",
+      "image": "/network/pages/desh.webp",
+      "approved": false
+    }
+  ]
+}

@@ -8,6 +8,8 @@ import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { NetworkPartners } from '@/components/sections/NetworkPartners'
 import { networkCategories, networkPartners } from '@/lib/data/network'
+import { PageWall } from '@/components/sections/PageWall'
+import { approvedPages } from '@/lib/data/network-pages'
 import { pageMetadata } from '@/lib/seo'
 
 const memeCount = networkCategories[0].count
@@ -89,6 +91,8 @@ export default function NetworkPage() {
           </ButtonLink>
         </div>
       </PageHero>
+
+      {approvedPages.length > 0 && <PageWall pages={approvedPages} variant="network" />}
 
       <section className="pb-24 sm:pb-32" aria-labelledby="categories-title">
         <div className="container-x">

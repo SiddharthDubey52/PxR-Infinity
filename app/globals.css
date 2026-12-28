@@ -762,3 +762,100 @@ html.lenis body {
     display: none !important;
   }
 }
+
+/* Page wall (components/sections/PageWall.tsx). Without JavaScript the circles sit in a wrapped
+   row; honeycomb.js adds .live and positions them. Same height in both states, so nothing shifts. */
+.pxr-comb {
+  position: relative;
+  height: 22rem;
+  overflow: hidden auto;
+  touch-action: pan-y;
+  user-select: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+@media (min-width: 640px) {
+  .pxr-comb {
+    height: 30rem;
+  }
+}
+.pxr-comb .cell {
+  width: 4.5rem;
+  height: 4.5rem;
+  flex: none;
+  border-radius: 9999px;
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.pxr-comb .cell img {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  object-fit: cover;
+  pointer-events: none;
+  border: 1px solid var(--color-line-strong);
+}
+.pxr-comb.live {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  cursor: grab;
+}
+.pxr-comb.live.grab {
+  cursor: grabbing;
+}
+.pxr-comb.live .cell {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--size);
+  height: var(--size);
+  padding: calc(var(--size) * 0.06);
+  will-change: transform, opacity;
+}
+.pxr-comb .cell.on img {
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 0 0 4px rgb(139 92 246 / 0.25);
+}
+.pxr-comb .cell:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+/* With JavaScript, circles stay hidden until honeycomb.js places them (it sets each one's
+   visibility itself), so they never jump from the row to the wall. */
+html.js .pxr-comb {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+}
+html.js .pxr-comb:not(.live) .cell {
+  visibility: hidden;
+}
+/* Lazy images that are not displayed are not fetched: the photos load once the wall is live,
+   after the page's first paint, instead of competing with it. */
+html.js .pxr-comb:not(.live) .cell img {
+  display: none;
+}
+/* Homepage: the globe (lib/globe.ts). A wide drag area, edge to edge (body clips horizontal overflow). */
+.pxr-comb--globe {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  height: 20rem;
+}
+@media (min-width: 640px) {
+  .pxr-comb--globe {
+    height: 30rem;
+  }
+}
+.pxr-comb--globe.live .cell {
+  padding: calc(var(--size) * 0.04);
+}
+/* Globe copies never show without JavaScript */
+.pxr-comb:not(.live) .cell[data-dup] {
+  display: none;
+}

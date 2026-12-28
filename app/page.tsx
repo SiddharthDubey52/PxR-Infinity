@@ -1,3 +1,5 @@
+import { PageWall } from '@/components/sections/PageWall'
+import { WALL_MIN, approvedPages } from '@/lib/data/network-pages'
 import type { Metadata } from 'next'
 import { Hero } from '@/components/sections/Hero'
 import { Marquee } from '@/components/sections/Marquee'
@@ -32,6 +34,7 @@ export default function HomePage() {
 
       <ClientsGrid />
       <PressStrip />
+      {approvedPages.length >= WALL_MIN && <PageWall pages={approvedPages} variant="home" />}
 
       <WhyPxr />
       <ServicesGrid />
