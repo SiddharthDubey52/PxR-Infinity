@@ -436,7 +436,7 @@ export const services: Service[] = [
       { q: 'What time of day is best for an X trend?', a: 'It depends on your audience and on what else is happening that day. Evening slots usually suit fan campaigns and entertainment, while launches often go live with the announcement. We pick the window after checking the day’s calendar: matches, releases, big news.' },
       { q: 'Can you run a trend in a regional language?', a: 'Yes. Regional hashtags and content in the audience’s language often do better with regional fan bases. We brief communities that post in that language.' },
       { q: 'How long does a trend stay on the list?', a: 'It varies with how many people keep posting and what else is trending. A planned content bank and staggered posting help a trend hold longer. We report the real hours it stayed on the list.' },
-      { q: 'Do you also host Twitter Spaces?', a: 'Yes. We plan, promote and host X Spaces around a launch, an episode or a finale. Our Space for Rajat Dalal in Bigg Boss 18 ran 2 hours 18 minutes with 77K people tuned in.' },
+      { q: 'Do you also host Twitter Spaces?', a: 'Yes. We plan, promote and host X Spaces around a launch, an episode or a finale. Our “BB TROPHY HAKDAAR RAJAT” Space for Rajat Dalal in Bigg Boss 18, on 7 January 2025, ran 2 hours 18 minutes with 77K people tuned in.' },
       { q: 'What do I get in the trend report?', a: 'Screenshots of the trending list, the peak position in India, how long the trend stayed on the list, the post count shown by X and notable posts from the push.' },
       { q: 'What do Twitter trending services include?', a: 'A checked hashtag and start time, a content bank of posts, images and edits, a briefing for fan clubs and active communities, live monitoring during the push, and a report with screenshots and the peak position in India.' },
       { q: 'Are you a Twitter marketing agency or only a trends team?', a: 'Trends are our core, but we also run Twitter Spaces, X campaigns across a release or a season, and X posts that work alongside meme pages, creators and media coverage. We don’t run paid X ads; we can work with your ads team.' },
@@ -452,7 +452,7 @@ export const services: Service[] = [
         eyebrow: 'Trends we’ve run',
         title: 'Recent X trends we have run',
         paragraphs: [
-          'Films, OTT shows, reality show contestants, music drops, brand launches: here are recent trends from our published case studies, with their peak position in India. Where the site has no figure, the table says so.',
+          'Films, OTT shows, reality show contestants, music drops, brand launches: here are recent trends from our published case studies, with their peak position in India. Each row comes from [the Mridul Tiwari case study](/work/mridul-tiwari-bigg-boss-19-x-trends) or [The Alliance case study](/work/the-alliance-prime-video-x-campaign), and where the site has no figure, the table says so.',
           'Want to see trends from your category? Message us on WhatsApp and we’ll share screenshots.',
         ],
         table: trendTableFull,
