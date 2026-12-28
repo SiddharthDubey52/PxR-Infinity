@@ -76,6 +76,51 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
   const message = `Hi PXR Infinity! I'm interested in ${hub.topic}.`
   const inServices = hub.path.startsWith('/services/')
 
+  const what = (
+    <section className="border-y border-line bg-bg-2 py-20 sm:py-24" aria-labelledby="what-title">
+      <div className="container-x">
+        <SectionHeading eyebrow="What we do" title={<span id="what-title">{hub.what.title}</span>} />
+        <Paragraphs items={hub.what.paragraphs} />
+        <div className="mt-12">
+          <Cards items={hub.what.items} />
+        </div>
+      </div>
+    </section>
+  )
+
+  const proof = (
+    <section className="border-t border-line py-20 sm:py-24" aria-labelledby="proof-title">
+      <div className="container-x">
+        <SectionHeading eyebrow="Proof" title={<span id="proof-title">{hub.proof.title}</span>} />
+        <Paragraphs items={[hub.proof.lead]} />
+        <div className="mt-12 grid gap-6 lg:grid-cols-2">
+          {hub.proof.stories.map((s) => (
+            <article key={s.title} className="card flex flex-col p-7 sm:p-9">
+              <h3 className="text-xl font-semibold">{s.title}</h3>
+              <dl className="mt-5 space-y-4 text-[#d4d4e2]">
+                {(
+                  [
+                    ['The problem', s.problem],
+                    ['What we did', s.did],
+                    ['What happened', s.result],
+                  ] as const
+                ).map(([k, v]) => (
+                  <div key={k}>
+                    <dt className="text-sm font-semibold text-accent-light">{k}</dt>
+                    <dd className="mt-1 leading-relaxed">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Link href={s.href} className="mt-auto pt-6 font-semibold text-accent-light underline-offset-4 hover:underline">
+                {s.linkText} →
+              </Link>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+
   return (
     <>
       <JsonLd
@@ -104,15 +149,14 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
         </div>
       </PageHero>
 
-      <section className="border-y border-line bg-bg-2 py-20 sm:py-24" aria-labelledby="what-title">
-        <div className="container-x">
-          <SectionHeading eyebrow="What we do" title={<span id="what-title">{hub.what.title}</span>} />
-          <Paragraphs items={hub.what.paragraphs} />
-          <div className="mt-12">
-            <Cards items={hub.what.items} />
-          </div>
-        </div>
-      </section>
+      {hub.proofFirst ? (
+        <>
+          {proof}
+          {what}
+        </>
+      ) : (
+        what
+      )}
 
       <section className="py-20 sm:py-24" aria-labelledby="process-title">
         <div className="container-x">
@@ -137,36 +181,7 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
 
       <ClusterCallout current={hub.path} />
 
-      <section className="border-t border-line py-20 sm:py-24" aria-labelledby="proof-title">
-        <div className="container-x">
-          <SectionHeading eyebrow="Proof" title={<span id="proof-title">{hub.proof.title}</span>} />
-          <Paragraphs items={[hub.proof.lead]} />
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            {hub.proof.stories.map((s) => (
-              <article key={s.title} className="card flex flex-col p-7 sm:p-9">
-                <h3 className="text-xl font-semibold">{s.title}</h3>
-                <dl className="mt-5 space-y-4 text-[#d4d4e2]">
-                  {(
-                    [
-                      ['The problem', s.problem],
-                      ['What we did', s.did],
-                      ['What happened', s.result],
-                    ] as const
-                  ).map(([k, v]) => (
-                    <div key={k}>
-                      <dt className="text-sm font-semibold text-accent-light">{k}</dt>
-                      <dd className="mt-1 leading-relaxed">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <Link href={s.href} className="mt-auto pt-6 font-semibold text-accent-light underline-offset-4 hover:underline">
-                  {s.linkText} →
-                </Link>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+      {hub.proofFirst ? null : proof}
 
       <section className="border-t border-line py-20 sm:py-24" aria-labelledby="why-title">
         <div className="container-x">

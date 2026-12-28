@@ -40,6 +40,8 @@ export type AgencyHub = {
   who: { title: string; items: string[]; notFor: string }
   depth: { eyebrow: string; title: string; paragraphs: string[]; table: { caption: string; head: string[]; rows: string[][] } }
   showMemePrice?: boolean
+  /** Show the Proof section straight after the intro. Off by default; on for the movie hub only. */
+  proofFirst?: boolean
   faqTitle: string
   faqs: Faq[]
   /** Blog slugs */
@@ -801,6 +803,7 @@ export const movieHub: AgencyHub = {
   metaTitle: 'Movie Marketing Agency in India: Film & OTT',
   metaDescription: 'Movie marketing agency in India for films, web series and OTT: trailer day, scene memes, X trends, creators and PR. Share your release date with us.',
   h1: 'Movie marketing agency in India for films, web series and OTT shows',
+  proofFirst: true,
   answer:
     'PXR Infinity is a digital movie marketing agency in India for films, web series and OTT shows. We run trailer-day pushes, scene memes, X trends, creator reactions, entertainment page coverage and PR around a release. For Prime Video’s The Alliance, our finale-day trend reached #1 in India.',
   what: {
@@ -837,7 +840,7 @@ export const movieHub: AgencyHub = {
       {
         title: 'The Alliance, Prime Video',
         problem: 'Prime Video’s first daily reality show had no fan base, an unfamiliar format and a rival show launching the very next day.',
-        did: 'We ran X PR across the whole six-week season, covered each daily episode, and planned one hashtag push for finale day.',
+        did: 'We ran X PR across the whole six-week season, covering all 42 daily episodes, and planned one hashtag push for finale day.',
         result: 'The finale-day trend reached #1 in India.',
         href: ALLIANCE,
         linkText: 'Read The Alliance case study',
@@ -895,10 +898,9 @@ export const movieHub: AgencyHub = {
   faqTitle: 'Movie marketing agency: FAQs',
   faqs: [
     { q: 'What does a movie marketing agency do?', a: 'It plans and runs the activity that makes people aware of a film and curious to watch it: trailer launches, social content, memes, X trends, creators and press. PXR Infinity handles the digital side for films, web series and OTT.' },
-    { q: 'How do I get my movie promoted?', a: 'Fix the release date, pick one hook, clear a bank of clips and images, then brief an agency at least six to eight weeks ahead. Small films can start with trailer day and release week only.' },
+    { q: 'How do I get my movie promoted, and when should promotion start?', a: 'Fix the release date, pick one hook, clear a bank of clips and images, then brief an agency six to eight weeks before release, or earlier if songs are a big part. Small films can start with trailer day and release week only. For a series, plan the weeks after release as carefully as the weeks before.' },
     { q: 'How do you market an independent film?', a: 'Choose one clear audience, use two or three channels well, and put the director and cast to work in interviews and reels. A small loyal audience that recommends the film is worth more than thin reach everywhere.' },
     { q: 'How much does movie promotion cost in India?', a: 'It depends on the release type, language, number of phases, creators and trends. Ours is a custom quote: share your release date and brief on WhatsApp or the contact form.' },
-    { q: 'When should film promotion start?', a: 'Six to eight weeks before release is comfortable for a mid-size film, and earlier if songs are a big part. For a series, plan the weeks after release as carefully as the weeks before.' },
     { q: 'Do you promote regional films?', a: 'We plan campaigns in Hindi, English and regional languages. Tell us the language and markets and we will say honestly which pages and creators we can offer there.' },
     { q: 'Will you keep the film confidential?', a: 'Yes. Scripts, cuts, budgets and plans stay private, and we only show work publicly with permission.' },
   ],
@@ -907,7 +909,7 @@ export const movieHub: AgencyHub = {
     'Our [movie and web series promotion](/services/movie-web-series-promotion) page has the phase-by-phase service list. Planning a brand tie-in with the release? See [brand campaigns](/services/brand-campaigns).',
   formService: 'Movie & Web Series Promotion',
   ctaTitle: 'What’s the release date?',
-  updatedAt: UPDATED,
+  updatedAt: '2026-12-28',
 }
 
 export const celebrityHub: AgencyHub = {

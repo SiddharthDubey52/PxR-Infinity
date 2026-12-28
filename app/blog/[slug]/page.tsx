@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {}
   return pageMetadata({
     title: post.seoTitle ?? post.title,
+    absoluteTitle: Boolean(post.seoTitle && post.seoTitleAbsolute),
     description: post.description,
     path: `/blog/${post.slug}`,
     type: 'article',

@@ -20,6 +20,8 @@ export type PostMeta = {
   title: string
   /** Shorter <title> (before "| PXR Infinity") when the H1 is long */
   seoTitle?: string
+  /** Use seoTitle as the whole <title>, without "| PXR Infinity" (when the brand would push it past 65 characters) */
+  seoTitleAbsolute?: boolean
   description: string
   date: string // YYYY-MM-DD, date first published
   updated?: string // YYYY-MM-DD, date the content last really changed
