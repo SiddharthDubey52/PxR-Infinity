@@ -391,7 +391,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-28',
+    updatedAt: '2026-12-29',
     showLastUpdated: true,
   },
   {
@@ -517,7 +517,7 @@ export const services: Service[] = [
         note: 'Read more: Twitter Trend Price in India: What You Pay For.',
       },
     ],
-    updatedAt: '2026-12-28',
+    updatedAt: '2026-12-29',
     showLastUpdated: true,
   },
   {
@@ -1989,7 +1989,7 @@ export const services: Service[] = [
         },
       },
     ],
-    updatedAt: '2026-12-28',
+    updatedAt: '2026-12-29',
     showLastUpdated: true,
   },
 ]

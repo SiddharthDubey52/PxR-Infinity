@@ -795,7 +795,7 @@ export const movieHub: AgencyHub = {
     'Our [movie and web series promotion](/services/movie-web-series-promotion) page has the phase-by-phase service list. Planning a brand tie-in with the release? See [brand campaigns](/services/brand-campaigns).',
   formService: 'Movie & Web Series Promotion',
   ctaTitle: 'What’s the release date?',
-  updatedAt: '2026-12-28',
+  updatedAt: '2026-12-29',
 }
 
 export const celebrityHub: AgencyHub = {
