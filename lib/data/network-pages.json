@@ -8,7 +8,7 @@
       "followersNumber": 43200000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/pubity.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "voompla",
@@ -18,7 +18,7 @@
       "followersNumber": 19500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/voompla.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "viralbhayani",
@@ -28,7 +28,7 @@
       "followersNumber": 16000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/viralbhayani.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "filmy.fusions",
@@ -38,7 +38,7 @@
       "followersNumber": 15600000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/filmy.fusions.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "humoursfamily",
@@ -48,7 +48,7 @@
       "followersNumber": 13500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/humoursfamily.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "trolls_official",
@@ -58,7 +58,7 @@
       "followersNumber": 11300000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/trolls_official.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "cultindians",
@@ -68,7 +68,7 @@
       "followersNumber": 9000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/cultindians.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "ghantaa",
@@ -78,7 +78,7 @@
       "followersNumber": 8100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/ghantaa.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "bollygyaan",
@@ -88,7 +88,7 @@
       "followersNumber": 7800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/bollygyaan.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "adultsociety",
@@ -98,7 +98,7 @@
       "followersNumber": 7700000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/adultsociety.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "log.kya.sochenge",
@@ -108,7 +108,7 @@
       "followersNumber": 7000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/log.kya.sochenge.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "theviralcinema",
@@ -118,7 +118,7 @@
       "followersNumber": 5600000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/theviralcinema.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "the_deep_thinker",
@@ -128,7 +128,7 @@
       "followersNumber": 4800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/the_deep_thinker.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "indianbuzz.in",
@@ -138,7 +138,7 @@
       "followersNumber": 4600000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/indianbuzz.in.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "laughtercolours",
@@ -148,7 +148,7 @@
       "followersNumber": 4100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/laughtercolours.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "motivation_line_",
@@ -158,7 +158,7 @@
       "followersNumber": 4000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/motivation_line_.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "theindianhumours",
@@ -168,7 +168,7 @@
       "followersNumber": 3900000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/theindianhumours.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thexplorenation",
@@ -178,7 +178,7 @@
       "followersNumber": 3800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thexplorenation.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thetatvaindia",
@@ -188,7 +188,7 @@
       "followersNumber": 3500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thetatvaindia.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "theindiancasm",
@@ -198,7 +198,7 @@
       "followersNumber": 3400000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/theindiancasm.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "sarifdunia",
@@ -208,7 +208,7 @@
       "followersNumber": 3300000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/sarifdunia.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "dekhbhai",
@@ -218,7 +218,7 @@
       "followersNumber": 3000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/dekhbhai.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thejustbenchers",
@@ -228,7 +228,7 @@
       "followersNumber": 2800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thejustbenchers.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "theindianhomies",
@@ -238,7 +238,7 @@
       "followersNumber": 2800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/theindianhomies.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "indiansclass",
@@ -248,7 +248,7 @@
       "followersNumber": 2700000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/indiansclass.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thevirallaugh",
@@ -258,7 +258,7 @@
       "followersNumber": 2500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thevirallaugh.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "filmygags",
@@ -268,7 +268,7 @@
       "followersNumber": 2500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/filmygags.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "wildcasm",
@@ -278,7 +278,7 @@
       "followersNumber": 2400000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/wildcasm.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "ourindianworld",
@@ -288,7 +288,7 @@
       "followersNumber": 2300000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/ourindianworld.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "trollsshub.in",
@@ -298,7 +298,7 @@
       "followersNumber": 2300000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/trollsshub.in.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "sakhtlogg",
@@ -308,7 +308,7 @@
       "followersNumber": 2300000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/sakhtlogg.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "scratchedstories",
@@ -318,7 +318,7 @@
       "followersNumber": 2200000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/scratchedstories.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "tube.indian",
@@ -328,7 +328,7 @@
       "followersNumber": 2100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/tube.indian.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "sarcasmicfeeds",
@@ -338,7 +338,7 @@
       "followersNumber": 2100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/sarcasmicfeeds.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "hindustan",
@@ -348,7 +348,7 @@
       "followersNumber": 2100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/hindustan.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "viralsarcasm",
@@ -358,7 +358,7 @@
       "followersNumber": 2100000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/viralsarcasm.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "humourshouse",
@@ -368,7 +368,7 @@
       "followersNumber": 2000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/humourshouse.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "ourindiantrolls",
@@ -378,7 +378,7 @@
       "followersNumber": 2000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/ourindiantrolls.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "areyindians",
@@ -388,7 +388,7 @@
       "followersNumber": 2000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/areyindians.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "dekhidiot",
@@ -398,7 +398,7 @@
       "followersNumber": 2000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/dekhidiot.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "just.lol.things",
@@ -408,7 +408,7 @@
       "followersNumber": 1900000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/just.lol.things.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "memecentral.teb",
@@ -418,7 +418,7 @@
       "followersNumber": 1900000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/memecentral.teb.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "_life.of.school._",
@@ -428,7 +428,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/_life.of.school._.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "schoolwalapayar",
@@ -438,7 +438,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/schoolwalapayar.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "laughtervillla",
@@ -448,7 +448,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/laughtervillla.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "indianjokes.in",
@@ -458,7 +458,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/indianjokes.in.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thesocietytrolls",
@@ -468,7 +468,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thesocietytrolls.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "quirkybharat",
@@ -478,7 +478,7 @@
       "followersNumber": 1800000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/quirkybharat.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "sarcasticschool_",
@@ -488,7 +488,7 @@
       "followersNumber": 1700000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/sarcasticschool_.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "life_of_stud",
@@ -498,7 +498,7 @@
       "followersNumber": 1700000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/life_of_stud.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "ourviralcasm",
@@ -508,7 +508,7 @@
       "followersNumber": 1700000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/ourviralcasm.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "justlastbenchers",
@@ -518,7 +518,7 @@
       "followersNumber": 1600000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/justlastbenchers.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "_life.of.student_",
@@ -528,7 +528,7 @@
       "followersNumber": 1600000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/_life.of.student_.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "thehumourchat",
@@ -538,7 +538,7 @@
       "followersNumber": 1500000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/thehumourchat.webp",
-      "approved": false
+      "approved": true
     },
     {
       "handle": "desh",
@@ -548,7 +548,7 @@
       "followersNumber": 1000000,
       "followersChecked": "2026-12-28",
       "image": "/network/pages/desh.webp",
-      "approved": false
+      "approved": true
     }
   ]
 }
