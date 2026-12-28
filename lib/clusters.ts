@@ -122,6 +122,3 @@ async function planPostLinks(): Promise<Map<string, PostLinks>> {
 let postPlan: Promise<Map<string, PostLinks>> | undefined
 export const getPostLinks = async (slug: string) => (await (postPlan ??= planPostLinks())).get(slug)
 
-/** lastmod for a page: the newer of its own date and the day its link block changed. */
-export const withClusterDate = (pagePath: string, updatedAt: string) =>
-  findCluster(pagePath) && clustersUpdatedAt > updatedAt ? clustersUpdatedAt : updatedAt

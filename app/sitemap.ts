@@ -9,11 +9,12 @@ import { audiences } from '@/lib/data/audiences'
 import { timelineIndexable, timelineUpdatedAt } from '@/lib/data/timeline'
 import { allLandingPages } from '@/lib/data/landing-pages'
 import { agencyHubs } from '@/lib/data/agency-hubs'
-import { withClusterDate } from '@/lib/clusters'
 
 /**
- * Only pages meant to be indexed. `lastModified` comes from each page's `updatedAt`
- * (the date its content really changed) or the day its internal link block changed, never the build time.
+ * Only pages meant to be indexed. `lastModified` comes from each page's `updatedAt` (blog: `updated`,
+ * else `date`): the same field as its visible "Last updated" date and its schema dateModified. It
+ * changes only when a reader would notice a change in the main content; never for links, templates
+ * or build time.
  * Left out on purpose: noindex case studies (Shehzad Poonawalla) and draft case studies.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -35,13 +36,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(hasPress ? [{ url: absoluteUrl('/press'), lastModified: day(pressUpdatedAt), changeFrequency: 'monthly' as const, priority: 0.5 }] : []),
     ...audiences.map((a) => ({
       url: absoluteUrl(`/${a.slug}`),
-      lastModified: day(withClusterDate(`/${a.slug}`, a.updatedAt)),
+      lastModified: day(a.updatedAt),
       changeFrequency: 'monthly' as const,
       priority: 0.75,
     })),
     ...services.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
-      lastModified: day(withClusterDate(`/services/${s.slug}`, s.updatedAt)),
+      lastModified: day(s.updatedAt),
       changeFrequency: 'monthly' as const,
       priority: 0.85,
     })),
@@ -53,19 +54,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...posts.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
-      lastModified: day(withClusterDate(`/blog/${p.slug}`, p.updated ?? p.date)),
+      lastModified: day(p.updated ?? p.date),
       changeFrequency: 'yearly' as const,
       priority: 0.6,
     })),
     ...allLandingPages.map((l) => ({
       url: absoluteUrl(l.path),
-      lastModified: day(withClusterDate(l.path, l.updatedAt)),
+      lastModified: day(l.updatedAt),
       changeFrequency: 'monthly' as const,
       priority: 0.75,
     })),
     ...agencyHubs.map((h) => ({
       url: absoluteUrl(h.path),
-      lastModified: day(withClusterDate(h.path, h.updatedAt)),
+      lastModified: day(h.updatedAt),
       changeFrequency: 'monthly' as const,
       priority: 0.85,
     })),
