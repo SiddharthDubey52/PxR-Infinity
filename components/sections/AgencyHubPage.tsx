@@ -141,7 +141,11 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
         crumbs={[...(inServices ? [{ name: 'Services', path: '/services' }] : []), { name: hub.name, path: hub.path }]}
         eyebrow={hub.name}
         title={hub.h1}
-        intro={<p>{hub.answer}</p>}
+        intro={
+          <p>
+            <Rich text={hub.answer} />
+          </p>
+        }
       >
         <div className="flex flex-col gap-3 sm:flex-row">
           <WhatsAppButton label="Share your brief on WhatsApp" message={message} />
@@ -248,7 +252,14 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
         </section>
       )}
 
-      <ClusterLinks current={hub.path} linked={linkedPaths({ ...hub, path: undefined, faqs: undefined }, guides, others.filter((o) => o.href !== retiredMemeHubCard.path))} />
+      <ClusterLinks
+        current={hub.path}
+        linked={linkedPaths(
+          { ...hub, path: undefined, faqs: undefined },
+          guides,
+          others.filter((o) => o.href !== retiredMemeHubCard.path),
+        )}
+      />
 
       <section className="border-t border-line py-20" aria-labelledby="more-title">
         <div className="container-x">

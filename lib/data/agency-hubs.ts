@@ -84,7 +84,7 @@ export const influencerHub: AgencyHub = {
   metaDescription: 'Influencer marketing services in India: creator shortlists with reasons, contracts, briefs, approvals and a report for each creator. Share your brief.',
   h1: 'Influencer marketing services in India, from shortlist to report',
   answer:
-    'PXR Infinity is an India-based agency offering influencer marketing services to brands, films and music labels. We find creators whose followers match your buyers, agree terms, write the brief, manage approvals and report results for each creator. Meme pages and X trends can run in the same plan when you need wider reach.',
+    'PXR Infinity is an India-based agency offering influencer marketing services to brands, films and music labels. We find creators whose followers match your buyers, agree terms, write the brief, manage approvals and report results for each creator. For [one Rise & Fall finalist](/work/niharika-tiwari-rise-and-fall-finalist), reels by 8 creators ran alongside 450+ meme pages.',
   what: {
     title: 'What our influencer marketing services include',
     paragraphs: [
@@ -203,7 +203,7 @@ export const socialHub: AgencyHub = {
   metaDescription: 'Social media management services in India: calendar, reels, posts, replies and a monthly report, by a team that works on live trends. Get a custom quote.',
   h1: 'Social media management services in India for brands and public faces',
   answer:
-    'PXR Infinity provides social media management services in India for brands, startups, celebrities and creators. We plan your month, write and design posts and reels, reply to comments and report what worked. The same team runs meme pages and X trends, so a strong post can reach people who don’t follow you yet.',
+    'PXR Infinity provides social media management services in India for brands, startups, celebrities and creators. We plan your month, write and design posts and reels, reply to comments and report what worked. The same team runs meme pages and [650+ X trends](/services/x-twitter-trends), so a strong post can reach people who don’t follow you yet.',
   what: {
     title: 'What is included every month',
     paragraphs: [
@@ -322,7 +322,7 @@ export const personalBrandingHub: AgencyHub = {
   metaDescription: 'Personal branding consultants in India for founders, experts and creators: your story, posts, media features and search results in one plan. Let’s talk.',
   h1: 'Personal branding consultants in India for founders, experts and creators',
   answer:
-    'PXR Infinity is a team of personal branding consultants in India. We help founders, professionals, actors and creators decide what they want to be known for, then build it through posts, short videos, media features and cleaner search results. You speak, we shape it, and nothing is published without your approval.',
+    'PXR Infinity is a team of personal branding consultants in India. We help founders, professionals, actors and creators decide what they want to be known for, then build it through posts, short videos, media features and cleaner search results. Nothing is published without your approval, and the work comes from the team behind [63+ campaigns](/work).',
   what: {
     title: 'What a personal branding consultant does',
     paragraphs: [
@@ -691,7 +691,7 @@ export const movieHub: AgencyHub = {
   h1: 'Movie marketing agency in India for films, web series and OTT shows',
   proofFirst: true,
   answer:
-    'PXR Infinity is a digital movie marketing agency in India for films, web series and OTT shows. We run trailer-day pushes, scene memes, X trends, creator reactions, entertainment page coverage and PR around a release. For Prime Video’s The Alliance, our finale-day trend reached #1 in India.',
+    'PXR Infinity is a digital movie marketing agency in India for films, web series and OTT shows. We run trailer-day pushes, scene memes, X trends, creator reactions, entertainment page coverage and PR around a release. For [Prime Video’s The Alliance](/work/the-alliance-prime-video-x-campaign), our finale-day trend reached #1 in India.',
   what: {
     title: 'What we do for a film or series',
     paragraphs: [
@@ -809,7 +809,7 @@ export const celebrityHub: AgencyHub = {
   metaDescription: 'Bollywood PR agency for film, TV and OTT actors, singers and influencers in India: media, paps, fan clubs, X and crisis help. Talk to us privately.',
   h1: 'Bollywood PR agency for actors, TV stars and influencers in India',
   answer:
-    'PXR Infinity is a celebrity PR agency in India for film, TV and OTT actors, singers, reality stars and influencers. We handle interviews, entertainment and paparazzi pages, fan clubs, X trends and difficult news days in one plan, so people get a consistent picture of you before, during and after a project.',
+    'PXR Infinity is a celebrity PR agency in India for film, TV and OTT actors, singers, reality stars and influencers. We handle interviews, entertainment and paparazzi pages, fan clubs, X trends and difficult news days in one plan, so people see one consistent picture of you. [Rajat Dalal’s fan clubs](/work/rajat-dalal-bigg-boss-18-pr-campaign) logged 210K #RajatIsTheBoss mentions in five days.',
   what: {
     title: 'What our Bollywood and celebrity PR covers',
     paragraphs: [

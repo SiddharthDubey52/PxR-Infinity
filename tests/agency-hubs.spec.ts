@@ -86,10 +86,12 @@ for (const h of agencyHubs) {
     await skipIntro(page)
     await page.setViewportSize({ width: 360, height: 740 })
     await page.goto(h.path, { waitUntil: 'load' })
-    const words = h.answer.split(/\s+/).length
+    // The answer may hold one [link](/path); count and match its visible text
+    const answer = h.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    const words = answer.split(/\s+/).length
     expect(words).toBeGreaterThanOrEqual(40)
     expect(words).toBeLessThanOrEqual(60)
-    await expect(page.locator('main p', { hasText: h.answer }).first()).toBeVisible()
+    await expect(page.locator('main p', { hasText: answer }).first()).toBeVisible()
     expect(h.faqs.length).toBeGreaterThanOrEqual(6)
     // WhatsApp and the contact form sit in the hero; the form is repeated at the end
     const hero = page.locator('main section').first()
