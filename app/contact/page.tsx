@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Clock, Mail, MapPin } from 'lucide-react'
 import { PageHero } from '@/components/ui/PageHero'
@@ -74,7 +75,11 @@ export default function ContactPage() {
             <SocialLinks />
             <p className="mt-10 text-muted">
               Working on something confidential — a reality show entry, a crisis or an unannounced launch? Tell us on WhatsApp and
-              we’ll sign an NDA before you share details.
+              we’ll sign an NDA before you share details. Quick questions about pricing, timelines or how campaigns work are answered in our{' '}
+              <Link href="/faq" className="font-semibold text-accent-light underline-offset-4 hover:underline">
+                FAQ
+              </Link>
+              .
             </p>
           </div>
           <div data-reveal>

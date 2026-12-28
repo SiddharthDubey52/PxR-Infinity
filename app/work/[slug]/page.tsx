@@ -1,3 +1,4 @@
+import { Rich } from '@/components/ui/Rich'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import type { CSSProperties } from 'react'
@@ -191,7 +192,7 @@ export default async function CaseStudyPage({ params }: Props) {
               <div className="min-w-0 space-y-6">
                 {c.resultText?.map((p, i) => (
                   <p key={i} className="text-lg text-[#d4d4e2]">
-                    {p}
+                    <Rich text={p} />
                   </p>
                 ))}
                 {trends.length > 0 && (

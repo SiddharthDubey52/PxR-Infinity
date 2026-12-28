@@ -137,7 +137,7 @@ export const caseStudies: CaseStudy[] = [
       { value: '8', label: 'X trends at #1', pending: true },
     ],
     resultText: [
-      'Her gameplay was picked up by media and meme pages through the season, and her interviews gave audiences a clear picture of who she is outside the house. When a controversy broke mid-season, her side of the story was out quickly instead of days later.',
+      'Her gameplay was picked up by media and meme pages through the season, and her interviews gave audiences a clear picture of who she is outside the house. When a controversy broke mid-season, her side of the story was out quickly instead of days later. This is the kind of season-long plan our [reality show PR](/services/reality-show-pr) team runs.',
     ],
     faqs: [
       {
@@ -189,6 +189,9 @@ export const caseStudies: CaseStudy[] = [
       { value: '42', label: 'Daily episodes covered' },
       { value: '#1', label: 'Finale-day trend in India' },
       { value: '6', label: 'Weeks of X coverage' },
+    ],
+    resultText: [
+      'The same episode-by-episode approach is behind our [X trend campaigns](/services/x-twitter-trends) and our [film and OTT marketing](/movie-promotion-agency-india) work.',
     ],
     faqs: [
       {
@@ -250,7 +253,7 @@ export const caseStudies: CaseStudy[] = [
       { value: '77K', label: 'Tuned in to the “BB TROPHY HAKDAAR RAJAT” X Space' },
     ],
     resultText: [
-      '#RajatDalal reached 1 million mentions every 3 days. In the run-up to the finale, #RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025, measured on Talkwalker. The “BB TROPHY HAKDAAR RAJAT” X Space on 7 January 2025 ran for 2 hours 18 minutes, with 77K people tuned in.',
+      '#RajatDalal reached 1 million mentions every 3 days. In the run-up to the finale, #RajatIsTheBoss logged 210K mentions between 13 and 17 January 2025, measured on Talkwalker. The “BB TROPHY HAKDAAR RAJAT” X Space on 7 January 2025 ran for 2 hours 18 minutes, with 77K people tuned in. It is the same playbook behind our [Bigg Boss contestant PR](/services/bigg-boss-pr) and [X trend campaigns](/services/x-twitter-trends).',
     ],
     trends: [
       // TODO(Sid): verify these counts before showing them
@@ -313,7 +316,7 @@ export const caseStudies: CaseStudy[] = [
       { value: '80K+', label: 'Posts on MRIDUL ALWAYS ON FIRE, #3' },
     ],
     resultText: [
-      'Week after week, his fans showed up in one direction. Three of the trends reached #1 in India, and the captaincy moment became a trend of its own.',
+      'Week after week, his fans showed up in one direction. Three of the trends reached #1 in India, and the captaincy moment became a trend of its own. We run this weekly rhythm in our [Bigg Boss PR](/services/bigg-boss-pr) and [Twitter trend](/services/x-twitter-trends) work.',
     ],
     trends: [
       { tag: 'BIGGBOSS USE MRIDUL', posts: '187.9K+', rank: '#1' },
