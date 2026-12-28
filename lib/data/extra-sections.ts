@@ -8,7 +8,6 @@
  * "not PXR Infinity's work" label.
  */
 import type { Faq } from './services'
-import { MEME_PRICE_PLAIN } from './pricing'
 
 export type ExtraSection = {
   id: string
@@ -25,104 +24,7 @@ export type ExtraSection = {
 const HUB = '/services/brand-campaigns'
 
 export const extraSections: Record<string, ExtraSection[]> = {
-  [HUB]: [
-    {
-      id: 'campaign-agency-vs-ad-agency',
-      eyebrow: 'Compare',
-      title: 'Brand campaign agency vs ad agency vs digital agency',
-      paragraphs: [
-        'A brand campaign agency creates and runs the moment people talk about. An ad agency makes the ads and often buys the space. A digital agency looks after the always-on channels: search, performance ads, website and email. Plenty of brands use two of the three, and the question is which job you need done this quarter.',
-      ],
-      table: {
-        caption: 'Brand campaign agency vs ad agency vs digital agency',
-        head: ['', 'Brand campaign agency', 'Ad agency', 'Digital agency'],
-        rows: [
-          ['Main job', 'Get people talking about the brand', 'Create ads and brand films', 'Bring traffic, leads and sales online'],
-          ['Typical work', 'Memes, creators, X trends, entertainment pages, PR', 'TV, print, outdoor and video ads', 'Search, paid ads, website, email'],
-          ['Timeframe', 'Bursts around a moment', 'Months per campaign', 'Always on'],
-          ['Judged by', 'Reach, shares, sentiment, share of voice', 'Recall and brand scores', 'Cost per lead or sale'],
-        ],
-      },
-    },
-    {
-      id: 'campaign-or-advertising',
-      eyebrow: 'Which one',
-      title: 'Campaign agency or advertising agency: which do you need?',
-      paragraphs: [
-        'Choose an advertising agency when you need a film, a brand identity or a media plan across television, print and outdoor. Choose a marketing campaign agency like ours when the film already exists, or isn’t needed, and the problem is that nobody is talking about you.',
-        'The two work well together. A brand film can be cut into meme templates, its launch can be timed with an X trend, and creators can answer it in their own style. If you already have an ad agency, we take its assets and dates and plan the conversation around them. We work with brands across India, so wherever your team sits, planning happens over calls and WhatsApp.',
-      ],
-    },
-    {
-      id: 'what-to-look-for',
-      eyebrow: 'Checklist',
-      title: 'What to look for in a brand marketing agency in India',
-      paragraphs: ['Use these six checks on any agency, including us. Our guide on [how to choose a brand campaign agency](/blog/how-to-choose-a-brand-campaign-agency-india) has the full version, with the questions to ask.'],
-      list: [
-        '**Work you can open.** Case studies with links, not only screenshots.',
-        '**The people who will run it.** Meet the working team, not just the pitch team.',
-        '**Reasons behind each page and creator.** Audience fit should come before follower count.',
-        '**Language range.** Can they write a joke in Hindi or Tamil, or only translate one?',
-        '**A sample report.** You should know what you’ll receive before you sign.',
-        '**Honest limits.** Be careful with anyone who promises virality, rankings or sales.',
-      ],
-    },
-    {
-      id: 'brand-promotion-agency',
-      eyebrow: 'What we do',
-      title: 'Brand promotion agency: what we actually do',
-      paragraphs: ['“Brand promotion” can mean anything from pamphlets to a television film. For us it means five kinds of work:'],
-      list: [
-        '[Meme marketing](/services/meme-marketing): original jokes about your customer’s life, on pages they follow.',
-        '[X trends](/services/x-twitter-trends): one hashtag and one window, for a launch or a big day.',
-        '[Influencer campaigns](/services/influencer-marketing): creators whose followers look like your buyers.',
-        '[Paps and entertainment pages](/services/pr-media-coverage/paps-page-promotion): coverage for events, drops and famous faces.',
-        '[PR and media coverage](/services/pr-media-coverage): founder stories and news on portals people trust.',
-      ],
-    },
-    {
-      id: 'industries-in-detail',
-      eyebrow: 'Industries',
-      title: 'How we plan brand campaigns for different industries',
-      blocks: [
-        { title: 'Fashion & clothing brands', text: 'Clothing is bought with the eyes and the calendar. A clothing brand promotion plan follows the drops, wedding season and the big festive sales, with a build-up before each one. Creators do most of the showing: try-ons, “three ways to wear it” reels and honest fit checks on different body types, which answer the question every online shopper has. Memes handle the feelings around clothes, such as the outfit that arrives a day after the party, the cousin who copies you, the kurta your mother chose. For a store opening or a collection launch, paps and fashion pages carry the pictures. We usually keep one hero piece per campaign, because ten products in one week are hard to remember. See how we choose creators on our [influencer marketing](/services/influencer-marketing) page.' },
-        { title: 'Luxury brands', text: 'Luxury marketing is as much about what you leave out. A premium brand can lose in one careless joke what it spent years building, so we don’t push meme-heavy plans here. The work leans on restraint: a short list of creators whose taste is already trusted, entertainment and paps pages when a recognisable guest wears or visits the brand, and features that talk about craft, people and place. If humour is used, it is dry and self-aware, and it normally stays on the brand’s own handle. Social media marketing for luxury brands also needs patience with approvals, so we plan fewer posts, shoot them properly and give each one time. Success here is who noticed, and what they said, rather than raw views.' },
-        { title: 'Beauty & wellness brands', text: 'People want proof on skin like theirs. For beauty brands we line up creators with different skin tones, hair types and budgets, and ask for routines and wear tests rather than polished praise. Memes cover the shared experience: the ten-step routine abandoned by Wednesday, the shade that looked different online. Wellness brands need more care, because health claims are regulated and audiences are rightly suspicious. We keep to what you can substantiate, label paid posts clearly, and prefer habits and stories to before-and-after promises. Both categories do well with regional creators, since a recommendation in your own language feels like advice from a friend. Festive gifting, weddings and the change of season give the year its natural peaks.' },
-        { title: 'Restaurants, cafes & cloud kitchens', text: 'A restaurant only needs people who can reach it, so a large general audience is mostly wasted. We begin with city and neighbourhood pages, local memes and food creators who actually eat in the area. Opening week gets the most attention: a few creators invited early, one dish that photographs well, and a joke only locals will get. After that, smaller pushes follow the menu, such as a monsoon special, a match screening or a late-night combo. Influencer marketing for restaurants works best when the visit is real and the creator can say what they liked. Cloud kitchens have no door to film, so packaging, the first bite and delivery moments take its place. We work with restaurants across India.' },
-        { title: 'FMCG brands', text: 'An FMCG product sits in every kitchen and is noticed in almost none. The job is to be the brand somebody thinks of in the two seconds they spend at a shelf or on a delivery app. Moment marketing does that well, because biscuits, tea, snacks and soap belong in cricket evenings, exam mornings and monsoon afternoons. Regional memes matter even more: the same noodle is a hostel dinner in one state and a children’s tiffin in another. For a new flavour or pack we add a launch-day trend and a wave of everyday creators, not celebrities. As an FMCG marketing partner, we fit around your distribution plan, so the noise starts only where the product can be bought.' },
-        { title: 'D2C brands', text: 'D2C brands usually know their cost per order to the rupee and have no idea how many people have heard of them. That second number is our side. Campaigns put the name in front of likely buyers through memes, creators and founder stories, which makes your performance ads cheaper to convince with. We keep links and codes tidy so you can see the effect, and we plan around your stock, since a viral week with nothing to ship is a bad week. Our [PR for startups and D2C brands](/pr-for-startups-and-d2c-brands) page explains D2C marketing in detail, with public Indian examples.' },
-        { title: 'Small businesses', text: 'A small business doesn’t need a smaller copy of a big brand’s plan. It needs one clear thing done well. We ask who buys from you now, where they are and what they find funny or useful, then pick a single channel to begin with, which is often meme pages in your city or language. You approve the idea and see the plan in writing before anything starts. If it works, we repeat it with a new idea; if it doesn’t, we tell you and change direction. There’s no long contract to begin. What helps most is a real detail about your business, like a regular customer, a family recipe or a strange request, because that’s what people share.' },
-      ],
-    },
-    {
-      id: 'awareness-campaign-types',
-      eyebrow: 'Campaign types',
-      title: 'Types of brand awareness campaigns we run',
-      paragraphs: ['Every one of these can stand alone, or sit on one calendar with the others. For a wider list that includes the types we only advise on, read our guide to [18 types of brand awareness campaigns](/blog/types-of-brand-awareness-campaigns).'],
-      list: [
-        '[Meme campaigns](/services/meme-marketing) and [moment marketing](/services/meme-marketing/moment-marketing)',
-        '[Hashtag and keyword trends on X](/services/x-twitter-trends)',
-        '[Influencer and creator campaigns](/services/influencer-marketing), explained step by step in our [influencer campaign guide](/blog/influencer-campaign-guide-india)',
-        '[Teaser and launch campaigns](/services/brand-launch-campaigns), with a [brand launch plan](/blog/how-to-launch-and-promote-a-brand-in-india) you can copy',
-        '[Paps and entertainment page campaigns](/services/pr-media-coverage/paps-page-promotion)',
-        '[PR campaigns](/services/pr-media-coverage), with ideas in our [PR campaign guide](/blog/pr-campaign-guide)',
-        '[Social media and reels campaigns](/services/social-media-management)',
-      ],
-    },
-    {
-      id: 'brand-guides',
-      eyebrow: 'Plan it yourself',
-      title: 'Guides to help you plan a brand campaign',
-      list: [
-        '[Brand campaign examples from India](/blog/brand-campaign-examples-india): fifteen public campaigns and what to borrow from each.',
-        '[How to increase brand awareness](/blog/how-to-increase-brand-awareness): twenty methods, each with something to measure.',
-        '[What a brand campaign costs in India](/blog/brand-campaign-cost-india): what moves the price, and what to ask before paying.',
-        '[Branding and marketing rules explained](/blog/branding-marketing-rules-explained): 3-7-27, 3-3-3 and 5-3-2 in plain words.',
-        '[UGC campaigns](/blog/ugc-campaign-guide) and [celebrity endorsement](/blog/celebrity-endorsement-india): how each works, and when to skip it.',
-        '[Brand promotion kaise kare](/blog/brand-promotion-kaise-kare): the same advice in Hindi.',
-      ],
-    },
-  ],
+  // /services/brand-campaigns: its extra sections were merged into the page itself (lib/data/services.ts).
 
   '/pr-for-startups-and-d2c-brands': [
     {
@@ -377,15 +279,7 @@ export const extraSections: Record<string, ExtraSection[]> = {
 
 /** Added after each page's existing FAQs. */
 export const extraFaqs: Record<string, Faq[]> = {
-  [HUB]: [
-    { q: 'Which type of campaign is best for brand awareness?', a: 'It depends on the goal. Meme and moment marketing suit fast, shareable reach; creators suit trust; an X trend suits a launch day; PR suits credibility. Most awareness campaigns combine one reach format with one trust format in the same week.', cta: { label: 'Read: types of brand awareness campaigns', href: '/blog/types-of-brand-awareness-campaigns' } },
-    { q: 'How do I get brand promotion for my business?', a: 'Decide who you want to reach and one thing they should remember, then pick a single channel to test, such as meme pages or local creators. You can run it yourself or share a brief with an agency. With us it starts with a WhatsApp message and a written plan.', cta: { label: 'Read: how to launch and promote a brand', href: '/blog/how-to-launch-and-promote-a-brand-in-india' } },
-    { q: 'What makes a good brand awareness campaign?', a: 'One simple idea, repeated in a few formats, seen by the same people more than once. Campaigns usually fail from trying to say five things, or from appearing once and vanishing.' },
-    { q: 'What should I check in brand awareness agency reviews?', a: 'Look for reviews that mention the actual work, the people involved and how problems were handled. Then ask the agency for live links to a past campaign, since work you can open tells you more than a star rating.' },
-    { q: 'Do you work with small businesses as well as startups?', a: 'Yes. We start small businesses on one channel that fits their city, language and customer, and only add more once something works.' },
-    { q: 'Can a small business afford a campaign?', a: `${MEME_PRICE_PLAIN} Everything else is quoted on WhatsApp after your brief.` },
-    { q: 'How much does a brand campaign cost in India?', a: 'It depends on the channels, the amount of creative work, the timeline and the languages. We quote each brand campaign on WhatsApp after the brief, and meme marketing is the one service with a published starting price, shown in the pricing section of this page.', cta: { label: 'Read: brand campaign cost in India', href: '/blog/brand-campaign-cost-india' } },
-  ],
+  // /services/brand-campaigns: FAQs merged into the page's own list.
   '/pr-for-startups-and-d2c-brands': [
     { q: 'Do you work with early-stage startups?', a: 'Yes, including before launch. At that stage we suggest one focused test, usually memes or a small group of creators, so you learn how people react to the idea before spending more.' },
     { q: 'What does a D2C marketing agency in India do?', a: 'It helps a brand that sells directly to customers get known and bought, through creators, content, PR, ads and retention. Some cover everything; we cover the awareness side and work alongside your performance team.' },

@@ -23,19 +23,7 @@ const WINNER = '/work/shehzad-poonawalla-rise-and-fall-winner'
 
 export const whyPxr: Record<string, WhyPxrEntry> = {
   /* ------------------------------ Brands ------------------------------ */
-  '/services/brand-campaigns': {
-    service: 'brand campaigns',
-    text: [
-      'Most brand campaigns lose energy in the gaps between vendors. The meme agency posts on Tuesday, the creators on Friday, and the PR story lands the week after, so nobody sees one campaign. We plan memes, X trends, creators, entertainment pages and PR on a single calendar with a single team, which means everything reaches people in the same few days.',
-      'We also learned our pace in entertainment. A reality show gives you one evening to react before the next episode changes the story, and our team has worked that way for several seasons. Brands get the same habits: someone watching the conversation, creative ready early, and quick decisions. Smaller brands don’t have to buy the whole plan, either. Many begin with memes alone and add creators or a trend once they know what their audience shares.',
-    ],
-    points: [
-      '63+ campaigns delivered and 650+ X trends run by the same team that would run yours.',
-      'A #1 finale-day trend in India for [Prime Video’s The Alliance](' + ALLIANCE + '), after an X campaign across all 42 episodes.',
-      'Campaigns in Hindi, English and regional languages, written for each audience rather than translated.',
-      'Reach through real pages, real creators and real communities, with post links available when you ask.',
-    ],
-  },
+  // /services/brand-campaigns: merged into the page's Proof section (lib/data/services.ts).
   '/services/brand-launch-campaigns': {
     service: 'launch campaigns',
     text: [

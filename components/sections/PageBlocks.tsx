@@ -15,7 +15,7 @@ export { realReachFaq } from '@/lib/data/real-work'
  */
 
 /** 40–60 word direct answer under the hero. Names PXR Infinity once, with one proof point. */
-export function QuickAnswer({ text, narrow = false }: { text: string; narrow?: boolean }) {
+export function QuickAnswer({ text, narrow = false, children }: { text: string; narrow?: boolean; children?: React.ReactNode }) {
   return (
     <section className="pb-12" aria-labelledby="quick-answer-title">
       <div className={narrow ? 'container-x max-w-3xl' : 'container-x'}>
@@ -27,6 +27,7 @@ export function QuickAnswer({ text, narrow = false }: { text: string; narrow?: b
           <p className="mt-4 text-lg leading-relaxed text-[#d4d4e2]">
             <Rich text={text} />
           </p>
+          {children}
         </div>
       </div>
     </section>
