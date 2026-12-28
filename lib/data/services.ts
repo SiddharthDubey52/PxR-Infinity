@@ -74,7 +74,7 @@ export type Service = {
   /** Text and contact buttons shown inside the quick answer card */
   quickCta?: { text: string }
   /** A table (and note) shown under the process steps */
-  processExtra?: { table: { caption: string; head: string[]; rows: string[][] }; note?: string }
+  processExtra?: { table?: { caption: string; head: string[]; rows: string[][] }; paragraphs?: string[]; list?: string[]; note?: string }
   /** Process heading; default "Our process" */
   processTitle?: string
   /** One guide list shown inside "Related services" */
@@ -219,8 +219,8 @@ export const services: Service[] = [
     icon: 'Laugh',
     group: 'Brands',
     short: 'Relatable, on-brand memes posted across India’s biggest meme pages.',
-    h1: 'Meme marketing agency in India — 25,000+ meme pages, memes that sell',
-    metaTitle: 'Meme Marketing Agency in India – 25K+ Pages',
+    h1: 'Meme marketing agency in India for brands, apps and films',
+    metaTitle: 'Meme Marketing Agency in India: 25,000+ Meme Pages',
     metaDescription:
       'Meme marketing agency in India for brands, films and startups: original memes, Instagram meme page promotion and regional campaigns.',
     mainKeyword: 'meme marketing agency in India',
@@ -228,65 +228,128 @@ export const services: Service[] = [
     intro: [
       'Meme marketing is getting your brand, film or launch into the memes people already share, through original memes posted on the meme pages your audience follows. PXR Infinity runs meme marketing services in Hindi, English and regional languages.',
       'Indians spend hours a day on meme pages. That is where culture moves first — and where ads are skipped fastest. As a meme marketing agency in India, we put your brand inside the content people already love, in a language they already speak.',
-      'Our meme marketing company handles everything: we write the memes, pick the right pages for your audience — Hindi, English and regional — and run Instagram meme page promotion with scheduled posting across pages, so your campaign reaches audiences together. Funny when it should be, sharp when it needs to be, and always on-brand.',
+      'Our meme marketing team handles everything: we write the memes, pick the right pages for your audience — Hindi, English and regional — and run Instagram meme page promotion with scheduled posting across pages, so your campaign reaches audiences together. Funny when it should be, sharp when it needs to be, and always on-brand.',
     ],
     introLinks: [{ label: 'How much does meme marketing cost in India?', href: '/blog/how-much-does-meme-marketing-cost-in-india' }],
     deliverables: [
-      { title: 'Meme strategy', desc: 'Formats, tone, topics and the do-not-cross lines for your brand.' },
-      { title: 'Meme creation', desc: 'Original memes, reels and carousels written by people who live on the internet.' },
-      { title: 'Meme page network', desc: 'Meme page promotion across our network of 25,000+ meme pages, filtered by niche, region and audience quality.' },
-      { title: 'Moment marketing', desc: 'Fast reactions to trends, matches, releases and viral moments.' },
-      { title: 'Wave planning', desc: 'Scheduled posting across pages, so your campaign reaches audiences together.' },
-      { title: 'Performance reporting', desc: 'Reach, views, saves, shares and comment sentiment, page by page.' },
+      { title: 'Meme strategy', desc: 'Formats, tone, topics and the lines your brand won’t cross, agreed before the first meme.' },
+      { title: 'Memes, reels and carousels', desc: 'Original ideas built on your customer’s day, recut for the feed, Stories and reels so nothing looks copied.' },
+      { title: 'Page selection', desc: 'A shortlist from our network of 25,000+ meme pages, by niche, language and recent engagement. You approve it before anything is booked.' },
+      { title: 'Moment marketing', desc: 'Topical posts on cricket, festivals, film releases and whatever the country is joking about this week.' },
+      { title: 'Regional memes', desc: 'Jokes written in Hindi, English and regional languages, not translated into them.' },
+      { title: 'Waves and reporting', desc: 'Posts go out in planned waves. You get reach, views, saves, shares and comment sentiment page by page.' },
     ],
     process: [
-      { title: 'Brief', desc: 'Your product, audience, goal and brand tone.' },
-      { title: 'Concepts', desc: 'Meme angles and sample creatives for your approval.' },
-      { title: 'Page selection', desc: 'Shortlist of meme pages by audience fit, not just follower count.' },
-      { title: 'Launch & report', desc: 'Posts go live on schedule, we monitor comments and send the report.' },
+      { title: 'Brief', desc: 'What you sell, who buys it, the dates and the topics you will never joke about.' },
+      { title: 'Insight', desc: 'We read comments, pages and X to find what your customers already laugh about.' },
+      { title: 'Concepts', desc: 'You get written ideas first. It is quicker to fix a line than a finished design.' },
+      { title: 'Page shortlist', desc: 'Pages matched to the audience and checked for brand safety, sent for your approval.' },
+      { title: 'Go live', desc: 'Posts go out in waves. We watch the comments and change the next wave if one format is working better.' },
+      { title: 'Report', desc: 'Every post, what travelled, what didn’t, and what to make next.' },
     ],
     idealFor: ['D2C and consumer brands', 'Apps and startups', 'Film, OTT and music releases', 'Events and launches'],
     faqs: [
       { q: 'What is meme marketing for brands?', a: 'It is using memes, reels and carousels about your customer’s everyday life to get a brand noticed and shared, posted on meme pages your buyers follow. It works best for awareness and launches, alongside creators and X trends.', cta: { label: 'Read: meme marketing for brands in India', href: '/blog/meme-marketing-for-brands-india' } },
+      { q: 'What does a meme marketing agency do?', a: 'It plans what your brand should joke about and what it should never touch, writes original memes, picks meme pages whose followers match your customers, schedules the posts in waves and reports reach, shares and comments page by page. PXR Infinity handles the ideas, design, page selection, posting and report in one team.' },
       { q: 'Which Indian brands use meme marketing?', a: 'Many well-known consumer brands in India post memes and topical content on their own handles, from food delivery apps to dairy and fintech brands. Our guide describes public examples (not our clients) and what each does well.', cta: { label: 'Read: meme marketing examples for brands', href: '/blog/meme-marketing-for-brands-india' } },
       // TODO(Sid): GST extra? Keep page, post and reach numbers out of this answer.
       { q: 'How much does meme marketing cost in India?', a: `${MEME_PRICE_PLAIN} Our meme marketing cost guide explains what changes the plan.` },
-      { q: 'Will memes hurt a premium brand image?', a: 'Not if done right. We agree on tone and boundaries first, and premium brands often use clever, self-aware humour rather than slapstick. You approve every creative before it goes live.' },
+      { q: 'Will memes hurt a premium or serious brand?', a: 'Not if done right. We agree on tone and boundaries first, and the joke is about the customer’s situation, not the risk: a finance brand can joke about salary day, not about debt. Premium brands often use clever, self-aware humour rather than slapstick, and you approve every creative before it goes live.' },
+      { q: 'Do I get to approve the memes?', a: 'Yes. You approve the written concept, the final design and the list of pages before anything goes live.' },
       { q: 'How do you choose meme pages?', a: 'By audience fit, engagement quality and past performance — not just follower count. We filter out pages with fake or inactive audiences.' },
+      { q: 'How fast can a meme campaign start?', a: 'In as little as 48 hours after you approve the plan. Topical posts move faster once the approval steps are agreed in advance.' },
+      { q: 'How is meme marketing measured?', a: 'By shares, saves, comments and reach, and by whether people mention the brand themselves. For apps and shops, tracked links or codes show visits and orders.' },
       { q: 'Do you do regional meme marketing?', a: 'Yes. Alongside Hindi and English pages, we run regional meme marketing on pages for specific languages and states, including Punjabi pages.' },
-      { q: 'What does a meme marketing agency do?', a: 'It plans what your brand should joke about and what it should never touch, writes original memes, picks meme pages whose followers match your customers, schedules the posts in waves and reports reach, shares and comments page by page.' },
       { q: 'Is meme marketing only for Gen Z brands?', a: 'No. Gen Z spends the most time on meme pages, so brands that want them start here, but pages for parents, cricket fans, office workers, students and regional audiences reach very different people.' },
-      { q: 'Can meme marketing make a brand go viral?', a: 'It can make a campaign spread much faster than an ad, because people share memes with friends. No honest agency can promise a post will go viral; we plan for reach across many pages instead of betting on one.' },
+      { q: 'Can meme marketing make a brand go viral?', a: 'It can make a campaign spread much faster than an ad, because people share memes with friends. No honest agency can promise a post will go viral. We commit to original ideas, suitable real pages, agreed dates and a clear report, and plan for reach across many pages instead of betting on one.' },
+      { q: 'How do I pick a meme marketing agency in India?', a: 'It depends on your audience. Ask each one for a sample idea for your product, the pages they would use and why, and a report from a past campaign. Compare those three things, not slogans or follower totals.' },
       { q: 'Do you make memes for movies and web series?', a: 'Yes. Meme marketing for movies uses scenes, dialogues and characters from the assets you approve, posted around the teaser, trailer, songs and release week.' },
     ],
     related: ['x-twitter-trends', 'influencer-marketing', 'brand-launch-campaigns'],
     relatedPosts: ['how-much-does-meme-marketing-cost-in-india', 'what-is-meme-marketing-in-india', 'meme-marketing-examples-india'],
+    // One guide list: the cluster block. The old guide section and "Further reading" are left out.
+    layout: ['quick', 'section:campaigns-run', 'realWork', 'deliverables', 'process', 'midCta', 'section:formats', 'section:who-it-suits', 'section:memes-vs-influencers-vs-ads', 'section:pricing', 'video', 'faq', 'cluster', 'related'],
+    quickCta: { text: MEME_PRICE_LINE },
+    processTitle: 'How a meme campaign runs, step by step',
+    processExtra: {
+      paragraphs: [
+        'Many first messages ask us to make something go viral. Nobody can promise that, but parts of it can be planned, so we plan many posts on many pages in the same few days and give the campaign more than one chance to take off. For public Indian cases and what they share, see our [brand campaign examples](/blog/brand-campaign-examples-india).',
+      ],
+      list: [
+        '**A reason to send it.** People share what says something about them or their friend. If we can’t finish the sentence “send this to the friend who…”, the idea isn’t ready.',
+        '**Several attempts.** Five different ideas beat one expensive one, because nobody knows in advance which will travel.',
+        '**The right first audience.** We place it where the joke is already understood, then widen.',
+        '**Room to copy.** Templates and lines others can reuse go further than finished videos.',
+        '**A second day.** When something catches, the follow-up is ready before the internet moves on.',
+      ],
+    },
     sections: [
       {
-        id: 'for-brands-and-movies',
-        eyebrow: 'What we run',
-        title: 'Meme marketing for brands, movies and launches',
+        id: 'campaigns-run',
+        eyebrow: 'Proof',
+        title: 'Meme campaigns we have run',
         paragraphs: [
-          'Meme marketing for brands works when the joke is about your customer’s life, not about your product. We find the everyday moment your product fits into, write memes around it and place them on pages your buyers already follow. That is how D2C brands, apps and startups get noticed without feeling like an ad.',
-          'Meme marketing for movies starts from the film itself: a dialogue people can use, a reaction shot, a character everyone recognises. We plan memes around the teaser, trailer and release week, and our [movie promotion agency](/services/movie-web-series-promotion) team can add X trends and creators around them.',
-          'For a full walk-through with public Indian brand examples, formats and brand-safety rules, read our [guide to meme marketing for brands in India](/blog/meme-marketing-for-brands-india). When memes are one part of a wider plan with creators and X trends, see our [brand campaign agency](/services/brand-campaigns) page.',
-          'As a meme campaign agency, we also run single bursts: a launch day, a sale, a match day. For a fast reaction to something the internet is talking about right now, see [moment marketing](/services/meme-marketing/moment-marketing). To place one post or reel on chosen pages, see [meme page promotion](/services/meme-marketing/meme-page-promotion).',
+          'PXR Infinity has delivered 63+ campaigns. Much of our meme work comes from reality TV, where a new moment breaks every day and a late meme is a dead meme.',
+          'A good meme campaign needs two things that rarely sit together: people who can write a joke your customer will forward, and pages to put it in front of them. A meme marketing company that only makes the creative leaves it on your own handle, seen by people who already follow you. Our writers and the people who choose pages sit in one team, so each meme is written for the page it will live on.',
+          'We have one test for every line: if you can remove your logo and the meme still works, the brand isn’t in the joke yet. Visuals are original, so there are no film stills, celebrity faces or other companies’ logos to worry about, and we would rather use fewer pages that fit than a long list that looks good in a deck.',
+        ],
+        items: [
+          { label: 'Rise & Fall Season 2', title: 'Making a newcomer familiar in a celebrity-heavy cast', desc: 'A small-town contestant up against film and TV names. Her gameplay became memes on 450+ meme pages, with 143 media page posts, interviews, creator reels and paps on the same storyline.', href: '/work/niharika-tiwari-rise-and-fall-finalist' },
+          { label: 'Bigg Boss 19', title: 'One message a week, on X and on meme pages', desc: 'Fan clubs carried one weekly message on X while meme and media pages carried it on Instagram. Several of the weekly trends reached #1 in India.', href: '/work/mridul-tiwari-bigg-boss-19-x-trends' },
+          { label: 'Prime Video', title: 'The Alliance: a #1 finale-day trend in India', desc: 'An X campaign across all 42 daily episodes of a brand-new show.', href: '/work/the-alliance-prime-video-x-campaign' },
+          { label: 'Bigg Boss 18', title: 'Rajat Dalal: 210K mentions for #RajatIsTheBoss', desc: 'Logged between 13 and 17 January 2025, with every fan club on one message.', href: '/work/rajat-dalal-bigg-boss-18-pr-campaign' },
+          { label: 'Bigg Boss', title: 'Campaigns in Bigg Boss 17, 18, 19 and 20', desc: 'Season-long contestant PR, fan clubs and X trends in four straight seasons.', href: '/services/bigg-boss-pr' },
+          { label: 'Lock Upp', title: 'Lock Upp campaigns in Season 1 and Season 2', desc: 'Contestant PR on Lock Upp since its first season.', href: '/services/reality-show-pr/lock-upp' },
         ],
       },
       {
-        id: 'viral-gen-z',
-        eyebrow: 'Viral and Gen Z marketing',
-        title: 'A viral marketing agency in India that plans for reach',
+        id: 'formats',
+        eyebrow: 'Pick a format',
+        title: 'Which meme format fits which goal?',
         paragraphs: [
-          'Brands often ask us for a viral marketing agency in India when what they need is reach that spreads. Memes spread because people share them with friends, in DMs and group chats. We don’t promise a viral post; we plan for many posts on many pages in the same few days, so the campaign has more than one chance to take off.',
-          'Gen Z marketing in India happens on meme pages, reels and X more than anywhere else, so we write for those formats first. Our [meme page network](/network) lets us pick pages by audience, language and niche, from college and gaming pages to regional and cricket pages.',
-          // TODO(Sid): add the city line only if you confirm it: "We work with clients in Mumbai, Delhi and across India."
+          'The right format depends on what you want the viewer to do next. This is how we usually match the two, followed by ten starting points, one per industry. Each is about the customer, not the product; our guide to [meme marketing for brands](/blog/meme-marketing-for-brands-india) has more, with safety rules.',
+        ],
+        table: {
+          caption: 'Meme formats matched to brand goals',
+          head: ['Your goal', 'Format that fits', 'Why it works'],
+          rows: [
+            ['Get remembered', 'Relatable, everyday-life memes', 'People tag the friend it describes, and your product is in the description'],
+            ['Join a conversation', 'Moment marketing', 'The audience is already there; you add a line'],
+            ['Explain a feature', 'Carousel or before-and-after', 'There is room to set up a problem and solve it'],
+            ['Drive installs or orders', 'Meme with a clear last-slide action', 'The joke earns attention, the last frame uses it'],
+            ['Reach one state', 'Regional-language meme', 'Local references feel like an insider joke'],
+          ],
+        },
+        list: [
+          '**Food delivery:** “I’ll just order for myself”, and then the whole family appears.',
+          '**Fintech:** the salary message and the rent message, thirty seconds apart.',
+          '**Skincare:** night routine on day one versus day nine.',
+          '**EdTech:** the group study that became a chai meeting.',
+          '**Travel:** the trip that has lived in a WhatsApp group since 2019.',
+          '**Fashion:** “what will you wear?” asked six weeks before the wedding.',
+          '**Home and appliances:** the one plug point everyone in the house fights for.',
+          '**Fitness:** the January gym crowd, seen by someone who goes in March.',
+          '**Pet care:** the dog who hears a packet open from three rooms away.',
+          '**B2B software:** the file named final_final_v7.',
         ],
       },
-      whyChooseServiceSection(
-        '/services/meme-marketing',
-        'PXR Infinity is a results-led meme marketing company in India. For one reality show contestant on Rise & Fall Season 2, our campaign ran on 450+ meme pages and 143 media page posts; across our work we have built a [network of 25,000+ meme pages](/network). Every result below links to the work behind it.',
-      ),
+      {
+        id: 'who-it-suits',
+        eyebrow: 'Who it is for',
+        title: 'Who meme marketing suits, and who it doesn’t',
+        paragraphs: [
+          'Meme marketing for brands works when the joke is about your customer’s life, not about your product. We find the everyday moment your product fits into and place memes on pages your buyers already follow, which is how D2C brands, apps and startups get noticed without feeling like an ad. Meme marketing for movies starts from the film itself: a dialogue people can use, a reaction shot, a character everyone recognises, planned around the teaser, trailer and release week, and our [movie promotion agency](/services/movie-web-series-promotion) team can add X trends and creators around them.',
+          'Gen Z marketing in India happens on meme pages, reels and X more than anywhere else, so we write for those formats first. Our [meme page network](/network) lets us pick pages by audience, language and niche, from college and gaming pages to regional and cricket pages.',
+          'We also run single bursts: a launch day, a sale, a match day. For a fast reaction to something the internet is talking about right now, see [moment marketing](/services/meme-marketing/moment-marketing); to place one post or reel on chosen pages, see [meme page promotion](/services/meme-marketing/meme-page-promotion). When memes are one part of a wider plan with creators and X trends, see our [brand campaign agency](/services/brand-campaigns) page.',
+        ],
+        list: [
+          '**D2C and FMCG brands** that need people to remember a name at the shelf or in the cart',
+          '**Apps and startups** with a young audience and a product people can joke about',
+          '**Film and OTT producers** with scenes and dialogues worth sharing ([movie marketing](/movie-promotion-agency-india))',
+          '**Music labels and creators** who want a hook or a character to spread',
+          '**A poor fit:** sensitive health, legal or grief-related subjects, and brands that need several weeks to approve one line. We will tell you if that is you.',
+        ],
+      },
       {
         id: 'memes-vs-influencers-vs-ads',
         eyebrow: 'Compare',
@@ -306,12 +369,13 @@ export const services: Service[] = [
         },
       },
       {
-        // The approved starting price lives in its own "Pricing" section near the CTA (MemePricing).
-        id: 'cost',
-        eyebrow: 'Cost',
-        title: 'What affects the cost of meme marketing',
+        // TODO(Sid): GST extra? Keep page, post and reach numbers out of the price sentence.
+        id: 'pricing',
+        eyebrow: 'Pricing',
+        title: 'Pricing',
         paragraphs: [
-          'Every plan is scoped to the brief. These are the things that change the quote; our guide on [meme marketing cost in India](/blog/how-much-does-meme-marketing-cost-in-india) explains each one.',
+          MEME_PRICE_LINE,
+          'These are the things that change the plan; our guide on [meme marketing cost in India](/blog/how-much-does-meme-marketing-cost-in-india) explains each one.',
         ],
         table: {
           caption: 'What affects the cost of meme marketing',
@@ -326,28 +390,8 @@ export const services: Service[] = [
           ],
         },
       },
-      {
-        id: 'meme-guides',
-        eyebrow: 'Guides',
-        title: 'Meme marketing guides from our team',
-        items: [
-          { label: 'Sub-service', title: 'Meme Page Promotion', desc: 'Your post or reel on the pages your audience follows.', href: '/services/meme-marketing/meme-page-promotion' },
-          { label: 'Sub-service', title: 'Moment Marketing', desc: 'Topical memes and real-time posts.', href: '/services/meme-marketing/moment-marketing' },
-          { label: 'Network', title: 'Our Meme Page Network', desc: '25,000+ pages by niche, language and region.', href: '/network' },
-          { label: 'Basics', title: 'What Is Meme Marketing?', desc: 'How it works in India, simply explained.', href: '/blog/what-is-meme-marketing-in-india' },
-          { label: 'Cost', title: 'How Much Does Meme Marketing Cost in India?', desc: 'What drives the price.', href: '/blog/how-much-does-meme-marketing-cost-in-india' },
-          { label: 'Examples', title: 'Meme Marketing Examples from India', desc: 'Formats and campaigns that worked.', href: '/blog/meme-marketing-examples-india' },
-          { label: 'Formats', title: 'Meme Formats That Work for Indian Brands', desc: 'Templates and when to use each.', href: '/blog/meme-formats-for-indian-brands' },
-          { label: 'Regional', title: 'Regional Meme Pages in India', desc: 'Reaching audiences in their language.', href: '/blog/regional-meme-pages-india' },
-          { label: 'ROI', title: 'Meme Marketing ROI', desc: 'How to measure what memes do.', href: '/blog/meme-marketing-roi-india' },
-          { label: 'Brief', title: 'Meme Marketing Brief Template', desc: 'What to send an agency or page.', href: '/blog/meme-marketing-brief-template' },
-          { label: 'Mistakes', title: 'Meme Marketing Mistakes', desc: 'What brands get wrong, and fixes.', href: '/blog/meme-marketing-mistakes' },
-          { label: 'Hinglish', title: 'Viral Marketing Kya Hai?', desc: 'Viral marketing, simple Hinglish mein.', href: '/blog/viral-marketing-kya-hai' },
-        ],
-      },
-          brandBlockService('/services/meme-marketing'),
     ],
-    updatedAt: '2026-12-19',
+    updatedAt: '2026-12-28',
     showLastUpdated: true,
   },
   {

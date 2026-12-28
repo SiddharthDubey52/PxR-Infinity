@@ -30,6 +30,8 @@ const nextConfig: NextConfig = {
       r('/work/shehzad-poonawalla', '/work/shehzad-poonawalla-rise-and-fall-winner'),
       r('/work/niharika-tiwari', '/work/niharika-tiwari-rise-and-fall-finalist'),
       r('/work/the-alliance', '/work/the-alliance-prime-video-x-campaign'),
+      // Two meme marketing pages merged into one (Dec 2026).
+      r('/services/meme-marketing-agency-india', '/services/meme-marketing'),
       // Retired blog posts → the stronger page that now covers them (single hop, never a chain).
       r('/blog/how-many-nano-influencers', '/blog/nano-vs-macro-influencers'),
       r('/blog/nano-influencer-barter-vs-paid', '/blog/nano-vs-macro-influencers'),

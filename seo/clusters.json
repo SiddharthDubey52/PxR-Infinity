@@ -62,9 +62,7 @@
           "meme marketing agency"
         ]
       },
-      "twins": [
-        { "path": "/services/meme-marketing-agency-india", "keyword": "Meme marketing company" }
-      ],
+      "twins": [],
       "subServices": [
         { "path": "/services/meme-marketing/meme-page-promotion", "keyword": "Meme page promotion services" }
       ],

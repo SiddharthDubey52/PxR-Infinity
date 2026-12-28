@@ -67,125 +67,11 @@ const RAJAT = '/work/rajat-dalal-bigg-boss-18-pr-campaign'
 
 /* ------------------------------------------------------------------ */
 
-export const memeHub: AgencyHub = {
-  path: '/services/meme-marketing-agency-india',
-  name: 'Meme marketing company',
-  oneLine: 'Original memes for brands, placed on pages your customers already follow.',
-  topic: 'meme marketing',
-  serviceType: 'Meme marketing',
-  mainKeyword: 'meme marketing company india',
-  metaTitle: 'Meme Marketing Company in India for Brands',
-  metaDescription: 'Meme marketing company in India that writes the meme and gets it seen: real pages, your approval on every post, one report. Send us your brief.',
-  h1: 'Meme marketing company in India for brands, apps and films',
-  answer:
-    'PXR Infinity is an India-based meme marketing company with a network of 25,000+ meme pages. We write original memes about your brand, app or film, place them on pages your customers already follow, and report every post. It suits brands that want to be talked about, not just seen.',
-  what: {
-    title: 'What a meme marketing company does for you',
-    paragraphs: [
-      'A meme marketing company does two jobs: it makes the joke, and it gets the joke in front of the right people. Many agencies do only the first. They hand over a nice creative, it goes up on your own handle, and the people who see it are the ones who already follow you.',
-      'We do both. The writers and the people who choose pages sit in one team, so a meme is written for the page it will live on.',
-    ],
-    items: [
-      { title: 'Meme concepts', desc: 'Ideas built on your customer’s day, in formats India already shares: POV, Sharma ji, Mummy-Papa, Monday at work.' },
-      { title: 'Page selection', desc: 'A shortlist by niche, language and recent engagement. You approve it before anything is booked.' },
-      { title: 'Moment marketing', desc: 'Topical posts on cricket, festivals, film releases and whatever the country is joking about this week.' },
-      { title: 'Reels and carousels', desc: 'The same idea recut for the feed, for Stories and for reels, so it doesn’t look copied.' },
-      { title: 'Regional memes', desc: 'Jokes written in Hindi, English and regional languages, not translated into them.' },
-      { title: 'Reporting', desc: 'Reach, shares, saves and comments, with the link to any post if you want to check it.' },
-    ],
-  },
-  process: {
-    title: 'How a meme campaign runs, step by step',
-    lead: 'A meme campaign goes from brief to report in six steps, and can go live in as little as 48 hours after you approve the plan.',
-    steps: [
-      { title: 'Brief', desc: 'What you sell, who buys it, the dates and the topics you will never joke about. Our [brief template](/blog/meme-marketing-brief-template) helps.' },
-      { title: 'Insight', desc: 'We read comments, pages and X to find what your customers already laugh about.' },
-      { title: 'Concepts', desc: 'You get written ideas first. It is quicker to fix a line than a finished design.' },
-      { title: 'Page shortlist', desc: 'Pages matched to the audience and checked for brand safety, sent for your approval.' },
-      { title: 'Go live', desc: 'Posts go out in waves. We watch the comments and change the next wave if one format is working better.' },
-      { title: 'Report', desc: 'Every post, what travelled, what didn’t, and what to make next.' },
-    ],
-  },
-  proof: {
-    title: 'Meme campaigns we have run',
-    lead: 'PXR Infinity has delivered 63+ campaigns. Much of our meme work comes from reality TV, where a new moment breaks every day and a late meme is a dead meme.',
-    stories: [
-      {
-        title: 'Making a newcomer familiar in a celebrity-heavy cast',
-        problem: 'A Rise & Fall Season 2 contestant from a small town was up against film and TV names with far bigger followings.',
-        did: 'We turned her gameplay into memes and posts for meme pages and reality TV pages, and ran interviews, creator reels and paparazzi coverage on the same storyline.',
-        result: 'Media and meme pages picked up her gameplay through the season, and her interviews showed who she was outside the house.',
-        href: FINALIST,
-        linkText: 'Read the finalist case study',
-      },
-      {
-        title: 'One message a week, on X and on meme pages',
-        problem: 'A Bigg Boss 19 contestant’s fans felt he was not getting enough credit, and they were all saying so differently.',
-        did: 'We chose one message for each week. Fan clubs carried it on X while meme and media pages carried it on Instagram.',
-        result: 'Several of the weekly trends reached #1 in India, and people who never open X saw the same message in their feed.',
-        href: MRIDUL,
-        linkText: 'Read the weekly campaign case study',
-      },
-    ],
-  },
-  why: {
-    title: 'Why brands pick us for meme marketing',
-    paragraphs: [
-      'We have one test for every line. If you can remove your logo and the meme still works, the brand isn’t in the joke yet. We write the product into the punchline instead of sticking it in a corner.',
-      'We are also careful with your name. Visuals are original, so there are no film stills, celebrity faces or other companies’ logos to worry about. And we won’t promise you a viral post, because nobody can. We promise the writing, the pages, the dates and an honest report.',
-    ],
-    rows: [
-      ['Distribution', 'Creates the meme, outsources the pages', 'Writers and page network in one team'],
-      ['Creative', 'A template with the logo in a corner', 'Product written into the punchline'],
-      ['Choosing pages', 'By follower count', 'By audience fit, recent engagement and brand safety'],
-      ['Approvals', 'A finished post to accept or reject', 'You approve the line, the design and the page list'],
-      ['Success is', 'Total views', 'Shares, saves and what people say in the comments'],
-    ],
-  },
-  who: {
-    title: 'Who should use meme marketing',
-    items: [
-      '**D2C and FMCG brands** that need people to remember a name at the shelf or in the cart',
-      '**Apps and startups** with a young audience and a product people can joke about',
-      '**Film and OTT producers** with scenes and dialogues worth sharing ([movie marketing](/movie-promotion-agency-india))',
-      '**Music labels and creators** who want a hook or a character to spread',
-    ],
-    notFor: 'Meme marketing is a poor fit for sensitive health, legal or grief-related subjects, and for brands that need several weeks to approve one line. We will tell you if that is you.',
-  },
-  depth: {
-    eyebrow: 'Pick a format',
-    title: 'Which meme format should your brand use?',
-    paragraphs: ['The right format depends on what you want the viewer to do next. This is how we usually match the two.'],
-    table: {
-      caption: 'Meme formats matched to brand goals',
-      head: ['Your goal', 'Format that fits', 'Why it works'],
-      rows: [
-        ['Get remembered', 'Relatable, everyday-life memes', 'People tag the friend it describes, and your product is in the description'],
-        ['Join a conversation', 'Moment marketing', 'The audience is already there; you add a line'],
-        ['Explain a feature', 'Carousel or before-and-after', 'There is room to set up a problem and solve it'],
-        ['Drive installs or orders', 'Meme with a clear last-slide action', 'The joke earns attention, the last frame uses it'],
-        ['Reach one state', 'Regional-language meme', 'Local references feel like an insider joke'],
-      ],
-    },
-  },
-  showMemePrice: true,
-  faqTitle: 'Meme marketing company: FAQs',
-  faqs: [
-    { q: 'What does a meme marketing company do?', a: 'It writes memes about your brand, places them on meme pages your customers follow, and reports how people responded. PXR Infinity handles the ideas, design, page selection, posting and report in one team.' },
-    { q: 'Which is the best meme marketing company in India?', a: 'It depends on your audience. Ask each one for a sample idea for your product, the pages they would use and why, and a report from a past campaign. Compare those three things, not slogans or follower totals.' },
-    { q: 'Can memes help a serious brand?', a: 'Yes, if the joke is about the customer’s situation and not about the risk. A finance brand can joke about salary day. It shouldn’t joke about debt.' },
-    { q: 'Do I get to approve the memes?', a: 'Yes. You approve the written concept, the final design and the list of pages before anything goes live.' },
-    { q: 'How fast can a meme campaign start?', a: 'In as little as 48 hours after you approve the plan. Topical posts move faster once the approval steps are agreed in advance.' },
-    { q: 'How is meme marketing measured?', a: 'By shares, saves, comments and reach, and by whether people mention the brand themselves. For apps and shops, tracked links or codes show visits and orders.' },
-    { q: 'Do you promise that a meme will go viral?', a: 'No. Nobody honest can. We commit to original ideas, suitable real pages, agreed dates and a clear report.' },
-  ],
-  guides: ['how-to-choose-a-meme-marketing-agency', 'moment-marketing-examples-india', 'micro-influencer-marketing-india'],
-  linksLine:
-    'For the full service breakdown, see our main [meme marketing](/services/meme-marketing) page. If memes are one part of a bigger push, start with [brand campaigns](/services/brand-campaigns).',
-  formService: 'Meme Marketing',
-  ctaTitle: 'Give us one product. We’ll find the joke in it.',
-  updatedAt: UPDATED,
-}
+/**
+ * The meme marketing hub was merged into /services/meme-marketing (Dec 2026); its old URL redirects
+ * there. Its link card stays on the other hubs, with the same text, pointing at the merged page.
+ */
+export const retiredMemeHubCard = { name: 'Meme marketing company', oneLine: 'Original memes for brands, placed on pages your customers already follow.', path: '/services/meme-marketing' }
 
 export const influencerHub: AgencyHub = {
   path: '/services/influencer-marketing-agency-india',
@@ -1034,7 +920,6 @@ export const celebrityHub: AgencyHub = {
 /** Every hub, for the sitemap, tests and the cross-links between hubs. */
 export const agencyHubs: AgencyHub[] = [
   twitterHub,
-  memeHub,
   movieHub,
   celebrityHub,
   socialHub,
@@ -1042,3 +927,6 @@ export const agencyHubs: AgencyHub[] = [
   personalBrandingHub,
   brandPromotionHub,
 ]
+
+/** Link cards on every hub ("What else the same team runs"), in their original order. */
+export const hubCards: Pick<AgencyHub, 'name' | 'oneLine' | 'path'>[] = [twitterHub, retiredMemeHubCard, ...agencyHubs.slice(1)]

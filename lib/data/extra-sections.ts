@@ -150,42 +150,7 @@ export const extraSections: Record<string, ExtraSection[]> = {
     },
   ],
 
-  '/services/meme-marketing': [
-    {
-      id: 'viral-marketing-planning',
-      eyebrow: 'Viral marketing',
-      title: 'Viral marketing agency in India: how we plan for virality (without promising it)',
-      paragraphs: [
-        'We work with brands across India, and many first messages ask for the same thing: make it go viral. No one can promise that. Viral campaigns look like luck from outside, but there are parts of them you can plan, and those are the parts we work on.',
-        'For public Indian cases and what they have in common, see our [brand campaign examples](/blog/brand-campaign-examples-india). If memes are only one part of what you need, start with our [brand campaign agency](/services/brand-campaigns) page.',
-      ],
-      list: [
-        '**A reason to send it.** People share what says something about them or their friend. If we can’t finish the sentence “send this to the friend who…”, the idea isn’t ready.',
-        '**Several attempts.** Five different ideas beat one expensive one, because nobody knows in advance which will travel.',
-        '**The right first audience.** We place it where the joke is already understood, then widen.',
-        '**Room to copy.** Templates and lines others can reuse go further than finished videos.',
-        '**A second day.** When something catches, the follow-up is ready before the internet moves on.',
-      ],
-    },
-    {
-      id: 'meme-ideas-by-industry',
-      eyebrow: 'Ideas',
-      title: 'Meme marketing ideas for brands',
-      paragraphs: ['Ten starting points, one per industry. Each is about the customer, not the product. Our guide to [meme marketing for brands](/blog/meme-marketing-for-brands-india) has more, with safety rules.'],
-      list: [
-        '**Food delivery:** “I’ll just order for myself”, and then the whole family appears.',
-        '**Fintech:** the salary message and the rent message, thirty seconds apart.',
-        '**Skincare:** night routine on day one versus day nine.',
-        '**EdTech:** the group study that became a chai meeting.',
-        '**Travel:** the trip that has lived in a WhatsApp group since 2019.',
-        '**Fashion:** “what will you wear?” asked six weeks before the wedding.',
-        '**Home and appliances:** the one plug point everyone in the house fights for.',
-        '**Fitness:** the January gym crowd, seen by someone who goes in March.',
-        '**Pet care:** the dog who hears a packet open from three rooms away.',
-        '**B2B software:** the file named final_final_v7.',
-      ],
-    },
-  ],
+  // /services/meme-marketing: its viral marketing and ideas sections were merged into the page itself.
 
   '/services/meme-marketing/moment-marketing': [
     {

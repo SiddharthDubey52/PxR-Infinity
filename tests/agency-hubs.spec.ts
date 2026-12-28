@@ -26,6 +26,9 @@ const guides = [
   'app-launch-marketing-plan',
 ].map((s) => `/blog/${s}`)
 const newPages = [...agencyHubs.map((h) => h.path), ...guides]
+// Published with the meme hub, which was merged into /services/meme-marketing (Dec 2026). They now get
+// their links from that page's guide block, so they are left out of the hub-to-hub link count below.
+const retiredHubGuides = ['how-to-choose-a-meme-marketing-agency', 'moment-marketing-examples-india', 'micro-influencer-marketing-india'].map((s) => `/blog/${s}`)
 
 type Ld = Record<string, unknown> & { '@type': string }
 const jsonLd = async (page: import('@playwright/test').Page): Promise<Ld[]> =>
@@ -73,7 +76,8 @@ for (const url of newPages) {
     expect(text).not.toMatch(/shehzad|poonawalla|yogesh|founder of pxr/i)
     const prices = text.match(/₹\s?[\d,]+/g) ?? []
     expect(prices.every((p) => p.replace(/\s/g, '') === '₹10,000')).toBe(true)
-    if (prices.length) expect(url).toBe('/services/meme-marketing-agency-india')
+    // The meme hub (the one hub that showed the price) was merged into /services/meme-marketing
+    expect(prices).toEqual([])
   })
 }
 
@@ -104,7 +108,7 @@ test('every new page has three or more links in from other new pages, and is in 
     const hrefs = await page.$$eval('main a[href^="/"]', (as) => as.map((a) => a.getAttribute('href')!.split('#')[0]))
     for (const to of hrefs) if (to !== from) inbound.get(to)?.add(from)
   }
-  expect([...inbound].filter(([, s]) => s.size < 3).map(([p, s]) => `${p}: ${s.size}`)).toEqual([])
+  expect([...inbound].filter(([p, s]) => s.size < 3 && !retiredHubGuides.includes(p)).map(([p, s]) => `${p}: ${s.size}`)).toEqual([])
   const sitemap = await (await request.get('/sitemap.xml')).text()
   const llms = fs.readFileSync(path.join(__dirname, '..', 'public', 'llms.txt'), 'utf8')
   for (const p of newPages) {

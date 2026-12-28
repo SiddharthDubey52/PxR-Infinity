@@ -7,7 +7,7 @@
 export const quickAnswers: Record<string, string> = {
   /* ---------------- Services ---------------- */
   '/services/meme-marketing':
-    'A meme marketing agency writes original memes about your brand, film or launch and posts them on meme pages your audience already follows, then reports reach and comments page by page. PXR Infinity runs meme marketing across India in Hindi, English and regional languages; the team has delivered 63+ campaigns.',
+    'A meme marketing agency writes original memes about your brand, app or film, posts them on meme pages your audience follows and reports reach and comments page by page. PXR Infinity runs meme marketing across India in Hindi, English and regional languages; for a [Bigg Boss 19 contestant](/work/mridul-tiwari-bigg-boss-19-x-trends), one weekly message on X and meme pages reached #1 in India.',
   '/services/brand-campaigns':
     'A brand campaign agency plans and runs the content that gets a brand talked about: memes, topical posts, X trends, creators and entertainment pages, timed to one moment. PXR Infinity runs brand campaigns across India for D2C and consumer brands, apps, startups, food, fashion and beauty labels, and OTT and entertainment brands. One public example: a #1 finale-day trend in India for [Prime Video’s The Alliance](/work/the-alliance-prime-video-x-campaign).',
   '/services/x-twitter-trends':

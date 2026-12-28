@@ -108,32 +108,8 @@ const renderSection = (sec: ServiceSection) =>
             ))}
           </ul>
         )}
-        {sec.blocks && (
-          <div className={`grid gap-x-12 gap-y-10 lg:grid-cols-2 ${sec.paragraphs || sec.items ? 'mt-12' : ''}`}>
-            {sec.blocks.map((b) => (
-              <div key={b.title}>
-                <h3 className="text-xl font-semibold">{b.title}</h3>
-                <p className="mt-3 leading-relaxed text-[#d4d4e2]">
-                  <Rich text={b.text} />
-                </p>
-              </div>
-            ))}
-          </div>
-        )}
-        {sec.list && (
-          <ul className={`card max-w-3xl space-y-4 p-7 sm:p-9 ${sec.paragraphs || sec.items || sec.blocks ? 'mt-12' : ''}`}>
-            {sec.list.map((x) => (
-              <li key={x} className="flex gap-3 text-[#d4d4e2]">
-                <Check aria-hidden="true" className="mt-1 size-5 shrink-0 text-accent-light" />
-                <span>
-                  <Rich text={x} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        )}
         {sec.table && sec.table.rows.length > 0 && (
-          <div className={`overflow-x-auto rounded-3xl border border-line ${sec.paragraphs || sec.items || sec.blocks || sec.list ? 'mt-12' : ''}`}>
+          <div className={`overflow-x-auto rounded-3xl border border-line ${sec.paragraphs || sec.items ? 'mt-12' : ''}`}>
             <table className="w-full min-w-[640px] text-left text-[0.95rem]">
               <caption className="sr-only">{sec.table.caption}</caption>
               <thead className="bg-bg-2 text-sm text-faint">
@@ -164,6 +140,30 @@ const renderSection = (sec: ServiceSection) =>
               </tbody>
             </table>
           </div>
+        )}
+        {sec.blocks && (
+          <div className={`grid gap-x-12 gap-y-10 lg:grid-cols-2 ${sec.paragraphs || sec.items || sec.table ? 'mt-12' : ''}`}>
+            {sec.blocks.map((b) => (
+              <div key={b.title}>
+                <h3 className="text-xl font-semibold">{b.title}</h3>
+                <p className="mt-3 leading-relaxed text-[#d4d4e2]">
+                  <Rich text={b.text} />
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
+        {sec.list && (
+          <ul className={`card max-w-3xl space-y-4 p-7 sm:p-9 ${sec.paragraphs || sec.items || sec.blocks || sec.table ? 'mt-12' : ''}`}>
+            {sec.list.map((x) => (
+              <li key={x} className="flex gap-3 text-[#d4d4e2]">
+                <Check aria-hidden="true" className="mt-1 size-5 shrink-0 text-accent-light" />
+                <span>
+                  <Rich text={x} />
+                </span>
+              </li>
+            ))}
+          </ul>
         )}
         {sec.note && <p className="mt-6 max-w-3xl text-sm text-faint">{sec.note}</p>}
       </div>
@@ -532,7 +532,7 @@ export default async function ServicePage({ params }: Props) {
         <section className="py-24 sm:py-28" aria-labelledby="process-title">
           <div className="container-x">
             <SectionHeading eyebrow="How we run it" title={<span id="process-title">{s.processTitle ?? 'Our process'}</span>} />
-            <ol className={`grid gap-x-4 gap-y-10 ${s.process.length === 5 ? 'md:grid-cols-3 lg:grid-cols-5' : 'md:grid-cols-4'}`}>
+            <ol className={`grid gap-x-4 gap-y-10 ${s.process.length === 5 ? 'md:grid-cols-3 lg:grid-cols-5' : s.process.length === 6 ? 'md:grid-cols-3' : 'md:grid-cols-4'}`}>
               {s.process.map((p, i) => (
                 <li key={p.title} className="relative border-t border-accent/40 pt-6" data-reveal style={d(i)}>
                   <span className="font-display text-4xl font-bold text-white/10">{String(i + 1).padStart(2, '0')}</span>
@@ -543,7 +543,24 @@ export default async function ServicePage({ params }: Props) {
             </ol>
             {s.processExtra && (
               <div className="mt-16 space-y-6">
-                <InfoTable {...s.processExtra.table} />
+                {s.processExtra.paragraphs?.map((x) => (
+                  <p key={x} className="max-w-3xl text-lg leading-relaxed text-[#d4d4e2]">
+                    <Rich text={x} />
+                  </p>
+                ))}
+                {s.processExtra.list && (
+                  <ul className="card max-w-3xl space-y-4 p-7 sm:p-9">
+                    {s.processExtra.list.map((x) => (
+                      <li key={x} className="flex gap-3 text-[#d4d4e2]">
+                        <Check aria-hidden="true" className="mt-1 size-5 shrink-0 text-accent-light" />
+                        <span>
+                          <Rich text={x} />
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {s.processExtra.table && <InfoTable {...s.processExtra.table} />}
                 {s.processExtra.note && <p className="max-w-3xl text-sm text-faint">{s.processExtra.note}</p>}
               </div>
             )}

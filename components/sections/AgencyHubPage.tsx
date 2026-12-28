@@ -9,7 +9,7 @@ import { Faq } from '@/components/sections/Faq'
 import { CtaSection } from '@/components/sections/CtaSection'
 import { InfoTable } from '@/components/sections/ExtraSections'
 import { MemePricing, MidCta, RealWorkBlock } from '@/components/sections/PageBlocks'
-import { agencyHubs, HUB_ENTITY_LINE, type AgencyHub, type HubCard } from '@/lib/data/agency-hubs'
+import { HUB_ENTITY_LINE, hubCards, retiredMemeHubCard, type AgencyHub, type HubCard } from '@/lib/data/agency-hubs'
 import { getAllPosts } from '@/lib/blog'
 import { ClusterCallout, ClusterLinks } from '@/components/sections/ClusterLinks'
 import { linkedPaths } from '@/lib/clusters'
@@ -72,7 +72,7 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
     .map((slug) => posts.find((p) => p.slug === slug))
     .filter((p) => p !== undefined)
     .map((p) => ({ title: p.title, desc: p.description, href: `/blog/${p.slug}` }))
-  const others = agencyHubs.filter((h) => h.path !== hub.path).map((h) => ({ title: h.name, desc: h.oneLine, href: h.path }))
+  const others = hubCards.filter((h) => h.path !== hub.path).map((h) => ({ title: h.name, desc: h.oneLine, href: h.path }))
   const message = `Hi PXR Infinity! I'm interested in ${hub.topic}.`
   const inServices = hub.path.startsWith('/services/')
 
@@ -248,7 +248,7 @@ export async function AgencyHubPage({ hub }: { hub: AgencyHub }) {
         </section>
       )}
 
-      <ClusterLinks current={hub.path} linked={linkedPaths({ ...hub, path: undefined, faqs: undefined }, guides, others)} />
+      <ClusterLinks current={hub.path} linked={linkedPaths({ ...hub, path: undefined, faqs: undefined }, guides, others.filter((o) => o.href !== retiredMemeHubCard.path))} />
 
       <section className="border-t border-line py-20" aria-labelledby="more-title">
         <div className="container-x">

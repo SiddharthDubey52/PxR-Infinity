@@ -58,19 +58,8 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
       ],
     },
   },
-  '/services/meme-marketing': {
-    service: 'meme marketing',
-    text: [
-      'A good meme campaign needs two things that rarely sit in the same company: people who can write a joke your customer will forward, and enough meme pages to put it in front of them. We have both. Our writers start from your customer’s day, not your product sheet, and you see every line before it goes out, along with a written list of subjects the brand won’t touch.',
-      'Then comes placement. With a large network we can be choosy: cricket pages for a match-week idea, college pages for an app, regional-language pages for a push in one state. We would rather use fewer pages that fit than a long list that looks good in a deck. When something breaks online, the same writers can turn around a topical post while people are still talking about it.',
-    ],
-    points: [
-      '25,000+ meme pages in our [network](/network), sorted by niche, language and region.',
-      'For [one Rise & Fall contestant](' + NIHARIKA + '), posts ran on 450+ meme pages in a single campaign.',
-      'Original, brand-safe memes; we recreate scenes instead of lifting film stills.',
-      'Real pages only, with no purchased engagement.',
-    ],
-  },
+  // /services/meme-marketing: merged into the page's Proof section (lib/data/services.ts).
+
   '/services/meme-marketing/meme-page-promotion': {
     service: 'meme page promotion',
     text: [
