@@ -210,7 +210,7 @@ export const caseStudies: CaseStudy[] = [
     title: 'Bigg Boss contestant PR for Rajat Dalal: one message, every fan club',
     metaTitle: 'Rajat Dalal Bigg Boss 18 PR Case Study | PXR Infinity',
     metaDescription:
-      'Bigg Boss contestant PR case study: how we helped organise Rajat Dalal’s fan clubs around one message in Bigg Boss 18 — 210K mentions for #RajatIsTheBoss.',
+      'Bigg Boss contestant PR case study: Rajat Dalal’s fan clubs on one message in Bigg Boss 18, with 210K mentions for #RajatIsTheBoss in five days.',
     mainKeyword: 'Bigg Boss contestant PR',
     client: 'Rajat Dalal',
     category: 'Reality TV',

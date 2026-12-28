@@ -386,7 +386,7 @@ const fanClubManagement: LandingPage = {
   icon: 'Users',
   metaTitle: 'Fan Club Management Services',
   metaDescription:
-    'Fan club management services for actors, contestants and artists: one message, daily posting and live Spaces. One campaign drew 210K mentions in five days.',
+    'Fan club management services for actors, contestants and artists: one message, daily posting, live Spaces. #RajatIsTheBoss drew 210K mentions in five days.',
   h1: 'Fan club management services that turn scattered fans into one voice',
   mainKeyword: 'fan club management services',
   serviceType: 'Fan club management services',
@@ -1023,7 +1023,7 @@ const lockUpp: LandingPage = {
       ],
       items: [
         { title: 'Rise & Fall Season 2 winner', desc: 'The PR team behind the winner: 246 media and meme page posts and 73 news articles across 35+ outlets.', href: '/work/shehzad-poonawalla-rise-and-fall-winner' },
-        { title: 'Bigg Boss 18: 210K mentions', desc: 'One message across every fan club; #RajatIsTheBoss logged 210K mentions.', href: '/work/rajat-dalal-bigg-boss-18-pr-campaign' },
+        { title: 'Bigg Boss 18: 210K mentions', desc: 'One message across every fan club; #RajatIsTheBoss logged 210K mentions in five days.', href: '/work/rajat-dalal-bigg-boss-18-pr-campaign' },
         { title: 'Bigg Boss 19: trends at #1', desc: 'Weekly X trends, three of them #1 in India.', href: '/work/mridul-tiwari-bigg-boss-19-x-trends' },
       ],
     },

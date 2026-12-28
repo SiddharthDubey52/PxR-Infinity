@@ -8,8 +8,9 @@ for (const l of allLandingPages) {
     await skipIntro(page)
     const res = await page.goto(l.path, { waitUntil: 'load' })
     expect(res?.status()).toBe(200)
-    await expect(page).toHaveTitle(`${l.metaTitle} | PXR Infinity`)
-    expect(`${l.metaTitle} | PXR Infinity`.length).toBeLessThanOrEqual(60)
+    const title = l.absoluteTitle ? l.metaTitle : `${l.metaTitle} | PXR Infinity`
+    await expect(page).toHaveTitle(title)
+    expect(title.length).toBeLessThanOrEqual(60)
     expect(l.metaDescription.length).toBeLessThanOrEqual(155)
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${SITE_URL}${l.path}`)
     await expect(page.locator('h1')).toHaveCount(1)

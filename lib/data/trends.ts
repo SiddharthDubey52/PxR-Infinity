@@ -68,3 +68,10 @@ export const trendTable = {
   head: shown.map((c) => c.label),
   rows: trendRows.map((r) => shown.map((c) => r[c.key] || '—')),
 }
+
+/** The /services/x-twitter-trends table: fixed columns, and "Not recorded" where the site has no figure. */
+export const trendTableFull = {
+  caption: 'Recent X trends run by PXR Infinity',
+  head: ['Trend', 'Position in India', 'Posts', 'Client or show', 'Date'],
+  rows: trendRows.map((r) => [r.tag, r.peak, r.posts, r.client, r.date].map((v) => v || 'Not recorded')),
+}

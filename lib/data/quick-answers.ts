@@ -53,7 +53,7 @@ export const quickAnswers: Record<string, string> = {
   '/services/movie-web-series-promotion/trailer-promotion':
     'Trailer promotion makes trailer day the day people talk about the film or series: reaction memes, X trends, creator reactions and entertainment page posts going live together. PXR Infinity ran an X campaign across all 42 episodes of [Prime Video’s The Alliance](/work/the-alliance-prime-video-x-campaign), ending with a #1 finale-day trend.',
   '/services/celebrity-pr/fan-club-management':
-    'Fan club management means organising a celebrity’s or contestant’s fans into clubs with one message, one posting plan and clear admins, so they speak as one voice. PXR Infinity manages fan clubs across India; in [Rajat Dalal’s Bigg Boss 18 campaign](/work/rajat-dalal-bigg-boss-18-pr-campaign), one hashtag from united fan clubs logged 210K mentions.',
+    'Fan club management means organising a celebrity’s or contestant’s fans into clubs with one message, one posting plan and clear admins, so they speak as one voice. PXR Infinity manages fan clubs across India; in [Rajat Dalal’s Bigg Boss 18 campaign](/work/rajat-dalal-bigg-boss-18-pr-campaign), #RajatIsTheBoss logged 210K mentions in five days from united fan clubs.',
   '/services/pr-media-coverage/press-release-distribution':
     'Press release distribution in India means writing a release editors can use, sending it to the right national, regional and entertainment desks, and following up until it is published. PXR Infinity distributes press releases for brands, celebrities and launches, and placed 73 news articles across 35+ outlets for one [Rise & Fall winner](/work/shehzad-poonawalla-rise-and-fall-winner).',
   '/services/crisis-pr-reputation-management/online-reputation-management':

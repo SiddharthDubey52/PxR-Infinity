@@ -132,7 +132,8 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
       '650+ X trends run, both hashtag and keyword.',
       'Three trends at #1 in India for [Mridul Tiwari in Bigg Boss 19](' + MRIDUL + ').',
       '[#RajatIsTheBoss](' + RAJAT + ') logged 210K mentions between 13 and 17 January 2025.',
-      'A #1 finale-day trend for [Prime Video’s The Alliance](' + ALLIANCE + ').',
+      'A #1 finale-day trend for [Prime Video’s The Alliance](' + ALLIANCE + '), after an X campaign across all 42 daily episodes.',
+      '63+ campaigns across [Bigg Boss 17, 18, 19 and 20](/services/bigg-boss-pr), [Lock Upp](/services/reality-show-pr/lock-upp), Rise & Fall and The Alliance, with [every published result linked](/work).',
     ],
   },
   '/services/x-twitter-trends/hashtag-campaigns': {
@@ -143,7 +144,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
     ],
     points: [
       'One message a week for [Mridul Tiwari](' + MRIDUL + '), with three trends reaching #1 in India.',
-      'One tag across every fan club for [Rajat Dalal](' + RAJAT + '): 210K mentions in five days.',
+      'One tag across every fan club for [Rajat Dalal](' + RAJAT + '): #RajatIsTheBoss logged 210K mentions in five days.',
       '650+ X trends run in total by the same team.',
     ],
   },
@@ -169,7 +170,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
     ],
     points: [
       'Campaigns for contestants in Bigg Boss 17, 18, 19 and 20.',
-      '[Rajat Dalal, Bigg Boss 18](' + RAJAT + '): one hashtag across all fan clubs, 210K mentions.',
+      '[Rajat Dalal, Bigg Boss 18](' + RAJAT + '): one hashtag across all fan clubs, with 210K mentions for #RajatIsTheBoss in five days.',
       '[Mridul Tiwari, Bigg Boss 19](' + MRIDUL + '): three trends at #1 in India.',
     ],
   },
@@ -254,7 +255,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
     ],
     points: [
       '73 news articles across 35+ outlets for one [Rise & Fall winner](' + WINNER + ').',
-      'Fan clubs moved as one for [Rajat Dalal](' + RAJAT + '), with 210K mentions of one hashtag.',
+      'Fan clubs moved as one for [Rajat Dalal](' + RAJAT + '), with 210K mentions of #RajatIsTheBoss in five days.',
       'Paps pages, entertainment pages, fan clubs and X planned together.',
     ],
   },
@@ -265,7 +266,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
       'The difference shows on big days. With one brief sent to every club, a birthday or a finale feels like a single celebration, not ten competing ones. Between big days we keep things alive with small, regular activities and early access to photos or clips, so people feel closer to the person they support. We set ground rules too, above all that no one attacks rival fandoms in the star’s name, because that always comes back to the star.',
     ],
     points: [
-      'Every fan club on one message for [Rajat Dalal in Bigg Boss 18](' + RAJAT + '): 210K mentions.',
+      'Every fan club on one message for [Rajat Dalal in Bigg Boss 18](' + RAJAT + '): #RajatIsTheBoss logged 210K mentions in five days.',
       'Weekly themes for [Mridul Tiwari’s supporters](' + MRIDUL + '), three of which reached #1 in India.',
       'Real fans only. We organise communities that already exist and help them grow.',
     ],
@@ -415,7 +416,7 @@ export const whyPxr: Record<string, WhyPxrEntry> = {
     ],
     points: [
       'Creators and meme pages run together, as in [this reality show campaign](' + NIHARIKA + ') with reels by 8 creators.',
-      'Fan community experience from campaigns such as [#RajatIsTheBoss](' + RAJAT + '), with 210K mentions.',
+      'Fan community experience from campaigns such as [#RajatIsTheBoss](' + RAJAT + '), with 210K mentions in five days.',
       'Hindi, Punjabi and other regional-language pages in our network.',
     ],
     table: {

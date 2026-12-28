@@ -6,15 +6,8 @@
  * `updatedAt` feeds the sitemap's lastModified — change it when the content really changes.
  */
 
-import { trendTable } from './trends'
-import { stats } from './home'
+import { trendTableFull } from './trends'
 import { whyChooseServiceSection } from './why-choose'
-
-// Same value as the homepage "Trends run on X" stat
-const trendStat = (() => {
-  const t = stats.find((x) => x.label === 'Trends run on X')!
-  return `${t.value}${t.suffix}`
-})()
 import { campaignsStartFrom, promotedTitles, regionalLanguages } from './promoted'
 import { MEME_PRICE_LINE, MEME_PRICE_PLAIN } from './pricing'
 import { brandBlockService } from './brand-block'
@@ -364,14 +357,14 @@ export const services: Service[] = [
     group: 'Brands',
     short: 'Hashtag trend campaigns planned, timed and run to reach the trending list.',
     h1: 'Twitter trend agency in India — X trend campaigns that climb the list',
-    metaTitle: 'Twitter Trend Agency India | 650+ X Trends',
+    metaTitle: 'Twitter Trend Agency in India: 650+ X Trends',
     metaDescription:
       'Twitter trend agency India with 650+ X trends run. Hashtag trend campaigns, X trend campaign planning and Twitter Spaces promotion for launches and fans.',
     mainKeyword: 'Twitter trend agency India',
     serviceType: 'Social media trend campaigns',
     intro: [
-      `PXR Infinity is an X trends agency in India: we plan the hashtag, brief real fan communities and run the push live, so your launch, release or contestant reaches the trending list. We have run ${trendStat} trends on X, and three trends for one Bigg Boss 19 contestant reached #1 in India.`,
-      'When a hashtag hits the trending list, fans, media and the algorithm all notice, and journalists often write about what’s trending. As a Twitter trend agency in India, we’ve run 650+ trends on X.',
+      'PXR Infinity is an X trends agency in India: we plan the hashtag, brief real fan communities and run the push live, so your launch, release or contestant reaches the trending list. Three trends for one Bigg Boss 19 contestant reached #1 in India.',
+      'When a hashtag hits the trending list, fans, media and the algorithm all notice, and journalists often write about what’s trending. That is the moment a Twitter trend agency in India plans for.',
       'For every X trend campaign we plan the hashtag, write the content bank, brief fan clubs and communities, and run the hashtag trend campaign in the right time window so it climbs fast and holds. We also host and promote Twitter Spaces around the moment. Birthdays, releases, launches, finales — we have done them all.',
     ],
     deliverables: [
@@ -407,25 +400,31 @@ export const services: Service[] = [
     ],
     related: ['meme-marketing', 'reality-show-pr', 'celebrity-pr'],
     relatedPosts: ['how-x-trends-are-created-for-celebrities', 'twitter-trend-price-india', 'how-to-plan-an-x-trend-campaign'],
+    // One guide list: the cluster block. The old "Guides on X trends" section and "Further reading" are left out.
+    layout: ['quick', 'section:trends-weve-run', 'intro', 'deliverables', 'midCta', 'section:how-it-works', 'section:trend-vs-ads', 'section:hire-trend-agency', 'section:cost', 'work', 'realWork', 'extra', 'why', 'video', 'faq', 'cluster', 'related', 'who'],
     sections: [
       {
         id: 'trends-weve-run',
         eyebrow: 'Trends we’ve run',
-        title: `${trendStat} trends on X. A few recent ones.`,
+        title: 'Recent X trends we have run',
         paragraphs: [
-          'Films, OTT shows, reality show contestants, music drops, brand launches: we’ve taken ' + trendStat + ' hashtags onto India’s trending list. Here are a few recent ones from our case studies, with their peak position in India.',
+          'Films, OTT shows, reality show contestants, music drops, brand launches: here are recent trends from our published case studies, with their peak position in India. Where the site has no figure, the table says so.',
           'Want to see trends from your category? Message us on WhatsApp and we’ll share screenshots.',
         ],
-        table: trendTable,
+        table: trendTableFull,
       },
       {
         id: 'how-it-works',
         eyebrow: 'How a trend comes together',
-        title: 'What happens in an X trend campaign',
+        title: 'How an X trend campaign works',
         paragraphs: [
           'A trend is hundreds or thousands of people posting about the same thing in a short window, and that doesn’t happen by accident. First we work out what the trend is for: a release, a birthday, a finale vote, a launch. That decides the hashtag, the tone and the time.',
-          'Then we build a content bank of lines, images, short clips, GIFs and fan edits, so the posts don’t all look the same. Fan clubs and communities get a brief with the hashtag, start time and content. During the push our team watches the list, keeps content going out and changes the plan if something bigger takes over. After that, you get the report.',
-          'For bigger moments we add Twitter Spaces, meme pages on Instagram and media coverage, so it also reaches people who don’t use X.',
+          'Then we build a content bank of lines, images, short clips, GIFs and fan edits, so the posts don’t all look the same. Fan clubs and communities get a brief with the hashtag, start time and content. During the push our team watches the list, keeps content going out and changes the plan if something bigger takes over. After that, you get the report: screenshots, peak position, how long it stayed and the post count.',
+          'Most people looking for a Twitter trending company want the same three things: a trend that climbs, a team that tells the truth about what happened, and nothing that gets the account or the hashtag flagged. Our X trending services cover single trends and full campaigns: a birthday, a trailer, a launch day, or a trend every week through a reality show season. For bigger moments we add Twitter Spaces, meme pages on Instagram and media coverage, so it also reaches people who don’t use X.',
+          'For one hashtag planned hour by hour, see our [hashtag campaign services](/services/x-twitter-trends/hashtag-campaigns); for live audio around the moment, [Twitter Spaces promotion](/services/x-twitter-trends/twitter-spaces). Planning a campaign across a whole release or season rather than one day? Our [Twitter campaign guide](/blog/twitter-campaign-guide) sets out the plan.',
+          // TODO(Sid): trend screenshots. Add compressed images (WebP, ~1200px wide) of The Alliance finale-day trend and
+          // Mridul Tiwari's #1 trends to /public/work/<case-study-slug>/, with alt text like "X trending list in India
+          // showing BIGGBOSS USE MRIDUL at #1". Then list them in that case study's `gallery`. Nothing renders until then.
         ],
       },
       {
@@ -473,42 +472,8 @@ export const services: Service[] = [
         ],
         note: 'Read more: Twitter Trend Price in India: What You Pay For.',
       },
-      {
-        id: 'x-trend-guides',
-        eyebrow: 'Guides',
-        title: 'Guides on X trends',
-        items: [
-          { label: 'Basics', title: 'How X (Twitter) Trends Work in India', desc: 'What the trending list counts and why some hashtags climb faster.', href: '/blog/how-x-trends-are-created-for-celebrities' },
-          { label: 'Planning', title: 'How to Plan an X Trend Campaign', desc: 'A step-by-step plan from hashtag to report.', href: '/blog/how-to-plan-an-x-trend-campaign' },
-          { label: 'Films & OTT', title: 'X Trends for Film and OTT Releases', desc: 'Trends for announcements, trailers, release day and premieres.', href: '/blog/x-trends-for-film-and-ott-releases' },
-          { label: 'Reality TV', title: 'X Trends for Reality Show Contestants', desc: 'A week-by-week trend calendar for a season.', href: '/blog/x-trends-for-reality-show-contestants' },
-          { label: 'Cost', title: 'What Affects the Cost of an X Trend', desc: 'Duration, reach, language and lead time explained.', href: '/blog/twitter-trend-price-india' },
-          { label: 'Sub-service', title: 'Twitter Hashtag Campaign Services', desc: 'One hashtag, planned hour by hour.', href: '/services/x-twitter-trends/hashtag-campaigns' },
-          { label: 'Sub-service', title: 'Twitter Spaces Promotion', desc: 'Live audio rooms planned, promoted and hosted.', href: '/services/x-twitter-trends/twitter-spaces' },
-          { label: 'Timing', title: 'Best Time to Trend on Twitter', desc: 'Picking the window for a push.', href: '/blog/best-time-to-trend-on-x' },
-          { label: 'Hashtags', title: 'Do Hashtags Still Work on X?', desc: 'What hashtags do now.', href: '/blog/do-hashtags-still-work-on-x' },
-          { label: 'Brands', title: 'X Trends for Brands in India', desc: 'When trends work for brands.', href: '/blog/x-trends-for-brands-india' },
-          { label: 'Hinglish', title: 'Twitter Pe Trend Kaise Karaye?', desc: 'Step-by-step, Hinglish mein.', href: '/blog/twitter-pe-trend-kaise-karaye' },
-        ],
-      },
-      {
-        id: 'twitter-trending-company',
-        eyebrow: 'Choosing a trends team',
-        title: 'What a Twitter trending company in India should give you',
-        paragraphs: [
-          'Most people looking for a Twitter trending company want the same three things: a trend that climbs, a team that tells the truth about what happened, and nothing that gets the account or the hashtag flagged. That is what our Twitter trend services in India are built around. We work with real fan clubs and active communities, never fake accounts, because X filters fake activity and it can damage your reputation.',
-          'Our X trending services cover single trends and full campaigns: a birthday, a trailer, a launch day, or a trend every week through a reality show season. For a single hashtag planned hour by hour, see [Twitter hashtag campaign services](/services/x-twitter-trends/hashtag-campaigns); for live audio around the moment, [Twitter Spaces promotion](/services/x-twitter-trends/twitter-spaces).',
-          // TODO(Sid): trend screenshots. Add compressed images (WebP, ~1200px wide) of The Alliance finale-day trend and
-          // Mridul Tiwari's #1 trends to /public/work/<case-study-slug>/, with alt text like "X trending list in India
-          // showing BIGGBOSS USE MRIDUL at #1". Then list them in that case study's `gallery`. Nothing renders until then.
-        ],
-      },
-      whyChooseServiceSection(
-        '/services/x-twitter-trends',
-        `Our results speak for us: ${trendStat} trends run, three #1 trends in India for Mridul Tiwari in Bigg Boss 19, 210K mentions for Rajat Dalal in Bigg Boss 18, and a #1 finale-day trend for Prime Video’s The Alliance. Every result below links to the work behind it.`,
-      ),
     ],
-    updatedAt: '2026-12-19',
+    updatedAt: '2026-12-28',
     showLastUpdated: true,
   },
   {

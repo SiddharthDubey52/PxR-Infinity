@@ -44,6 +44,8 @@ export type LandingPage = {
   icon: string
   /** <title> before " | PXR Infinity": ≤ 45 characters, starts with the main keyword */
   metaTitle: string
+  /** Use metaTitle as the whole <title>, without " | PXR Infinity" (≤ 60 characters on its own) */
+  absoluteTitle?: boolean
   /** ≤ 155 characters, main keyword once, one verified proof point */
   metaDescription: string
   h1: string
@@ -516,7 +518,8 @@ const hashtagCampaigns: LandingPage = {
   parent: { name: 'X / Twitter Trends', path: '/services/x-twitter-trends' },
   name: 'Hashtag Campaigns',
   icon: 'Hash',
-  metaTitle: 'Twitter Hashtag Campaign Services',
+  metaTitle: 'Hashtag Agency in India: Twitter (X) Hashtag Campaigns',
+  absoluteTitle: true,
   metaDescription:
     'Twitter hashtag campaign services: hashtag, content bank, fan club briefing and live monitoring. One hashtag we ran hit #1 in India with 187.9K+ posts.',
   h1: 'Twitter hashtag campaign services, planned hour by hour',
@@ -527,7 +530,7 @@ const hashtagCampaigns: LandingPage = {
   whatIs: {
     title: 'What is a Twitter hashtag campaign?',
     paragraphs: [
-      'PXR Infinity offers Twitter hashtag campaign services in India: we plan one hashtag around one moment, build the content, brief the fan clubs and communities who post it, run it live and report the real result. It’s for celebrities, fan clubs, films, shows and brands with a birthday, release, vote or launch to mark on X.',
+      'PXR Infinity is a hashtag agency in India offering Twitter hashtag campaign services: we plan one hashtag around one moment, build the content, brief the fan clubs and communities who post it, run it live and report the real result. It’s for celebrities, fan clubs, films, shows and brands with a birthday, release, vote or launch to mark on X.',
       'A Twitter hashtag campaign is a planned push where many real people post with the same hashtag in the same time window, so a moment like a birthday, a release or a vote gets noticed on X. It’s a single, focused job: one hashtag, one day, one message.',
       'It’s one part of what we do as a [Twitter trend agency in India](/services/x-twitter-trends). That page covers full trend campaigns, Spaces and season-long plans. This page is about the hashtag campaign itself: how we prepare it, run it and report it.',
     ],

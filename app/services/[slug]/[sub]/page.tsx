@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, sub } = await params
   const page = getSubServicePage(slug, sub)
   if (!page) return {}
-  return pageMetadata({ title: page.metaTitle, description: page.metaDescription, path: page.path })
+  return pageMetadata({ title: page.metaTitle, absoluteTitle: page.absoluteTitle, description: page.metaDescription, path: page.path })
 }
 
 export default async function SubServicePage({ params }: Props) {
